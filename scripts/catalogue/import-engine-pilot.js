@@ -2,16 +2,16 @@
 
 const { setTimeout: wait } = require('node:timers/promises');
 const { compileStrapi, createStrapi } = require('@strapi/strapi');
-const manifest = require('./engine-pilot.json');
 
 const collections = {
   families: 'api::catalogue-engine-family.catalogue-engine-family',
   engines: 'api::catalogue-engine.catalogue-engine',
   designations: 'api::engine-designation.engine-designation',
+  types: 'api::catalogue-vehicle-type.catalogue-vehicle-type',
   applications: 'api::engine-application.engine-application',
 };
 
-async function importPilot(strapi, apply) {
+async function importPilot(strapi, manifest, apply) {
   return strapi.db.transaction(async ({ trx }) => {
     await trx.raw('select pg_advisory_xact_lock(?)', [139284001]);
     const ids = {};
@@ -23,17 +23,18 @@ async function importPilot(strapi, apply) {
       ids[group] = new Map();
       counts[group] = { create: 0, update: 0, unchanged: 0 };
 
-      for (const row of manifest[group]) {
-        const { family, engine, ...data } = row;
+      for (const row of manifest[group] ?? []) {
+        const { family, engine, vehicle_type, ...data } = row;
         const relations = {};
         if (family) relations.family = ids.families.get(family);
-        if (engine) relations.engine = ids.engines.get(engine);
+        if (engine !== undefined) relations.engine = engine ? ids.engines.get(engine) : null;
+        if (vehicle_type) relations.vehicle_type = ids.types.get(vehicle_type);
         if (row.source_type_code) {
           const modelCode = await strapi.documents('api::model-code.model-code').findFirst({
             filters: { code: row.source_type_code },
           });
           relations.model_code = modelCode?.documentId ?? null;
-          if (!modelCode) missingModelCodes.push(row.source_type_code);
+          if (!modelCode && !vehicle_type) missingModelCodes.push(row.source_type_code);
         }
 
         const relationFields = Object.keys(relations);
@@ -43,7 +44,9 @@ async function importPilot(strapi, apply) {
         });
         const changed = !existing
           || Object.entries(data).some(([key, value]) => (
-            String(existing[key]) !== String(value)
+            value && typeof value === 'object'
+              ? Object.entries(value).some(([field, raw]) => existing[key]?.[field] !== raw)
+              : String(existing[key]) !== String(value)
           ))
           || Object.entries(relations).some(([key, id]) => (
             (existing[key]?.documentId ?? null) !== id
@@ -69,16 +72,17 @@ async function importPilot(strapi, apply) {
 }
 
 async function main() {
-  const [mode = '--dry-run', ...extra] = process.argv.slice(2);
-  if (extra.length || !['--apply', '--dry-run'].includes(mode)) {
-    throw new Error('Usage: npm run catalogue:engine-pilot -- [--dry-run|--apply]');
+  const [mode = '--dry-run', scope = '--pilot', ...extra] = process.argv.slice(2);
+  if (extra.length || !['--apply', '--dry-run'].includes(mode) || !['--pilot', '--e38'].includes(scope)) {
+    throw new Error('Usage: npm run catalogue:engine-pilot -- [--dry-run|--apply] [--pilot|--e38]');
   }
 
   const context = await compileStrapi();
   const strapi = createStrapi({ ...context, serveAdminPanel: false });
   try {
     await strapi.load();
-    const result = await importPilot(strapi, mode === '--apply');
+    const manifest = scope === '--e38' ? require('./e38-manifest') : require('./engine-pilot.json');
+    const result = await importPilot(strapi, manifest, mode === '--apply');
     // Strapi populates document events asynchronously after commit.
     const pool = strapi.db.connection.client.pool;
     while (pool.numUsed() || pool.numPendingAcquires() || pool.numPendingCreates()) {

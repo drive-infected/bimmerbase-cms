@@ -1,0 +1,79 @@
+{
+  "kind": "collectionType",
+  "collectionName": "catalogue_vehicle_types",
+  "info": {
+    "singularName": "catalogue-vehicle-type",
+    "pluralName": "catalogue-vehicle-types",
+    "displayName": "Catalogue Vehicle Type"
+  },
+  "options": {
+    "draftAndPublish": false
+  },
+  "attributes": {
+    "catalogue_key": {
+      "type": "string",
+      "required": true,
+      "unique": true
+    },
+    "development_code": {
+      "type": "string",
+      "required": true
+    },
+    "archive_execution": {
+      "type": "string",
+      "required": true
+    },
+    "type_code": {
+      "type": "string",
+      "required": true
+    },
+    "model_designation": {
+      "type": "string",
+      "required": true
+    },
+    "body_style": {
+      "type": "string",
+      "required": true
+    },
+    "market_label": {
+      "type": "string",
+      "required": true
+    },
+    "source_url": {
+      "type": "string",
+      "required": true
+    },
+    "drivetrain": {
+      "type": "enumeration",
+      "enum": [
+        "RWD",
+        "AWD",
+        "FWD"
+      ],
+      "required": true
+    },
+    "steering": {
+      "type": "enumeration",
+      "enum": [
+        "LHD",
+        "RHD"
+      ],
+      "required": true
+    },
+    "production_start_month": {
+      "type": "string",
+      "regex": "^\\d{4}-(0[1-9]|1[0-2])$"
+    },
+    "production_end_month": {
+      "type": "string",
+      "regex": "^\\d{4}-(0[1-9]|1[0-2])$"
+    },
+    "engine_index_raw": {
+      "type": "string"
+    },
+    "source_values": {
+      "type": "json",
+      "required": true
+    }
+  }
+}

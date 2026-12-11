@@ -13,3 +13,24 @@ Both modes boot Strapi, which may initialise or synchronise the database schema.
 The family and engine store a technical designation and a stable catalogue key. An engine can have alternative designations from different documents. Bore, stroke and compression ratio belong to the engine when a source establishes them for that exact execution. Power and torque in the pilot belong to the application. Source links are required on each record. Month precision is preserved.
 
 The pilot creates CMS collections for internal review. Public pages still read the established catalog. The historical types export is outside this manifest because its drive and date fields require re-extraction from the original tables before a production import.
+
+## E38 source import
+
+The E38 extension contains only the 70 vehicle types on the five named archive pages.
+The month fields stay empty when the archive period is missing. The German values
+and the exact variant page are retained for review.
+
+Refresh the extract and inspect the diff before applying it:
+
+```sh
+python3 scripts/catalogue/extract-e38.py > scripts/catalogue/e38-types.new.json
+diff -u scripts/catalogue/e38-types.json scripts/catalogue/e38-types.new.json
+NODE_ENV=catalogue-import npm run catalogue:engine-pilot -- --dry-run --e38
+NODE_ENV=catalogue-import npm run catalogue:engine-pilot -- --apply --e38
+```
+
+The E38 run includes the initial pilot. It adds a vehicle-type relation to each
+E38 application. The records for GE01 and GE91 use the exact engine from the
+archive. The remaining E38 applications carry a verified family mapping and
+the original index. The importer retains an engine relation already verified by
+an editor when the manifest carries a family only.

@@ -75,6 +75,11 @@
     "source_url": {
       "type": "string",
       "required": true
+    },
+    "vehicle_type": {
+      "type": "relation",
+      "relation": "manyToOne",
+      "target": "api::catalogue-vehicle-type.catalogue-vehicle-type"
     }
   }
 }
