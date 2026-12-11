@@ -1,0 +1,22 @@
+{
+  "families": [
+    {"catalogue_key":"m54","designation":"M54","source_url":"https://www.bmwgroup-classic.com/en/models/bmw-classics/product-description-page.ad-23-10.bmw-z3-coupe-3-0i-e36.html"},
+    {"catalogue_key":"s62","designation":"S62","source_url":"https://www.bmwgroup-classic.com/en/models/bmw-classics/product-description-page.ad-243-1.bmw-m5-e39.content.html"},
+    {"catalogue_key":"n52","designation":"N52","source_url":"https://bmwtechinfo.bmwgroup.com/tech_training_manual/ST501%20Engine%20Technology.pdf#page=55"},
+    {"catalogue_key":"m51","designation":"M51","source_url":"https://www.bimmerarchiv.de/e-code/e38.html"}
+  ],
+  "engines": [
+    {"catalogue_key":"m54b30","designation":"M54B30","family":"m54","displacement_cc":2979,"source_url":"https://www.bmwgroup-classic.com/en/models/bmw-classics/product-description-page.ad-23-10.bmw-z3-coupe-3-0i-e36.html"},
+    {"catalogue_key":"s62b50","designation":"S62B50","family":"s62","source_url":"https://www.bmwgroup-classic.com/en/models/bmw-classics/product-description-page.ad-243-1.bmw-m5-e39.content.html"},
+    {"catalogue_key":"n52b30o1","designation":"N52B30O1","family":"n52","source_url":"https://bmwtechinfo.bmwgroup.com/tech_training_manual/ST501%20Engine%20Technology.pdf#page=55"},
+    {"catalogue_key":"m51d25tu","designation":"M51D25TÜ","family":"m51","revision":"TU","source_url":"https://www.bimmerarchiv.de/e-code/e38.html"}
+  ],
+  "designations": [
+    {"catalogue_key":"n52b30o1-training-n52kp","designation":"N52KP","notation":"BMW technical training","engine":"n52b30o1","source_url":"https://bmwtechinfo.bmwgroup.com/tech_training_manual/ST501%20Engine%20Technology.pdf#page=55"}
+  ],
+  "applications": [
+    {"catalogue_key":"z3-coupe-30i-classic","family":"m54","engine":"m54b30","development_code":"E36","model_designation":"Z3 Coupé 3.0i","production_start_month":"2000-06","production_end_month":"2002-08","power_kw":170,"power_rpm":5900,"source_url":"https://www.bmwgroup-classic.com/en/models/bmw-classics/product-description-page.ad-23-10.bmw-z3-coupe-3-0i-e36.html"},
+    {"catalogue_key":"e39-m5-classic","family":"s62","engine":"s62b50","development_code":"E39","model_designation":"M5","power_kw":294,"power_rpm":6600,"source_url":"https://www.bmwgroup-classic.com/en/models/bmw-classics/product-description-page.ad-243-1.bmw-m5-e39.content.html"},
+    {"catalogue_key":"e38-ge01-archive","family":"m51","engine":"m51d25tu","development_code":"E38","model_designation":"725tds","source_type_code":"GE01","production_start_month":"1995-09","production_end_month":"2000-02","market_label":"Europe","power_kw":105,"source_url":"https://www.bimmerarchiv.de/e-code/e38.html"}
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "kind": "collectionType",
+  "collectionName": "catalogue_engines",
+  "info": {
+    "singularName": "catalogue-engine",
+    "pluralName": "catalogue-engines",
+    "displayName": "Catalogue Engine"
+  },
+  "options": {
+    "draftAndPublish": false
+  },
+  "attributes": {
+    "catalogue_key": {
+      "type": "string",
+      "required": true,
+      "unique": true
+    },
+    "designation": {
+      "type": "string",
+      "required": true
+    },
+    "family": {
+      "type": "relation",
+      "relation": "manyToOne",
+      "target": "api::catalogue-engine-family.catalogue-engine-family",
+      "required": true
+    },
+    "revision": {
+      "type": "string"
+    },
+    "displacement_cc": {
+      "type": "integer",
+      "min": 1
+    },
+    "bore_mm": {
+      "type": "decimal",
+      "min": 0.001
+    },
+    "stroke_mm": {
+      "type": "decimal",
+      "min": 0.001
+    },
+    "compression_ratio": {
+      "type": "decimal",
+      "min": 0.001
+    },
+    "source_url": {
+      "type": "string",
+      "required": true
+    }
+  }
+}

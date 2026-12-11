@@ -1,0 +1,23 @@
+{
+  "kind": "collectionType",
+  "collectionName": "catalogue_bodies",
+  "info": {
+    "singularName": "catalogue-body",
+    "pluralName": "catalogue-bodies",
+    "displayName": "Catalogue Body"
+  },
+  "options": {
+    "draftAndPublish": false
+  },
+  "attributes": {
+    "catalogue_key": {
+      "type": "string",
+      "required": true,
+      "unique": true
+    },
+    "display_name": {
+      "type": "string",
+      "required": true
+    }
+  }
+}

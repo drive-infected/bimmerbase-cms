@@ -1,0 +1,159 @@
+{
+  "generations": {
+    "e38": {
+      "expected_count": 70,
+      "pages": {
+        "e38": "E38",
+        "e38-2": "E38 (2)",
+        "e38-2-pl": "E38 (2 PL)",
+        "e38-3": "E38 (3)",
+        "e38-l7": "E38 (L7)"
+      },
+      "exact_engines": {
+        "GE01": {
+          "index": "M51D25TÜ",
+          "engine": "m51d25tu"
+        },
+        "GE91": {
+          "index": "M51D25TÜ",
+          "engine": "m51d25tu"
+        }
+      }
+    },
+    "e39": {
+      "expected_count": 173,
+      "pages": {
+        "e39": "E39",
+        "e39-2": "E39 (2)"
+      },
+      "exact_engines": {
+        "DE91": {
+          "index": "S62",
+          "engine": "s62b50"
+        },
+        "DE92": {
+          "index": "S62",
+          "engine": "s62b50"
+        },
+        "DE93": {
+          "index": "S62",
+          "engine": "s62b50"
+        }
+      }
+    },
+    "e46": {
+      "expected_count": 284,
+      "pages": {
+        "e46-2": "E46 (2)",
+        "e46-2-lci": "E46 (2FL)",
+        "e46-2c": "E46 (C)",
+        "e46-c-lci": "E46 (CFL)",
+        "e46-3": "E46 (3)",
+        "e46-3-lci": "E46 (3FL)",
+        "e46-4": "E46 (4)",
+        "e46-4-lci": "E46 (4FL)",
+        "e46-5": "E46 (5)"
+      },
+      "unresolved_codes": {
+        "9252": {
+          "source_url": "https://www.bimmerarchiv.de/e-code/e46.html",
+          "reason": "Missing model, body, drivetrain, steering and market"
+        }
+      },
+      "unresolved_engine_indices": [
+        "M74D20U0"
+      ]
+    }
+  },
+  "body_styles": {
+    "Limousine": "Sedan",
+    "Touring": "Touring",
+    "Coupé": "Coupé",
+    "Cabriolet": "Convertible",
+    "Compact": "Compact"
+  },
+  "drivetrain": {
+    "Heckantrieb": "RWD",
+    "Allradantrieb": "AWD",
+    "Allrad": "AWD",
+    "Frontantrieb": "FWD"
+  },
+  "steering": {
+    "links": "LHD",
+    "rechts": "RHD"
+  },
+  "markets": {
+    "Europa": "Europe",
+    "USA": "USA",
+    "Südafrika": "South Africa",
+    "Vietnam": "Vietnam",
+    "Japan": "Japan",
+    "Mexiko": "Mexico",
+    "Thailand": "Thailand",
+    "Malaysia": "Malaysia",
+    "Indonesien": "Indonesia",
+    "Russland": "Russia",
+    "China": "China",
+    "Philippinen": "Philippines",
+    "Ägypten": "Egypt"
+  },
+  "market_regions": [
+    "Europe"
+  ],
+  "body_keys": {
+    "Sedan": "sedan",
+    "Touring": "touring",
+    "Coupé": "coupe",
+    "Convertible": "convertible",
+    "Compact": "compact"
+  },
+  "market_keys": {
+    "Europe": "europe",
+    "USA": "usa",
+    "South Africa": "south-africa",
+    "Vietnam": "vietnam",
+    "Japan": "japan",
+    "Mexico": "mexico",
+    "Thailand": "thailand",
+    "Malaysia": "malaysia",
+    "Indonesia": "indonesia",
+    "Russia": "russia",
+    "China": "china",
+    "Philippines": "philippines",
+    "Egypt": "egypt"
+  },
+  "engine_families": {
+    "M51D25TÜ": "m51",
+    "M52": "m52",
+    "M52/TU": "m52",
+    "M57D30O0": "m57",
+    "M60/1": "m60",
+    "M60/2": "m60",
+    "M62": "m62",
+    "M62/TU": "m62",
+    "M67D40O0": "m67",
+    "M73": "m73",
+    "M73/TU": "m73",
+    "M73B54": "m73",
+    "M73B54TÜ": "m73",
+    "M47D20O0": "m47",
+    "M51": "m51",
+    "M51D25 UL": "m51",
+    "M54": "m54",
+    "M57D25O0": "m57",
+    "S62": "s62",
+    "M43/TU": "m43",
+    "N42B20": "n42",
+    "N46": "n46",
+    "M47D20O1": "m47",
+    "M57D30O1": "m57",
+    "S54": "s54",
+    "N42B18": "n42",
+    "N46B18O0": "n46",
+    "N40B16": "n40",
+    "M47D20U1": "m47",
+    "M56": "m56",
+    "N46B20O1": "n46",
+    "N45B16O1": "n45"
+  }
+}
