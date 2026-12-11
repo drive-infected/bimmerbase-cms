@@ -1,0 +1,31 @@
+{
+  "kind": "collectionType",
+  "collectionName": "destination_markets",
+  "info": {
+    "singularName": "destination-market",
+    "pluralName": "destination-markets",
+    "displayName": "Destination Market"
+  },
+  "options": {
+    "draftAndPublish": false
+  },
+  "attributes": {
+    "catalogue_key": {
+      "type": "string",
+      "required": true,
+      "unique": true
+    },
+    "display_name": {
+      "type": "string",
+      "required": true
+    },
+    "territory_kind": {
+      "type": "enumeration",
+      "enum": [
+        "country",
+        "region"
+      ],
+      "required": true
+    }
+  }
+}

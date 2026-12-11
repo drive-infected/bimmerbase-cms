@@ -74,6 +74,16 @@
     "source_values": {
       "type": "json",
       "required": true
+    },
+    "body": {
+      "type": "relation",
+      "relation": "manyToOne",
+      "target": "api::catalogue-body.catalogue-body"
+    },
+    "destination_market": {
+      "type": "relation",
+      "relation": "manyToOne",
+      "target": "api::destination-market.destination-market"
     }
   }
 }

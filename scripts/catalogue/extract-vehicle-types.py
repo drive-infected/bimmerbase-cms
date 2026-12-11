@@ -4,27 +4,12 @@ import json
 import re
 from concurrent.futures import ThreadPoolExecutor
 from html.parser import HTMLParser
+from pathlib import Path
 from urllib.request import urlopen
 
-ARCHIVE_PAGES = {
-    "e38": {
-        "e38": "E38",
-        "e38-2": "E38 (2)",
-        "e38-2-pl": "E38 (2 PL)",
-        "e38-3": "E38 (3)",
-        "e38-l7": "E38 (L7)",
-    },
-    "e39": {"e39": "E39", "e39-2": "E39 (2)"},
-}
-EXPECTED_COUNTS = {"e38": 70, "e39": 173}
+CONFIG = json.loads(Path(__file__).with_name("archive-sources.json").read_text(encoding="utf-8"))
 HEADERS = ["Baujahr", "Typschlüssel", "Modell", "Karosserie", "Motor",
            "Leistung", "Antrieb", "Lenkung", "Region"]
-MARKETS = {"Europa": "Europe", "USA": "USA", "Südafrika": "South Africa",
-           "Vietnam": "Vietnam", "Japan": "Japan", "Mexiko": "Mexico", "Thailand": "Thailand",
-           "Malaysia": "Malaysia", "Indonesien": "Indonesia", "Russland": "Russia",
-           "China": "China", "Philippinen": "Philippines", "Ägypten": "Egypt"}
-
-
 class TableRows(HTMLParser):
     def __init__(self):
         super().__init__()
@@ -65,15 +50,15 @@ def extract(generation, page, execution):
             raise ValueError(f"Invalid type code at {url}: {code}")
         dates = re.fullmatch(r"(\d{4}-(?:0[1-9]|1[0-2])) - (\d{4}-(?:0[1-9]|1[0-2]))", period)
         rating = re.fullmatch(r"(\d+)\s*kW", power)
-        if (period and not dates) or (dates and dates[1] > dates[2]) or (power and not rating):
+        if (period not in ("", "- - -") and not dates) or (dates and dates[1] > dates[2]) or (power and not rating):
             raise ValueError(f"Invalid period or power for {code}: {period!r}, {power!r}")
         yield {
             "catalogue_key": f"bmw-{generation}-{code.lower()}",
             "development_code": generation.upper(), "archive_execution": execution,
-            "type_code": code, "model_designation": model, "body_style": {"Limousine": "Sedan", "Touring": "Touring"}[body],
-            "drivetrain": {"Heckantrieb": "RWD", "Allradantrieb": "AWD", "Frontantrieb": "FWD"}[drive],
-            "steering": {"links": "LHD", "rechts": "RHD"}[steering],
-            "market_label": MARKETS[market],
+            "type_code": code, "model_designation": model, "body_style": CONFIG["body_styles"][body],
+            "drivetrain": CONFIG["drivetrain"][drive],
+            "steering": CONFIG["steering"][steering],
+            "market_label": CONFIG["markets"][market],
             "production_start_month": dates[1] if dates else None,
             "production_end_month": dates[2] if dates else None,
             "engine_index_raw": engine or None, "power_kw": (int(rating[1]) or None) if rating else None,
@@ -83,12 +68,13 @@ def extract(generation, page, execution):
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("generation", choices=ARCHIVE_PAGES)
+    parser.add_argument("generation", choices=CONFIG["generations"])
     generation = parser.parse_args().generation
-    pages = ARCHIVE_PAGES[generation]
+    scope = CONFIG["generations"][generation]
+    pages = scope["pages"]
     with ThreadPoolExecutor(max_workers=len(pages)) as executor:
         results = executor.map(lambda page: list(extract(generation, page, pages[page])), pages)
         rows = [row for page_rows in results for row in page_rows]
-    if len(rows) != EXPECTED_COUNTS[generation] or len({row["type_code"] for row in rows}) != len(rows):
+    if len(rows) != scope["expected_count"] or len({row["type_code"] for row in rows}) != len(rows):
         raise ValueError(f"Unexpected count or duplicate {generation.upper()} type code")
     print(json.dumps(rows, ensure_ascii=False, indent=2))

@@ -47,3 +47,44 @@ diff -u scripts/catalogue/e39-types.json scripts/catalogue/e39-types.new.json
 NODE_ENV=catalogue-import npm run catalogue:engine-pilot -- --dry-run --e39
 NODE_ENV=catalogue-import npm run catalogue:engine-pilot -- --apply --e39
 ```
+
+## Configuring a generation
+
+Archive pages and per-generation rules are defined in archive-sources.json.
+In `generations`, list each page slug and its archive execution label, declare
+the expected number of distinct type codes, and record any open cases.
+The shared dictionaries map source labels for bodies, steering, drivetrain,
+destination territories and engine families. An exact engine assignment needs
+an expected source index and an existing engine key in the pilot manifest.
+Generation order determines the cumulative import scopes.
+
+```sh
+python3 scripts/catalogue/extract-vehicle-types.py e46 > scripts/catalogue/e46-types.new.json
+diff -u scripts/catalogue/e46-types.json scripts/catalogue/e46-types.new.json
+NODE_ENV=catalogue-import npm run catalogue:engine-pilot -- --dry-run --e46
+NODE_ENV=catalogue-import npm run catalogue:engine-pilot -- --apply --e46
+```
+
+The E46 scope covers 284 codes across nine source pages. Code 9252 is reported
+separately as an incomplete archive row. Codes EL51 and EU51 are imported as
+vehicle types. Their source engine index, M74D20U0, remains unresolved.
+
+### Vehicle type reference data
+
+- Bodies and destination markets have stable catalogue keys. The importer
+  links each type to both, retaining the labels from the archive. A territory
+  has a country or region scope. Europe remains a region.
+- Steering remains an enum on the type. The archive's left and right values
+  mean steering position. Countries and markets do not determine it.
+- A production link connects a type to a factory and records its own source
+  and period. A factory has its own key and country code for its location.
+- A transmission link belongs to an engine application. This preserves the
+  engine/gearbox pairing and records the source and period. Transmission keeps
+  its manufacturer, model and gear count. Gearbox design is a separate field
+  (for example, automated manual), allowing names such as SMG to remain
+  designations rather than generic gearbox classes.
+
+The source tables cover body, steering and destination territory. Plant lists
+in their page headers refer to whole executions and cannot establish which
+plant produced an individual type code. The pilot does not populate factory or
+transmission links from those tables.

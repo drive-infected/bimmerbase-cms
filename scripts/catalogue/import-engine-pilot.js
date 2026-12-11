@@ -3,10 +3,14 @@
 const { setTimeout: wait } = require('node:timers/promises');
 const { compileStrapi, createStrapi } = require('@strapi/strapi');
 
+const config = require('./archive-sources.json');
+
 const collections = {
   families: 'api::catalogue-engine-family.catalogue-engine-family',
   engines: 'api::catalogue-engine.catalogue-engine',
   designations: 'api::engine-designation.engine-designation',
+  bodies: 'api::catalogue-body.catalogue-body',
+  markets: 'api::destination-market.destination-market',
   types: 'api::catalogue-vehicle-type.catalogue-vehicle-type',
   applications: 'api::engine-application.engine-application',
 };
@@ -24,11 +28,13 @@ async function importPilot(strapi, manifest, apply) {
       counts[group] = { create: 0, update: 0, unchanged: 0 };
 
       for (const row of manifest[group] ?? []) {
-        const { family, engine, vehicle_type, ...data } = row;
+        const { family, engine, vehicle_type, body, destination_market, ...data } = row;
         const relations = {};
         if (family) relations.family = ids.families.get(family);
         if (engine !== undefined) relations.engine = engine ? ids.engines.get(engine) : null;
         if (vehicle_type) relations.vehicle_type = ids.types.get(vehicle_type);
+        if (body) relations.body = ids.bodies.get(body);
+        if (destination_market) relations.destination_market = ids.markets.get(destination_market);
         if (row.source_type_code) {
           const modelCode = await strapi.documents('api::model-code.model-code').findFirst({
             filters: { code: row.source_type_code },
@@ -67,14 +73,22 @@ async function importPilot(strapi, manifest, apply) {
         ids[group].set(row.catalogue_key, documentId ?? row.catalogue_key);
       }
     }
-    return { mode: apply ? 'apply' : 'dry-run', counts, missingModelCodes };
+    return {
+      mode: apply ? 'apply' : 'dry-run',
+      counts,
+      missingModelCodes,
+      unresolvedTypes: manifest.unresolvedTypes ?? [],
+      unresolvedEngineTypes: manifest.unresolvedEngineTypes ?? [],
+    };
   });
 }
 
 async function main() {
   const [mode = '--dry-run', scope = '--pilot', ...extra] = process.argv.slice(2);
-  if (extra.length || !['--apply', '--dry-run'].includes(mode) || !['--pilot', '--e38', '--e39'].includes(scope)) {
-    throw new Error('Usage: npm run catalogue:engine-pilot -- [--dry-run|--apply] [--pilot|--e38|--e39]');
+  const generation = Object.keys(config.generations).find(key => scope === `--${key}`);
+  if (extra.length || !['--apply', '--dry-run'].includes(mode) || (scope !== '--pilot' && !generation)) {
+    const scopes = ['--pilot', ...Object.keys(config.generations).map(key => `--${key}`)];
+    throw new Error(`Usage: npm run catalogue:engine-pilot -- [--dry-run|--apply] [${scopes.join('|')}]`);
   }
 
   const context = await compileStrapi();
@@ -83,7 +97,7 @@ async function main() {
     await strapi.load();
     const manifest = scope === '--pilot'
       ? require('./engine-pilot.json')
-      : require('./vehicle-manifest')(scope === '--e39');
+      : require('./vehicle-manifest')(generation);
     const result = await importPilot(strapi, manifest, mode === '--apply');
     // Strapi populates document events asynchronously after commit.
     const pool = strapi.db.connection.client.pool;
