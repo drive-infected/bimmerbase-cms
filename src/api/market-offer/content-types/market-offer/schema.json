@@ -1,0 +1,48 @@
+{
+  "kind": "collectionType",
+  "collectionName": "market_offers",
+  "info": {
+    "singularName": "market-offer",
+    "pluralName": "market-offers",
+    "displayName": "Market Offer"
+  },
+  "options": {
+    "draftAndPublish": false
+  },
+  "attributes": {
+    "catalogue_key": {
+      "type": "string",
+      "required": true,
+      "unique": true
+    },
+    "title": {
+      "type": "string",
+      "required": true
+    },
+    "execution": {
+      "type": "relation",
+      "relation": "manyToOne",
+      "target": "api::vehicle-execution.vehicle-execution",
+      "required": true
+    },
+    "destination_market": {
+      "type": "relation",
+      "relation": "manyToOne",
+      "target": "api::destination-market.destination-market",
+      "required": true
+    },
+    "vehicle_type": {
+      "type": "relation",
+      "relation": "manyToOne",
+      "target": "api::catalogue-vehicle-type.catalogue-vehicle-type"
+    },
+    "reference_date": {
+      "type": "date",
+      "required": true
+    },
+    "source_url": {
+      "type": "string",
+      "required": true
+    }
+  }
+}

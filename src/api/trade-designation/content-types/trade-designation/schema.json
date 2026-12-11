@@ -1,0 +1,29 @@
+{
+  "kind": "collectionType",
+  "collectionName": "trade_designations",
+  "info": {
+    "singularName": "trade-designation",
+    "pluralName": "trade-designations",
+    "displayName": "Trade Designation"
+  },
+  "options": {
+    "draftAndPublish": false
+  },
+  "attributes": {
+    "catalogue_key": {
+      "type": "string",
+      "required": true,
+      "unique": true
+    },
+    "generation": {
+      "type": "relation",
+      "relation": "manyToOne",
+      "target": "api::generation.generation",
+      "required": true
+    },
+    "designation": {
+      "type": "string",
+      "required": true
+    }
+  }
+}

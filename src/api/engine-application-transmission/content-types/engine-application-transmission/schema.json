@@ -41,6 +41,10 @@
       "relation": "manyToOne",
       "target": "api::transmission.transmission",
       "required": true
+    },
+    "observed_month": {
+      "type": "string",
+      "regex": "^\\d{4}-(0[1-9]|1[0-2])$"
     }
   }
 }

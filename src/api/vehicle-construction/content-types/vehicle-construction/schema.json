@@ -1,0 +1,31 @@
+{
+  "kind": "collectionType",
+  "collectionName": "vehicle_constructions",
+  "info": {
+    "singularName": "vehicle-construction",
+    "pluralName": "vehicle-constructions",
+    "displayName": "Vehicle Construction"
+  },
+  "options": {
+    "draftAndPublish": false
+  },
+  "attributes": {
+    "catalogue_key": {
+      "type": "string",
+      "required": true,
+      "unique": true
+    },
+    "generation": {
+      "type": "relation",
+      "relation": "manyToOne",
+      "target": "api::generation.generation",
+      "required": true
+    },
+    "body": {
+      "type": "relation",
+      "relation": "manyToOne",
+      "target": "api::catalogue-body.catalogue-body",
+      "required": true
+    }
+  }
+}

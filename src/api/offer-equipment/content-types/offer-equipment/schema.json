@@ -1,0 +1,49 @@
+{
+  "kind": "collectionType",
+  "collectionName": "offer_equipments",
+  "info": {
+    "singularName": "offer-equipment",
+    "pluralName": "offer-equipments",
+    "displayName": "Offer Equipment"
+  },
+  "options": {
+    "draftAndPublish": false
+  },
+  "attributes": {
+    "catalogue_key": {
+      "type": "string",
+      "required": true,
+      "unique": true
+    },
+    "offer": {
+      "type": "relation",
+      "relation": "manyToOne",
+      "target": "api::market-offer.market-offer",
+      "required": true
+    },
+    "option": {
+      "type": "relation",
+      "relation": "manyToOne",
+      "target": "api::option.option"
+    },
+    "package": {
+      "type": "relation",
+      "relation": "manyToOne",
+      "target": "api::package.package"
+    },
+    "availability": {
+      "type": "enumeration",
+      "required": true,
+      "enum": [
+        "standard",
+        "optional",
+        "package_included",
+        "unavailable"
+      ]
+    },
+    "source_url": {
+      "type": "string",
+      "required": true
+    }
+  }
+}

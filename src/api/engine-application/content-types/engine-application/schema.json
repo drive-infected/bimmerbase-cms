@@ -79,6 +79,24 @@
       "type": "relation",
       "relation": "manyToOne",
       "target": "api::catalogue-vehicle-type.catalogue-vehicle-type"
+    },
+    "power_ps": {
+      "type": "integer",
+      "min": 1
+    },
+    "power_ps_attribution": {
+      "type": "string"
+    },
+    "execution_evidence": {
+      "type": "enumeration",
+      "enum": [
+        "direct",
+        "corroborated",
+        "family_only"
+      ]
+    },
+    "execution_source_url": {
+      "type": "string"
     }
   }
 }

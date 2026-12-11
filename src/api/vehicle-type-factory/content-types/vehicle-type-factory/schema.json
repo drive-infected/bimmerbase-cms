@@ -33,14 +33,25 @@
     "vehicle_type": {
       "type": "relation",
       "relation": "manyToOne",
-      "target": "api::catalogue-vehicle-type.catalogue-vehicle-type",
-      "required": true
+      "target": "api::catalogue-vehicle-type.catalogue-vehicle-type"
     },
     "factory": {
       "type": "relation",
       "relation": "manyToOne",
       "target": "api::factory.factory",
       "required": true
+    },
+    "execution": {
+      "type": "relation",
+      "relation": "manyToOne",
+      "target": "api::vehicle-execution.vehicle-execution"
+    },
+    "evidence_scope": {
+      "type": "enumeration",
+      "enum": [
+        "type",
+        "execution_launch"
+      ]
     }
   }
 }

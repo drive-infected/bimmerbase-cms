@@ -86,6 +86,11 @@
       "relation": "manyToOne",
       "target": "api::destination-market.destination-market",
       "required": true
+    },
+    "execution": {
+      "type": "relation",
+      "relation": "manyToOne",
+      "target": "api::vehicle-execution.vehicle-execution"
     }
   }
 }
