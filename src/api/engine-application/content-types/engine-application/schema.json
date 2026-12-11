@@ -1,0 +1,80 @@
+{
+  "kind": "collectionType",
+  "collectionName": "engine_applications",
+  "info": {
+    "singularName": "engine-application",
+    "pluralName": "engine-applications",
+    "displayName": "Engine Application"
+  },
+  "options": {
+    "draftAndPublish": false
+  },
+  "attributes": {
+    "catalogue_key": {
+      "type": "string",
+      "required": true,
+      "unique": true
+    },
+    "family": {
+      "type": "relation",
+      "relation": "manyToOne",
+      "target": "api::catalogue-engine-family.catalogue-engine-family",
+      "required": true
+    },
+    "engine": {
+      "type": "relation",
+      "relation": "manyToOne",
+      "target": "api::catalogue-engine.catalogue-engine"
+    },
+    "model_code": {
+      "type": "relation",
+      "relation": "manyToOne",
+      "target": "api::model-code.model-code"
+    },
+    "source_type_code": {
+      "type": "string"
+    },
+    "development_code": {
+      "type": "string",
+      "required": true
+    },
+    "model_designation": {
+      "type": "string",
+      "required": true
+    },
+    "market_label": {
+      "type": "string"
+    },
+    "production_start_month": {
+      "type": "string",
+      "regex": "^\\d{4}-(0[1-9]|1[0-2])$"
+    },
+    "production_end_month": {
+      "type": "string",
+      "regex": "^\\d{4}-(0[1-9]|1[0-2])$"
+    },
+    "power_kw": {
+      "type": "decimal",
+      "min": 0.001
+    },
+    "power_rpm": {
+      "type": "integer",
+      "min": 1
+    },
+    "torque_nm": {
+      "type": "decimal",
+      "min": 0.001
+    },
+    "torque_rpm": {
+      "type": "integer",
+      "min": 1
+    },
+    "measurement_standard": {
+      "type": "string"
+    },
+    "source_url": {
+      "type": "string",
+      "required": true
+    }
+  }
+}

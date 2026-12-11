@@ -1,0 +1,27 @@
+{
+  "kind": "collectionType",
+  "collectionName": "catalogue_engine_families",
+  "info": {
+    "singularName": "catalogue-engine-family",
+    "pluralName": "catalogue-engine-families",
+    "displayName": "Catalogue Engine Family"
+  },
+  "options": {
+    "draftAndPublish": false
+  },
+  "attributes": {
+    "catalogue_key": {
+      "type": "string",
+      "required": true,
+      "unique": true
+    },
+    "designation": {
+      "type": "string",
+      "required": true
+    },
+    "source_url": {
+      "type": "string",
+      "required": true
+    }
+  }
+}
