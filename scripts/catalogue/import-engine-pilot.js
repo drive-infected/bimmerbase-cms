@@ -4,6 +4,7 @@ const { setTimeout: wait } = require('node:timers/promises');
 const { compileStrapi, createStrapi } = require('@strapi/strapi');
 
 const config = require('./archive-sources.json');
+const { validateManifest, auditCatalogue } = require('./catalogue-audit');
 
 const collections = {
   families: 'api::catalogue-engine-family.catalogue-engine-family',
@@ -86,18 +87,31 @@ async function importPilot(strapi, manifest, apply) {
 async function main() {
   const [mode = '--dry-run', scope = '--pilot', ...extra] = process.argv.slice(2);
   const generation = Object.keys(config.generations).find(key => scope === `--${key}`);
-  if (extra.length || !['--apply', '--dry-run'].includes(mode) || (scope !== '--pilot' && !generation)) {
+  if (extra.length || !['--apply', '--dry-run', '--audit'].includes(mode) || (scope !== '--pilot' && !generation)) {
     const scopes = ['--pilot', ...Object.keys(config.generations).map(key => `--${key}`)];
-    throw new Error(`Usage: npm run catalogue:engine-pilot -- [--dry-run|--apply] [${scopes.join('|')}]`);
+    throw new Error(`Usage: npm run catalogue:engine-pilot -- [--dry-run|--apply|--audit] [${scopes.join('|')}]`);
   }
+
+  const manifest = scope === '--pilot'
+    ? require('./engine-pilot.json')
+    : require('./vehicle-manifest')(generation);
+  validateManifest(manifest);
 
   const context = await compileStrapi();
   const strapi = createStrapi({ ...context, serveAdminPanel: false });
   try {
     await strapi.load();
-    const manifest = scope === '--pilot'
-      ? require('./engine-pilot.json')
-      : require('./vehicle-manifest')(generation);
+    if (mode === '--audit') {
+      const report = await auditCatalogue(strapi, {
+        ...collections,
+        factoryLinks: 'api::vehicle-type-factory.vehicle-type-factory',
+        transmissionLinks: 'api::engine-application-transmission.engine-application-transmission',
+      });
+      const drift = await importPilot(strapi, manifest, false);
+      console.log(JSON.stringify({ ...report, drift }, null, 2));
+      if (report.issues.length || Object.values(drift.counts).some(row => row.create || row.update)) process.exitCode = 1;
+      return;
+    }
     const result = await importPilot(strapi, manifest, mode === '--apply');
     // Strapi populates document events asynchronously after commit.
     const pool = strapi.db.connection.client.pool;

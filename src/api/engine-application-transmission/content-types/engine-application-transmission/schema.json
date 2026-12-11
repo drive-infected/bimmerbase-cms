@@ -33,12 +33,14 @@
     "engine_application": {
       "type": "relation",
       "relation": "manyToOne",
-      "target": "api::engine-application.engine-application"
+      "target": "api::engine-application.engine-application",
+      "required": true
     },
     "transmission": {
       "type": "relation",
       "relation": "manyToOne",
-      "target": "api::transmission.transmission"
+      "target": "api::transmission.transmission",
+      "required": true
     }
   }
 }

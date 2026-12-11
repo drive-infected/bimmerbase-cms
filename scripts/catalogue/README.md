@@ -88,3 +88,32 @@ The source tables cover body, steering and destination territory. Plant lists
 in their page headers refer to whole executions and cannot establish which
 plant produced an individual type code. The pilot does not populate factory or
 transmission links from those tables.
+
+## Integrity and launch readiness
+
+```sh
+NODE_ENV=catalogue-import npm run catalogue:engine-pilot -- --audit --e46
+```
+
+The audit reports missing values for each field and dry-run differences for
+the selected scope. It exits with an error if a required value is missing or
+the current database differs from the selected manifest. Missing optional
+values are counted for review. Strapi boots against the configured database,
+so run it on the catalogue staging database.
+
+A vehicle application can store a sourced power rating while the engine
+identity is unresolved. EL51 and EU51 must each retain 85 kW and the original
+index on the type. An unverified engine or family relation stays empty.
+A transmission or factory assignment requires both target relations and a
+source. Vehicle types require the normalized body and destination market.
+
+Before switching the public catalogue, review these remaining areas:
+
+| Area | Acceptance case |
+|---|---|
+| Series, generation, body execution, sales model and type | Link the actual entities and verify a model sold across body executions. The pilot still stores some of these labels as strings. |
+| Engine identity and powertrain | Verify measurements with sources, an engine variant with market-specific ratings, and a multi-component powertrain. Pilot fields such as bore and stroke have sparse data. |
+| Factory and gearbox | Import at least one type-specific source for each. Verify that an assembly plant is independent of the destination market and that an engine/gearbox pairing can be reproduced. |
+| Trim, option and package rules | Verify standard and optional equipment, substitutions, exclusions, and region/date scope against a dated order guide. |
+| Public API and frontend | Exercise both locales, navigation, search, old URLs, partial specs and errors against the new model. |
+| Release | Load the full approved source manifest in staging, verify counts and constraints, check restoration and rehearse switching the public read path. |

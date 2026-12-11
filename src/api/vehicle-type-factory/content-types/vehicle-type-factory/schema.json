@@ -33,12 +33,14 @@
     "vehicle_type": {
       "type": "relation",
       "relation": "manyToOne",
-      "target": "api::catalogue-vehicle-type.catalogue-vehicle-type"
+      "target": "api::catalogue-vehicle-type.catalogue-vehicle-type",
+      "required": true
     },
     "factory": {
       "type": "relation",
       "relation": "manyToOne",
-      "target": "api::factory.factory"
+      "target": "api::factory.factory",
+      "required": true
     }
   }
 }

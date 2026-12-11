@@ -78,12 +78,14 @@
     "body": {
       "type": "relation",
       "relation": "manyToOne",
-      "target": "api::catalogue-body.catalogue-body"
+      "target": "api::catalogue-body.catalogue-body",
+      "required": true
     },
     "destination_market": {
       "type": "relation",
       "relation": "manyToOne",
-      "target": "api::destination-market.destination-market"
+      "target": "api::destination-market.destination-market",
+      "required": true
     }
   }
 }

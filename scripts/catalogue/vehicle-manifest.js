@@ -39,10 +39,9 @@ module.exports = function vehicleManifest(scope) {
           throw new Error(`Unknown archive engine index: ${type.engine_index_raw}`);
         }
         unresolvedEngineTypes.push({ code: type.type_code, index: type.engine_index_raw });
-        continue;
       }
 
-      if (!families.has(family)) {
+      if (family && !families.has(family)) {
         families.set(family, {
           catalogue_key: family,
           designation: family.toUpperCase(),
@@ -59,7 +58,7 @@ module.exports = function vehicleManifest(scope) {
       applications.push({
         catalogue_key: `${generation}-${type.type_code.toLowerCase()}-archive`,
         vehicle_type: type.catalogue_key,
-        family,
+        ...(family && { family }),
         ...(engine && { engine }),
         source_type_code: type.type_code,
         development_code: type.development_code,

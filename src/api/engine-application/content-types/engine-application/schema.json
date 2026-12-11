@@ -18,8 +18,7 @@
     "family": {
       "type": "relation",
       "relation": "manyToOne",
-      "target": "api::catalogue-engine-family.catalogue-engine-family",
-      "required": true
+      "target": "api::catalogue-engine-family.catalogue-engine-family"
     },
     "engine": {
       "type": "relation",
