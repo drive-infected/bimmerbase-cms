@@ -23,7 +23,7 @@ and the exact variant page are retained for review.
 Refresh the extract and inspect the diff before applying it:
 
 ```sh
-python3 scripts/catalogue/extract-e38.py > scripts/catalogue/e38-types.new.json
+python3 scripts/catalogue/extract-vehicle-types.py e38 > scripts/catalogue/e38-types.new.json
 diff -u scripts/catalogue/e38-types.json scripts/catalogue/e38-types.new.json
 NODE_ENV=catalogue-import npm run catalogue:engine-pilot -- --dry-run --e38
 NODE_ENV=catalogue-import npm run catalogue:engine-pilot -- --apply --e38
@@ -34,3 +34,16 @@ E38 application. The records for GE01 and GE91 use the exact engine from the
 archive. The remaining E38 applications carry a verified family mapping and
 the original index. The importer retains an engine relation already verified by
 an editor when the manifest carries a family only.
+
+## E39 source import
+
+The E39 scope imports both documented body styles and includes E38. The three
+M5 type codes use S62B50, identified by BMW Classic. Other E39 applications
+retain the family and source index until their exact execution is confirmed.
+
+```sh
+python3 scripts/catalogue/extract-vehicle-types.py e39 > scripts/catalogue/e39-types.new.json
+diff -u scripts/catalogue/e39-types.json scripts/catalogue/e39-types.new.json
+NODE_ENV=catalogue-import npm run catalogue:engine-pilot -- --dry-run --e39
+NODE_ENV=catalogue-import npm run catalogue:engine-pilot -- --apply --e39
+```

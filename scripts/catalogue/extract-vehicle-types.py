@@ -1,21 +1,26 @@
-"""Extract E38 production types from the five archive tables."""
+"""Extract production types from the archive pages selected for a generation."""
+import argparse
 import json
 import re
 from concurrent.futures import ThreadPoolExecutor
 from html.parser import HTMLParser
 from urllib.request import urlopen
 
-PAGES = {
-    "e38": "E38",
-    "e38-2": "E38 (2)",
-    "e38-2-pl": "E38 (2 PL)",
-    "e38-3": "E38 (3)",
-    "e38-l7": "E38 (L7)",
+ARCHIVE_PAGES = {
+    "e38": {
+        "e38": "E38",
+        "e38-2": "E38 (2)",
+        "e38-2-pl": "E38 (2 PL)",
+        "e38-3": "E38 (3)",
+        "e38-l7": "E38 (L7)",
+    },
+    "e39": {"e39": "E39", "e39-2": "E39 (2)"},
 }
+EXPECTED_COUNTS = {"e38": 70, "e39": 173}
 HEADERS = ["Baujahr", "Typschlüssel", "Modell", "Karosserie", "Motor",
            "Leistung", "Antrieb", "Lenkung", "Region"]
 MARKETS = {"Europa": "Europe", "USA": "USA", "Südafrika": "South Africa",
-           "Japan": "Japan", "Mexiko": "Mexico", "Thailand": "Thailand",
+           "Vietnam": "Vietnam", "Japan": "Japan", "Mexiko": "Mexico", "Thailand": "Thailand",
            "Malaysia": "Malaysia", "Indonesien": "Indonesia", "Russland": "Russia",
            "China": "China", "Philippinen": "Philippines", "Ägypten": "Egypt"}
 
@@ -46,7 +51,7 @@ class TableRows(HTMLParser):
             self.row = None
 
 
-def extract(page):
+def extract(generation, page, execution):
     url = f"https://www.bimmerarchiv.de/e-code/{page}.html"
     with urlopen(url, timeout=30) as result:
         html = result.read().decode("utf-8")
@@ -63,9 +68,9 @@ def extract(page):
         if (period and not dates) or (dates and dates[1] > dates[2]) or (power and not rating):
             raise ValueError(f"Invalid period or power for {code}: {period!r}, {power!r}")
         yield {
-            "catalogue_key": f"bmw-e38-{code.lower()}",
-            "development_code": "E38", "archive_execution": PAGES[page],
-            "type_code": code, "model_designation": model, "body_style": {"Limousine": "Sedan"}[body],
+            "catalogue_key": f"bmw-{generation}-{code.lower()}",
+            "development_code": generation.upper(), "archive_execution": execution,
+            "type_code": code, "model_designation": model, "body_style": {"Limousine": "Sedan", "Touring": "Touring"}[body],
             "drivetrain": {"Heckantrieb": "RWD", "Allradantrieb": "AWD", "Frontantrieb": "FWD"}[drive],
             "steering": {"links": "LHD", "rechts": "RHD"}[steering],
             "market_label": MARKETS[market],
@@ -77,8 +82,13 @@ def extract(page):
 
 
 if __name__ == "__main__":
-    with ThreadPoolExecutor(max_workers=len(PAGES)) as executor:
-        rows = [row for page in executor.map(lambda p: list(extract(p)), PAGES) for row in page]
-    if len(rows) != 70 or len({row["type_code"] for row in rows}) != 70:
-        raise ValueError("Expected 70 unique E38 records")
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("generation", choices=ARCHIVE_PAGES)
+    generation = parser.parse_args().generation
+    pages = ARCHIVE_PAGES[generation]
+    with ThreadPoolExecutor(max_workers=len(pages)) as executor:
+        results = executor.map(lambda page: list(extract(generation, page, pages[page])), pages)
+        rows = [row for page_rows in results for row in page_rows]
+    if len(rows) != EXPECTED_COUNTS[generation] or len({row["type_code"] for row in rows}) != len(rows):
+        raise ValueError(f"Unexpected count or duplicate {generation.upper()} type code")
     print(json.dumps(rows, ensure_ascii=False, indent=2))

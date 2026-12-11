@@ -73,15 +73,17 @@ async function importPilot(strapi, manifest, apply) {
 
 async function main() {
   const [mode = '--dry-run', scope = '--pilot', ...extra] = process.argv.slice(2);
-  if (extra.length || !['--apply', '--dry-run'].includes(mode) || !['--pilot', '--e38'].includes(scope)) {
-    throw new Error('Usage: npm run catalogue:engine-pilot -- [--dry-run|--apply] [--pilot|--e38]');
+  if (extra.length || !['--apply', '--dry-run'].includes(mode) || !['--pilot', '--e38', '--e39'].includes(scope)) {
+    throw new Error('Usage: npm run catalogue:engine-pilot -- [--dry-run|--apply] [--pilot|--e38|--e39]');
   }
 
   const context = await compileStrapi();
   const strapi = createStrapi({ ...context, serveAdminPanel: false });
   try {
     await strapi.load();
-    const manifest = scope === '--e38' ? require('./e38-manifest') : require('./engine-pilot.json');
+    const manifest = scope === '--pilot'
+      ? require('./engine-pilot.json')
+      : require('./vehicle-manifest')(scope === '--e39');
     const result = await importPilot(strapi, manifest, mode === '--apply');
     // Strapi populates document events asynchronously after commit.
     const pool = strapi.db.connection.client.pool;
