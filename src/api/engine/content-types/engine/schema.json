@@ -59,6 +59,7 @@
       "mappedBy": "engines"
     },
     "user_cars": {
+      "private": true,
       "type": "relation",
       "relation": "oneToMany",
       "target": "api::user-car.user-car",

@@ -1,9 +1,4 @@
 'use strict';
 
-/**
- * user-car router
- */
-
-const { createCoreRouter } = require('@strapi/strapi').factories;
-
-module.exports = createCoreRouter('api::user-car.user-car');
+// Keep the collection available to editors while the personal garage is paused.
+module.exports = { routes: [] };
