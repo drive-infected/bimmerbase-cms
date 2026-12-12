@@ -1,7 +1,8 @@
 const fs = require('fs');
 
 const API = 'https://bimmerbase-api.onrender.com/api';
-const TOKEN = '6095b5449e13632bb5998a31c91fc6ad44629666142ee3a492c48bbedf53724e92d06c4537ff1bf52a502f52ee0856e57389b129eebfa0f164da999d815fbfc1d999ef09bc922089244e7f44266b56a15d92926e9ae6a3a3344f3af7d682c6f0d0924313d8d454b64359d355957369ee1afdfb7ffabe30cd6c1547cd42f31e22';
+const TOKEN = process.env.STRAPI_API_TOKEN;
+if (!TOKEN) throw new Error('Set STRAPI_API_TOKEN before running this script');
 
 const data = JSON.parse(fs.readFileSync('backup.json', 'utf-8'));
 

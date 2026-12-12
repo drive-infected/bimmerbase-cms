@@ -4,7 +4,8 @@ const fs = require('fs');
 const { execSync } = require('child_process');
 
 const API = 'https://bimmerbase-api.onrender.com/api';
-const TOKEN = 'a77965dd86efcc8ab097e93a6a2476df521de9f988cd1c5280825cfe1e1711da4168678aba25090d834eb2cde070e4f2933f47167e8dd99db46618fdab910c0b1e22e78587536c6f015d16f37e6819ea8957fae2be65be4595327b7c4a6372f9a06e62161b35fbaf7d0240e4b09aa91b5c5049b3c77dd524894c1604e6c48c35'; // Full access token
+const TOKEN = process.env.STRAPI_API_TOKEN;
+if (!TOKEN) throw new Error('Set STRAPI_API_TOKEN before running this script'); // Full access token
 
 const collections = [
   'series', 'generations', 'engines', 'engine-families', 'modifications',
