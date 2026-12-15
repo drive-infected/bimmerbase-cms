@@ -1,0 +1,307 @@
+id,origin,access,archive_label,rows,pilot_key,scope,provenance,reviewed,url
+src-89b763859b4d,vehicle-observation,indexed,,,decode,"DT65 / X4X | Разбор российского 530i, префикс X4X, без хранения VIN",Поиск / DT65 v3,2026-12-15,https://bmw5erclub.ru/forum/archive/index.php/t-5504-p-129.html
+src-848b820721ab,vehicle-observation,check,,,,render.py,render.py,2026-12-15,https://bmw5erclub.ru/forum/archive/index.php/t-5504-p-217.html
+src-6bf4f1f78645,bmw,check,,,,BMW M56 page=1,BimmerBase-engine-plan.md,2026-12-15,https://bmwtechinfo.bmwgroup.com/sib_attachments/B130107_Procedure_B.pdf
+src-4c475000a1bb,bmw,check,,,,"BMW ST041, технические данные S54 page=27",BimmerBase-engine-plan.md,2026-12-15,https://bmwtechinfo.bmwgroup.com/tech_training_manual/ST041%20E46%20M%20Complete%20Vehicle.pdf
+src-778bc0b5139b,bmw,check,,,,Проверки и обсуждения,Проверки и обсуждения,2026-12-15,https://bmwtechinfo.bmwgroup.com/tech_training_manual/ST046%20E60%20Complete%20Vehicle.pdf
+src-031e9789f653,bmw,check,,,,"BMW ST501, система обозначений page=55 | BMW ST501 page=55 | BMW ST501, применения N54/N55 page=68 | page=55",BimmerBase-engine-plan.md / engine-pilot.json,2026-12-15,https://bmwtechinfo.bmwgroup.com/tech_training_manual/ST501%20Engine%20Technology.pdf
+src-e926b1a5c750,bmw,read,,,training,"M54B30, геометрия и архитектура page=3 | training page=3 | page=3",DT65 v3 / DT65 v1 / DT65 • ранний пилот,2026-12-15,https://bmwtuning.co/wp-content/uploads/2023/08/BMW-M54-Training-Doc.pdf
+src-8ea5e14b36bf,bmw,read,,,,Проверки и обсуждения,Проверки и обсуждения,2026-12-15,https://e28goodies.com/wp-content/uploads/2016/11/m52tu-m54.pdf
+src-e684663daeef,etk,check,,,etk,Коробка A5S 325Z,DT65 v3,2026-12-15,https://en.etk.club/etk/DT65/35/24/24_1888/
+src-104f1f965a58,etk,check,,,,Проверки и обсуждения,Проверки и обсуждения,2026-12-15,https://en.etk.club/etk/DT65/35/24/24_1904/
+src-b3caea48ec75,etk,read,,,,Проверки и обсуждения,Проверки и обсуждения,2026-12-15,https://en.etk.club/etk/DT65/35/52/
+src-718714eda162,unreviewed,read,,,,"N46, Wikipedia",BimmerBase-engine-plan.md,2026-12-15,https://en.wikipedia.org/wiki/BMW_N46
+src-313c2a4334a9,bmw,read,,,ista-list,"Архив типов ISTA OSS 3.61.1.001 • вторичная копия, 177 стр. • DT65 с. 126, EA81 с. 129 | DT65 RUS, тип автоматической трансмиссии и задний привод page=126",Поиск / DT65 v3,2026-12-15,https://f80.bimmerpost.com/forums/attachment.php?attachmentid=1581421&d=1488312117
+src-dc25ccd41ccc,bmw,check,,,,"BMW ST055, зеркало page=2",BimmerBase-engine-plan.md,2026-12-15,https://ia801005.us.archive.org/11/items/BMWTechnicalTrainingDocuments/ST055%20Engine%20Electronics%20%28Archive%202%29/00_Overview.pdf
+src-764668d96ac1,etk,indexed,,,,"E26 5991, ETK / S38",Поиск,2026-12-15,https://partsouq.com/en/catalog/genuine/pick?c=BMW&model=M1+E26&ssd=%24%2AKwF4IV04eQAAAABj6N_H%24
+src-e9ebf9ed0d7d,bmw,read,,,,Проверки и обсуждения,Проверки и обсуждения,2026-12-15,https://taligentx.com/passat/maintenance/atfchange/BMW_ATF.pdf
+src-5cb21f674117,bmw,check,,,,"BMW SBT, зеркало",BimmerBase-engine-plan.md,2026-12-15,https://workshop-manuals.com/bmw/3_series_e46/316ti_n46_comp/7_si_techniques/11__engine_%28n46%29/2_sbt__engine_control_for_n45_n46__e46_e60_e81_e83_e85_e87_e90_e91_
+src-ca0ce430245d,bmw,redirect,,,,Проверки и обсуждения,Проверки и обсуждения,2026-12-15,https://workshop-manuals.com/bmw/3_series_e91/320i_n46_tour/6_si_techniques/12__engine_electrical_system_(n46)/2_sbt__engine_control_for_n45_n46__e46_e60_e81_e83_e85_e87_e90_e91_e92_e93/
+src-207767ab5e43,bimmerarchiv,indexed,,,,E24 / EA81,Поиск,2026-12-15,https://www.bimmerarchiv.de/code/ea81.html
+src-06e1a5c521d5,bimmerarchiv,read,,,,Проверки и обсуждения,Проверки и обсуждения,2026-12-15,https://www.bimmerarchiv.de/e-code
+src-01341e41d5ba,bimmerarchiv,indexed,,,,E10T / E20,Поиск,2026-12-15,https://www.bimmerarchiv.de/e-code/e10t.html
+src-050b6ef0292e,bimmerarchiv,empty,E12/1,0,,E12/1,Архив de,2026-12-15,https://www.bimmerarchiv.de/e-code/e12-1.html
+src-f123e1d1660e,bimmerarchiv,empty,E12/1S,0,,E12/1S,Архив de,2026-12-15,https://www.bimmerarchiv.de/e-code/e12-1s.html
+src-d0a9c1fcce09,bimmerarchiv,empty,E12/4,0,,E12/4,Архив de,2026-12-15,https://www.bimmerarchiv.de/e-code/e12-4.html
+src-81e9f5cf756a,bimmerarchiv,empty,E12/5,0,,E12/5,Архив de,2026-12-15,https://www.bimmerarchiv.de/e-code/e12-5.html
+src-8062652dcb7b,bimmerarchiv,empty,E12/6,0,,E12/6,Архив de,2026-12-15,https://www.bimmerarchiv.de/e-code/e12-6.html
+src-998cebb972ab,bimmerarchiv,empty,E12/8,0,,E12/8,Архив de,2026-12-15,https://www.bimmerarchiv.de/e-code/e12-8.html
+src-c8b4460235df,bimmerarchiv,table,E12,2,,E12,Архив de,2026-12-15,https://www.bimmerarchiv.de/e-code/e12.html
+src-9879ca0b5bec,bimmerarchiv,empty,E20,0,,E20,Архив de,2026-12-15,https://www.bimmerarchiv.de/e-code/e20.html
+src-bd73aa7dec82,bimmerarchiv,table,E21,7,,E21,Архив de,2026-12-15,https://www.bimmerarchiv.de/e-code/e21.html
+src-70d3326eccc7,bimmerarchiv,table,E23,51,,E23,Архив de,2026-12-15,https://www.bimmerarchiv.de/e-code/e23.html
+src-8b5789c7cbe6,bimmerarchiv,table,E24,42,,E24,Архив de,2026-12-15,https://www.bimmerarchiv.de/e-code/e24.html
+src-d7c15e0f842c,bimmerarchiv,empty,E26/1,0,,E26/1,Архив de,2026-12-15,https://www.bimmerarchiv.de/e-code/e26-1.html
+src-f9bb42deef60,bimmerarchiv,empty,E26/4,0,,E26/4,Архив de,2026-12-15,https://www.bimmerarchiv.de/e-code/e26-4.html
+src-0ef29be3fc07,bimmerarchiv,table,E28,109,,E28,Архив de,2026-12-15,https://www.bimmerarchiv.de/e-code/e28.html
+src-8f99bda529a0,bimmerarchiv,table,E30 (16),10,,E30 (16),Архив de,2026-12-15,https://www.bimmerarchiv.de/e-code/e30-16.html
+src-f6d977865490,bimmerarchiv,empty,E30/2,0,,E30/2,Архив de,2026-12-15,https://www.bimmerarchiv.de/e-code/e30-2.html
+src-bc6e37e7fd99,bimmerarchiv,table,E30 (5),22,,E30 (5),Архив de,2026-12-15,https://www.bimmerarchiv.de/e-code/e30-5.html
+src-412ad9a318ca,bimmerarchiv,table,E30 (Z),1,,E30 (Z),Архив de,2026-12-15,https://www.bimmerarchiv.de/e-code/e30-z1.html
+src-4af02e83e035,bimmerarchiv,table,E30,274,,E30,Архив de,2026-12-15,https://www.bimmerarchiv.de/e-code/e30.html
+src-f7a1df8644cf,bimmerarchiv,table,E31,23,,E31,Архив de,2026-12-15,https://www.bimmerarchiv.de/e-code/e31.html
+src-bb7fc3a05b91,bimmerarchiv,table,E32 (2),16,,E32 (2),Архив de,2026-12-15,https://www.bimmerarchiv.de/e-code/e32-2.html
+src-1b9a19e8cb6e,bimmerarchiv,table,E32 (3),1,,E32 (3),Архив de,2026-12-15,https://www.bimmerarchiv.de/e-code/e32-3.html
+src-4fa9ad6b3fbb,bimmerarchiv,table,E32,32,,E32,Архив de,2026-12-15,https://www.bimmerarchiv.de/e-code/e32.html
+src-667fa79c9e66,bimmerarchiv,table,E34 (2),33,,E34 (2),Архив de,2026-12-15,https://www.bimmerarchiv.de/e-code/e34-2.html
+src-a0ac25e8430d,bimmerarchiv,table,E34,89,,E34,Архив de,2026-12-15,https://www.bimmerarchiv.de/e-code/e34.html
+src-226593d8a95a,bimmerarchiv,table,E36 (2),51,,E36 (2),Архив de,2026-12-15,https://www.bimmerarchiv.de/e-code/e36-2.html
+src-058ea7368ec9,bimmerarchiv,table,E36 (C),40,,E36 (C),Архив de,2026-12-15,https://www.bimmerarchiv.de/e-code/e36-2c.html
+src-65f4d3e1973f,bimmerarchiv,table,E36 (3),26,,E36 (3),Архив de,2026-12-15,https://www.bimmerarchiv.de/e-code/e36-3.html
+src-ab08d6683e48,bimmerarchiv,table,E36 (4),125,,E36 (4),Архив de,2026-12-15,https://www.bimmerarchiv.de/e-code/e36-4.html
+src-4c91a1a6e939,bimmerarchiv,empty,E36/4Cab,0,,E36/4Cab,Архив de,2026-12-15,https://www.bimmerarchiv.de/e-code/e36-4cab.html
+src-2ac77a9d864d,bimmerarchiv,table,E36 (5),27,,E36 (5),Архив de,2026-12-15,https://www.bimmerarchiv.de/e-code/e36-5.html
+src-bf5fea3d4807,bimmerarchiv,table,E36 (7),27,,E36 (7),Архив de,2026-12-15,https://www.bimmerarchiv.de/e-code/e36-7.html
+src-c7f47fe9d558,bimmerarchiv,table,E36 (7C),11,,E36 (7C),Архив de,2026-12-15,https://www.bimmerarchiv.de/e-code/e36-7c.html
+src-ab9b1ba4dff5,bimmerarchiv,table,E38 (2 PL),4,,e38-types.json | E38 (2 PL),e38-types.json / Архив de,2026-12-15,https://www.bimmerarchiv.de/e-code/e38-2-pl.html
+src-7428f38673af,bimmerarchiv,table,E38 (2),24,,e38-types.json | E38 (2),e38-types.json / Архив de,2026-12-15,https://www.bimmerarchiv.de/e-code/e38-2.html
+src-bd47d328182c,bimmerarchiv,table,E38 (3),4,,e38-types.json | E38 (3),e38-types.json / Архив de,2026-12-15,https://www.bimmerarchiv.de/e-code/e38-3.html
+src-a409ed3c3b4e,bimmerarchiv,table,E38 (L7),4,,e38-types.json | E38 (L7),e38-types.json / Архив de,2026-12-15,https://www.bimmerarchiv.de/e-code/e38-l7.html
+src-b5aaf7245db3,bimmerarchiv,table,E38,34,,E38 | engine-pilot.json | e38-types.json,BimmerBase-catalogue-plan.md / engine-pilot.json / e38-types.json / Архив de,2026-12-15,https://www.bimmerarchiv.de/e-code/e38.html
+src-d498f9442548,bimmerarchiv,table,E39 (2),62,,e39-types.json | E39 (2),e39-types.json / Архив de,2026-12-15,https://www.bimmerarchiv.de/e-code/e39-2.html
+src-38c6328c2fbf,bimmerarchiv,table,E39,111,,e39-types.json | typeArchive | E39,e39-types.json / DT65 v1 / Архив de,2026-12-15,https://www.bimmerarchiv.de/e-code/e39.html
+src-2ae6d1059259,bimmerarchiv,table,E46 (2FL),19,,e46-types.json | E46 (2FL),e46-types.json / Архив de,2026-12-15,https://www.bimmerarchiv.de/e-code/e46-2-lci.html
+src-dd149cae5a62,bimmerarchiv,table,E46 (2),27,,e46-types.json | E46 (2),e46-types.json / Архив de,2026-12-15,https://www.bimmerarchiv.de/e-code/e46-2.html
+src-03f5d5e32cbb,bimmerarchiv,table,E46 (C),16,,e46-types.json | E46 (C),e46-types.json / Архив de,2026-12-15,https://www.bimmerarchiv.de/e-code/e46-2c.html
+src-d017b63522f5,bimmerarchiv,table,E46 (3FL),30,,e46-types.json | E46 (3FL),e46-types.json / Архив de,2026-12-15,https://www.bimmerarchiv.de/e-code/e46-3-lci.html
+src-a397cf08fcc7,bimmerarchiv,table,E46 (3),17,,e46-types.json | E46 (3),e46-types.json / Архив de,2026-12-15,https://www.bimmerarchiv.de/e-code/e46-3.html
+src-e97e552b77b5,bimmerarchiv,table,E46 (4FL),80,,e46-types.json | E46 (4FL),e46-types.json / Архив de,2026-12-15,https://www.bimmerarchiv.de/e-code/e46-4-lci.html
+src-43f360292b46,bimmerarchiv,table,E46 (4),64,,e46-types.json | E46 (4),e46-types.json / Архив de,2026-12-15,https://www.bimmerarchiv.de/e-code/e46-4.html
+src-88424b52b4c8,bimmerarchiv,table,E46 (5),15,,e46-types.json | E46 (5),e46-types.json / Архив de,2026-12-15,https://www.bimmerarchiv.de/e-code/e46-5.html
+src-2f19802d33e7,bimmerarchiv,table,E46 (CFL),16,,e46-types.json | E46 (CFL),e46-types.json / Архив de,2026-12-15,https://www.bimmerarchiv.de/e-code/e46-c-lci.html
+src-a288149cfba4,bimmerarchiv,check,,,,archive-sources.json,archive-sources.json,2026-12-15,https://www.bimmerarchiv.de/e-code/e46.html
+src-9e02d26ca1b0,bimmerarchiv,table,E52,2,,E52,Архив de,2026-12-15,https://www.bimmerarchiv.de/e-code/e52.html
+src-ac2f28b3e79e,bimmerarchiv,table,E53,22,,E53,Архив de,2026-12-15,https://www.bimmerarchiv.de/e-code/e53.html
+src-85d0359f9d7a,bimmerarchiv,table,E60 (M5),3,,E60 (M5),Архив de,2026-12-15,https://www.bimmerarchiv.de/e-code/e60-m5.html
+src-0ee2ab5d32e4,bimmerarchiv,table,E60,74,,E60,Архив de,2026-12-15,https://www.bimmerarchiv.de/e-code/e60.html
+src-c89dfe3fa22e,bimmerarchiv,table,E60 (MUE),71,,E60 (MUE),Архив de,2026-12-15,https://www.bimmerarchiv.de/e-code/e60n.html
+src-eead65ead8a7,bimmerarchiv,table,E61 (M5),2,,E61 (M5),Архив de,2026-12-15,https://www.bimmerarchiv.de/e-code/e61-m5.html
+src-8731d78a68ac,bimmerarchiv,table,E61,26,,E61,Архив de,2026-12-15,https://www.bimmerarchiv.de/e-code/e61.html
+src-b11691a56520,bimmerarchiv,table,E61 (MUE),31,,E61 (MUE),Архив de,2026-12-15,https://www.bimmerarchiv.de/e-code/e61n.html
+src-b1abc00151d0,bimmerarchiv,table,E63 (M6),3,,E63 (M6),Архив de,2026-12-15,https://www.bimmerarchiv.de/e-code/e63-m6.html
+src-e8b89c1e7204,bimmerarchiv,table,E63,8,,E63,Архив de,2026-12-15,https://www.bimmerarchiv.de/e-code/e63.html
+src-abdcb59ecb4b,bimmerarchiv,table,E63 (MUE),9,,E63 (MUE),Архив de,2026-12-15,https://www.bimmerarchiv.de/e-code/e63n.html
+src-de1bed570ef2,bimmerarchiv,table,E64 (M6),3,,E64 (M6),Архив de,2026-12-15,https://www.bimmerarchiv.de/e-code/e64-m6.html
+src-56bec56ca76b,bimmerarchiv,table,E64,8,,E64,Архив de,2026-12-15,https://www.bimmerarchiv.de/e-code/e64.html
+src-375026d6b162,bimmerarchiv,table,E64 (MUE),9,,E64 (MUE),Архив de,2026-12-15,https://www.bimmerarchiv.de/e-code/e64n.html
+src-272361b47626,bimmerarchiv,table,E65,26,,E65,Архив de,2026-12-15,https://www.bimmerarchiv.de/e-code/e65.html
+src-3dbc07647931,bimmerarchiv,table,E66,27,,E66,Архив de,2026-12-15,https://www.bimmerarchiv.de/e-code/e66.html
+src-db88d0e6dde2,bimmerarchiv,table,E67,8,,E67,Архив de,2026-12-15,https://www.bimmerarchiv.de/e-code/e67.html
+src-e273ee81c166,bimmerarchiv,table,E68,1,,E68,Архив de,2026-12-15,https://www.bimmerarchiv.de/e-code/e68.html
+src-15957a44b08c,bimmerarchiv,table,E70 (MUE),14,,E70 (MUE),Архив de,2026-12-15,https://www.bimmerarchiv.de/e-code/e70-lci.html
+src-18a8a1132884,bimmerarchiv,table,E70 (X5M),3,,E70 (X5M),Архив de,2026-12-15,https://www.bimmerarchiv.de/e-code/e70-x5m.html
+src-927de6c0276a,bimmerarchiv,table,E70,11,,E70,Архив de,2026-12-15,https://www.bimmerarchiv.de/e-code/e70.html
+src-0d6efff7c162,bimmerarchiv,table,E71 (X6M),3,,E71 (X6M),Архив de,2026-12-15,https://www.bimmerarchiv.de/e-code/e71-x6m.html
+src-78857d973d66,bimmerarchiv,table,E71,20,,E71,Архив de,2026-12-15,https://www.bimmerarchiv.de/e-code/e71.html
+src-4262cf87e37d,bimmerarchiv,table,E72,2,,E72,Архив de,2026-12-15,https://www.bimmerarchiv.de/e-code/e72.html
+src-6b8100c9bc14,bimmerarchiv,table,E81,24,,E81,Архив de,2026-12-15,https://www.bimmerarchiv.de/e-code/e81.html
+src-28b7852f6faa,bimmerarchiv,empty,E82 (MUE),0,,E82 (MUE),Архив de,2026-12-15,https://www.bimmerarchiv.de/e-code/e82-lci.html
+src-c95bb849c6df,bimmerarchiv,table,E82,22,,E82,Архив de,2026-12-15,https://www.bimmerarchiv.de/e-code/e82.html
+src-851fb97e8868,bimmerarchiv,table,E82 (M),3,,E82 (M),Архив de,2026-12-15,https://www.bimmerarchiv.de/e-code/e82m.html
+src-27dc33c7b985,bimmerarchiv,table,E83,15,,E83,Архив de,2026-12-15,https://www.bimmerarchiv.de/e-code/e83.html
+src-6419f3fd5424,bimmerarchiv,table,E83 (MUE),25,,E83 (MUE),Архив de,2026-12-15,https://www.bimmerarchiv.de/e-code/e83n.html
+src-a1622527992e,bimmerarchiv,table,E84,64,,E84,Архив de,2026-12-15,https://www.bimmerarchiv.de/e-code/e84.html
+src-389f17ec4422,bimmerarchiv,table,E85 (M),3,,E85 (M),Архив de,2026-12-15,https://www.bimmerarchiv.de/e-code/e85-m.html
+src-6059594cd6cf,bimmerarchiv,table,E85,18,,E85,Архив de,2026-12-15,https://www.bimmerarchiv.de/e-code/e85.html
+src-c7eaa8f28744,bimmerarchiv,table,E86 (M),3,,E86 (M),Архив de,2026-12-15,https://www.bimmerarchiv.de/e-code/e86-m.html
+src-e3a4e36e3236,bimmerarchiv,table,E86,3,,E86,Архив de,2026-12-15,https://www.bimmerarchiv.de/e-code/e86.html
+src-f68ecb447df3,bimmerarchiv,table,E87,12,,E87,Архив de,2026-12-15,https://www.bimmerarchiv.de/e-code/e87.html
+src-487745fed950,bimmerarchiv,table,E87 (MUE),24,,E87 (MUE),Архив de,2026-12-15,https://www.bimmerarchiv.de/e-code/e87n.html
+src-6d99980f0156,bimmerarchiv,table,E88,24,,E88,Архив de,2026-12-15,https://www.bimmerarchiv.de/e-code/e88.html
+src-730ede3c4692,bimmerarchiv,table,E89,18,,E89,Архив de,2026-12-15,https://www.bimmerarchiv.de/e-code/e89.html
+src-5c83e24f201e,bimmerarchiv,table,E90 (M3),8,,E90 (M3),Архив de,2026-12-15,https://www.bimmerarchiv.de/e-code/e90-m3.html
+src-2ada7a96f5d0,bimmerarchiv,table,E90,129,,E90,Архив de,2026-12-15,https://www.bimmerarchiv.de/e-code/e90.html
+src-379646e2b1ed,bimmerarchiv,table,E90 (MUE),125,,E90 (MUE),Архив de,2026-12-15,https://www.bimmerarchiv.de/e-code/e90n.html
+src-737ae6d36133,bimmerarchiv,table,E91,53,,E91,Архив de,2026-12-15,https://www.bimmerarchiv.de/e-code/e91.html
+src-a045b46409a5,bimmerarchiv,table,E91 (MUE),50,,E91 (MUE),Архив de,2026-12-15,https://www.bimmerarchiv.de/e-code/e91n.html
+src-aa3ea0580d42,bimmerarchiv,table,E92 (M3),6,,E92 (M3),Архив de,2026-12-15,https://www.bimmerarchiv.de/e-code/e92-m3.html
+src-610f1fe5dda1,bimmerarchiv,table,E92,41,,E92,Архив de,2026-12-15,https://www.bimmerarchiv.de/e-code/e92.html
+src-f1ad3a0c8dfa,bimmerarchiv,table,E92 (MUE),40,,E92 (MUE),Архив de,2026-12-15,https://www.bimmerarchiv.de/e-code/e92n.html
+src-d64a6460da7d,bimmerarchiv,table,E93 (M3),6,,E93 (M3),Архив de,2026-12-15,https://www.bimmerarchiv.de/e-code/e93-m3.html
+src-093829d5a0b1,bimmerarchiv,table,E93,27,,E93,Архив de,2026-12-15,https://www.bimmerarchiv.de/e-code/e93.html
+src-13c07fbbb463,bimmerarchiv,table,E93 (MUE),27,,E93 (MUE),Архив de,2026-12-15,https://www.bimmerarchiv.de/e-code/e93n.html
+src-6338ccb2c4fa,bimmerarchiv,read,,,,"N46, Bimmerarchiv",BimmerBase-engine-plan.md,2026-12-15,https://www.bimmerarchiv.de/m-code/n46/
+src-56dbd5491573,bimmerarchiv,read,,,,Проверки и обсуждения,Проверки и обсуждения,2026-12-15,https://www.bimmerarchive.org/e-code/
+src-dba75f96d94a,bimmerarchiv,table,E12,2,,E12,Архив en,2026-12-15,https://www.bimmerarchive.org/e-code/e12.html
+src-3fd25543e27e,bimmerarchiv,empty,E20,0,,E20,Поиск,2026-12-15,https://www.bimmerarchive.org/e-code/e20.html
+src-c289481bc71d,bimmerarchiv,table,E21,7,,E21,Архив en,2026-12-15,https://www.bimmerarchive.org/e-code/e21.html
+src-05f871694c4d,bimmerarchiv,table,E23,51,,E23,Архив en,2026-12-15,https://www.bimmerarchive.org/e-code/e23.html
+src-e4c0cddeb391,bimmerarchiv,table,E24,42,,E24,Архив en,2026-12-15,https://www.bimmerarchive.org/e-code/e24.html
+src-2167f4febb0b,bimmerarchiv,table,E28,109,,E28,Архив en,2026-12-15,https://www.bimmerarchive.org/e-code/e28.html
+src-a855103fab92,bimmerarchiv,table,E30 (16),10,,E30 (16),Архив en,2026-12-15,https://www.bimmerarchive.org/e-code/e30-16.html
+src-797dceca411f,bimmerarchiv,table,E30 (5),22,,E30 (5),Архив en,2026-12-15,https://www.bimmerarchive.org/e-code/e30-5.html
+src-6229ef9df25d,bimmerarchiv,table,E30 (Z),1,,E30 (Z),Архив en,2026-12-15,https://www.bimmerarchive.org/e-code/e30-z1.html
+src-250ff4355d52,bimmerarchiv,table,E30,274,,E30,Архив en,2026-12-15,https://www.bimmerarchive.org/e-code/e30.html
+src-1afaa4c0de96,bimmerarchiv,table,E31,23,,E31,Архив en,2026-12-15,https://www.bimmerarchive.org/e-code/e31.html
+src-4fba10151188,bimmerarchiv,table,E32 (2),16,,E32 (2),Архив en,2026-12-15,https://www.bimmerarchive.org/e-code/e32-2.html
+src-3b8938fda752,bimmerarchiv,table,E32 (3),1,,E32 (3),Архив en,2026-12-15,https://www.bimmerarchive.org/e-code/e32-3.html
+src-eec3de62322c,bimmerarchiv,table,E32,32,,E32,Архив en,2026-12-15,https://www.bimmerarchive.org/e-code/e32.html
+src-28054f9302a9,bimmerarchiv,table,E34 (2),33,,E34 (2),Архив en,2026-12-15,https://www.bimmerarchive.org/e-code/e34-2.html
+src-968bbc0fa6df,bimmerarchiv,table,E34,89,,E34,Архив en,2026-12-15,https://www.bimmerarchive.org/e-code/e34.html
+src-6d44d3b87151,bimmerarchiv,table,E36 (2),51,,E36 (2),Архив en,2026-12-15,https://www.bimmerarchive.org/e-code/e36-2.html
+src-0d737032fbd5,bimmerarchiv,table,E36 (C),40,,E36 (C),Архив en,2026-12-15,https://www.bimmerarchive.org/e-code/e36-2c.html
+src-6bfcf8f6030c,bimmerarchiv,table,E36 (3),26,,E36 (3),Архив en,2026-12-15,https://www.bimmerarchive.org/e-code/e36-3.html
+src-fb5a398847c2,bimmerarchiv,table,E36 (4),125,,E36 (4),Архив en,2026-12-15,https://www.bimmerarchive.org/e-code/e36-4.html
+src-e1013d11c521,bimmerarchiv,table,E36 (5),27,,E36 (5),Архив en,2026-12-15,https://www.bimmerarchive.org/e-code/e36-5.html
+src-ad1147a85b36,bimmerarchiv,table,E36 (7),27,,E36 (7),Архив en,2026-12-15,https://www.bimmerarchive.org/e-code/e36-7.html
+src-9e6a95a6c661,bimmerarchiv,table,E36 (7C),11,,E36 (7C),Архив en,2026-12-15,https://www.bimmerarchive.org/e-code/e36-7c.html
+src-9acdd5528eae,bimmerarchiv,table,E38 (2 PL),4,,E38 (2 PL),Архив en,2026-12-15,https://www.bimmerarchive.org/e-code/e38-2-pl.html
+src-046d2750cecb,bimmerarchiv,table,E38 (2),24,,E38 (2),Архив en,2026-12-15,https://www.bimmerarchive.org/e-code/e38-2.html
+src-5842fe39db8d,bimmerarchiv,table,E38 (3),4,,E38 (3),Архив en,2026-12-15,https://www.bimmerarchive.org/e-code/e38-3.html
+src-29ca3ab69e33,bimmerarchiv,table,E38 (L7),4,,E38 (L7),Архив en,2026-12-15,https://www.bimmerarchive.org/e-code/e38-l7.html
+src-50ce86bb0806,bimmerarchiv,table,E38,34,,E38,Архив en,2026-12-15,https://www.bimmerarchive.org/e-code/e38.html
+src-0bba9231a3b9,bimmerarchiv,table,E39 (2),62,,E39 (2),Архив en,2026-12-15,https://www.bimmerarchive.org/e-code/e39-2.html
+src-01ddc8939dd0,bimmerarchiv,table,E39,111,archive,"DT65, рынок, привод, руль, период, 170 кВт | E39",DT65 v3 / Архив en,2026-12-15,https://www.bimmerarchive.org/e-code/e39.html
+src-a0e59d3f9bf5,bimmerarchiv,table,E46 (2FL),19,,E46 (2FL),Архив en,2026-12-15,https://www.bimmerarchive.org/e-code/e46-2-lci.html
+src-bb523b862390,bimmerarchiv,table,E46 (2),27,,E46 (2),Архив en,2026-12-15,https://www.bimmerarchive.org/e-code/e46-2.html
+src-186da9db526c,bimmerarchiv,table,E46 (C),16,,E46 (C),Архив en,2026-12-15,https://www.bimmerarchive.org/e-code/e46-2c.html
+src-1bfc440c4e30,bimmerarchiv,table,E46 (3FL),30,,"E46 Touring, Bimmerarchive | E46 (3FL)",BimmerBase-engine-plan.md / Архив en,2026-12-15,https://www.bimmerarchive.org/e-code/e46-3-lci.html
+src-9db628bce741,bimmerarchiv,table,E46 (3),17,,E46 (3),Архив en,2026-12-15,https://www.bimmerarchive.org/e-code/e46-3.html
+src-82bd05f065df,bimmerarchiv,table,E46 (4FL),80,,E46 (4FL),Архив en,2026-12-15,https://www.bimmerarchive.org/e-code/e46-4-lci.html
+src-db1112001602,bimmerarchiv,table,E46 (4),64,,E46 (4),Архив en,2026-12-15,https://www.bimmerarchive.org/e-code/e46-4.html
+src-62703068f739,bimmerarchiv,table,E46 (5),15,,E46 (5),Архив en,2026-12-15,https://www.bimmerarchive.org/e-code/e46-5.html
+src-b16287f13122,bimmerarchiv,table,E46 (CFL),16,,E46 (CFL),Архив en,2026-12-15,https://www.bimmerarchive.org/e-code/e46-c-lci.html
+src-045d914fa11f,bimmerarchiv,table,E52,2,,E52,Архив en,2026-12-15,https://www.bimmerarchive.org/e-code/e52.html
+src-21bdba30d9bd,bimmerarchiv,table,E53,22,,E53,Архив en,2026-12-15,https://www.bimmerarchive.org/e-code/e53.html
+src-6463e32bbc67,bimmerarchiv,table,E60 (M5),3,,E60 (M5),Архив en,2026-12-15,https://www.bimmerarchive.org/e-code/e60-m5.html
+src-87ef81c19ded,bimmerarchiv,table,E60,74,,E60,Архив en,2026-12-15,https://www.bimmerarchive.org/e-code/e60.html
+src-278a136cb629,bimmerarchiv,table,E60 (MUE),71,,E60 (MUE),Архив en,2026-12-15,https://www.bimmerarchive.org/e-code/e60n.html
+src-230d7bb2b582,bimmerarchiv,table,E61 (M5),2,,E61 (M5),Архив en,2026-12-15,https://www.bimmerarchive.org/e-code/e61-m5.html
+src-9034d016f49a,bimmerarchiv,table,E61,26,,E61,Архив en,2026-12-15,https://www.bimmerarchive.org/e-code/e61.html
+src-3bdb533f1b4e,bimmerarchiv,table,E61 (MUE),31,,E61 (MUE),Архив en,2026-12-15,https://www.bimmerarchive.org/e-code/e61n.html
+src-1b976e0d71f2,bimmerarchiv,table,E63 (M6),3,,E63 (M6),Архив en,2026-12-15,https://www.bimmerarchive.org/e-code/e63-m6.html
+src-cdc8ef859f7e,bimmerarchiv,table,E63,8,,E63,Архив en,2026-12-15,https://www.bimmerarchive.org/e-code/e63.html
+src-51c5af2d8272,bimmerarchiv,table,E63 (MUE),9,,E63 (MUE),Архив en,2026-12-15,https://www.bimmerarchive.org/e-code/e63n.html
+src-6f86202df9db,bimmerarchiv,table,E64 (M6),3,,E64 (M6),Архив en,2026-12-15,https://www.bimmerarchive.org/e-code/e64-m6.html
+src-83376bbd6cb1,bimmerarchiv,table,E64,8,,E64,Архив en,2026-12-15,https://www.bimmerarchive.org/e-code/e64.html
+src-ab67f92e7f8b,bimmerarchiv,table,E64 (MUE),9,,E64 (MUE),Архив en,2026-12-15,https://www.bimmerarchive.org/e-code/e64n.html
+src-51bc4e6f7a42,bimmerarchiv,table,E65,26,,E65,Архив en,2026-12-15,https://www.bimmerarchive.org/e-code/e65.html
+src-405a056f1a8e,bimmerarchiv,table,E66,27,,E66,Архив en,2026-12-15,https://www.bimmerarchive.org/e-code/e66.html
+src-8722c0ff4eec,bimmerarchiv,table,E67,8,,E67,Архив en,2026-12-15,https://www.bimmerarchive.org/e-code/e67.html
+src-10c31d4baf25,bimmerarchiv,table,E68,1,,E68,Архив en,2026-12-15,https://www.bimmerarchive.org/e-code/e68.html
+src-b6bf8a30274c,bimmerarchiv,table,E70 (MUE),14,,E70 (MUE),Архив en,2026-12-15,https://www.bimmerarchive.org/e-code/e70-lci.html
+src-d73a192ba988,bimmerarchiv,table,E70 (X5M),3,,E70 (X5M),Архив en,2026-12-15,https://www.bimmerarchive.org/e-code/e70-x5m.html
+src-8d39b1208e29,bimmerarchiv,table,E70,11,,E70,Архив en,2026-12-15,https://www.bimmerarchive.org/e-code/e70.html
+src-d046a07aef1b,bimmerarchiv,table,E71 (X6M),3,,E71 (X6M),Архив en,2026-12-15,https://www.bimmerarchive.org/e-code/e71-x6m.html
+src-0068d07851e0,bimmerarchiv,table,E71,20,,E71,Архив en,2026-12-15,https://www.bimmerarchive.org/e-code/e71.html
+src-05c8a132ddf3,bimmerarchiv,table,E72,2,,E72,Архив en,2026-12-15,https://www.bimmerarchive.org/e-code/e72.html
+src-1558e50a3740,bimmerarchiv,table,E81,24,,E81,Архив en,2026-12-15,https://www.bimmerarchive.org/e-code/e81.html
+src-e2adf15e4cf7,bimmerarchiv,empty,E82 (MUE),0,,E82 (MUE),Архив en,2026-12-15,https://www.bimmerarchive.org/e-code/e82-lci.html
+src-8b292af4737d,bimmerarchiv,table,E82,22,,E82,Архив en,2026-12-15,https://www.bimmerarchive.org/e-code/e82.html
+src-98da888f5a7a,bimmerarchiv,table,E82 (M),3,,E82 (M),Архив en,2026-12-15,https://www.bimmerarchive.org/e-code/e82m.html
+src-90e11efa91b4,bimmerarchiv,table,E83,15,,E83,Архив en,2026-12-15,https://www.bimmerarchive.org/e-code/e83.html
+src-3b898362ebbf,bimmerarchiv,table,E83 (MUE),25,,E83 (MUE),Архив en,2026-12-15,https://www.bimmerarchive.org/e-code/e83n.html
+src-a6b44b313397,bimmerarchiv,table,E84,64,,E84,Архив en,2026-12-15,https://www.bimmerarchive.org/e-code/e84.html
+src-816ea48367b8,bimmerarchiv,table,E85 (M),3,,E85 (M),Архив en,2026-12-15,https://www.bimmerarchive.org/e-code/e85-m.html
+src-a78058886f88,bimmerarchiv,table,E85,18,,E85,Архив en,2026-12-15,https://www.bimmerarchive.org/e-code/e85.html
+src-a97e46c17ced,bimmerarchiv,table,E86 (M),3,,E86 (M),Архив en,2026-12-15,https://www.bimmerarchive.org/e-code/e86-m.html
+src-27cc3029e4dd,bimmerarchiv,table,E86,3,,E86,Архив en,2026-12-15,https://www.bimmerarchive.org/e-code/e86.html
+src-d8056b83b499,bimmerarchiv,table,E87,12,,E87,Архив en,2026-12-15,https://www.bimmerarchive.org/e-code/e87.html
+src-9bd13320e082,bimmerarchiv,table,E87 (MUE),24,,E87 (MUE),Архив en,2026-12-15,https://www.bimmerarchive.org/e-code/e87n.html
+src-4b22fe54081a,bimmerarchiv,table,E88,24,,E88,Архив en,2026-12-15,https://www.bimmerarchive.org/e-code/e88.html
+src-a8088c6f5f14,bimmerarchiv,table,E89,18,,E89,Архив en,2026-12-15,https://www.bimmerarchive.org/e-code/e89.html
+src-f9f08499994f,bimmerarchiv,table,E90 (M3),8,,E90 (M3),Архив en,2026-12-15,https://www.bimmerarchive.org/e-code/e90-m3.html
+src-4b06544bff19,bimmerarchiv,table,E90,129,,E90,Архив en,2026-12-15,https://www.bimmerarchive.org/e-code/e90.html
+src-f9802850b73b,bimmerarchiv,table,E90 (MUE),125,,E90 (MUE),Архив en,2026-12-15,https://www.bimmerarchive.org/e-code/e90n.html
+src-62a47156ee2c,bimmerarchiv,table,E91,53,,E91,Архив en,2026-12-15,https://www.bimmerarchive.org/e-code/e91.html
+src-0e8ed21fd936,bimmerarchiv,table,E91 (MUE),50,,E91 (MUE),Архив en,2026-12-15,https://www.bimmerarchive.org/e-code/e91n.html
+src-c82db3147c94,bimmerarchiv,table,E92 (M3),6,,E92 (M3),Архив en,2026-12-15,https://www.bimmerarchive.org/e-code/e92-m3.html
+src-3aee645a3780,bimmerarchiv,table,E92,41,,E92,Архив en,2026-12-15,https://www.bimmerarchive.org/e-code/e92.html
+src-7a34ae6e381e,bimmerarchiv,table,E92 (MUE),40,,E92 (MUE),Архив en,2026-12-15,https://www.bimmerarchive.org/e-code/e92n.html
+src-d012627dcef9,bimmerarchiv,table,E93 (M3),6,,E93 (M3),Архив en,2026-12-15,https://www.bimmerarchive.org/e-code/e93-m3.html
+src-e4b9e246c4b6,bimmerarchiv,table,E93,27,,E93,Архив en,2026-12-15,https://www.bimmerarchive.org/e-code/e93.html
+src-a99b8fde28ca,bimmerarchiv,table,E93 (MUE),27,,E93 (MUE),Архив en,2026-12-15,https://www.bimmerarchive.org/e-code/e93n.html
+src-10ceb430dd7b,bimmerarchiv,read,,,,Проверки и обсуждения,Проверки и обсуждения,2026-12-15,https://www.bimmerarchive.org/m-code/n46/
+src-16ad61ae073a,bmw,check,,,,"каталог BMW E90, стр. 15 page=15",BimmerBase-engine-plan.md,2026-12-15,https://www.bmw-serie3.com/doc/e90/e90_c_2005.pdf
+src-435367c5d0ce,bmw,check,,,,BMW Australia page=4,BimmerBase-catalogue-plan.md,2026-12-15,https://www.bmw.com/content/dam/bmw/marketAU/common/images/BMW_3_Series_Sedan_Specification_Guide_G20.pdf.asset.1646281922906.pdf
+src-68754dd2706d,bmw,asset,,,,render.py,render.py,2026-12-15,https://www.bmwgroup-classic.com/content/dam/grpw/websites/bmwgroup-classic_com/productcatalog2/images_pc/AF-45965-1.png/jcr%3Acontent/renditions/original
+src-1a8badd23c9d,bmw,indexed,,,,E34,Поиск,2026-12-15,https://www.bmwgroup-classic.com/en/models/bmw-classics/product-description-page.ad-10-0.bmw-5-series-e34.html
+src-6006431e3ebe,bmw,indexed,,,,E21 323i,Поиск,2026-12-15,https://www.bmwgroup-classic.com/en/models/bmw-classics/product-description-page.ad-102-1.bmw-323i-e21.html
+src-34ccfea879be,bmw,read,,,,render.py | E39,render.py / Поиск,2026-12-15,https://www.bmwgroup-classic.com/en/models/bmw-classics/product-description-page.ad-11-0.bmw-5-series-e39.html
+src-79a0a4b90aca,bmw,indexed,,,,E24,Поиск,2026-12-15,https://www.bmwgroup-classic.com/en/models/bmw-classics/product-description-page.ad-12-0.bmw-6-series-e24.html
+src-5ed7820e2b40,bmw,indexed,,,,E68,Поиск,2026-12-15,https://www.bmwgroup-classic.com/en/models/bmw-classics/product-description-page.ad-1218-1.bmw-hydrogen-7-e68.html
+src-6a17520327da,bmw,indexed,,,,E86,Поиск,2026-12-15,https://www.bmwgroup-classic.com/en/models/bmw-classics/product-description-page.ad-1259-1.bmw-z4-3-0si-coupe-e86.html
+src-bf21eca96697,bmw,read,,,,Проверки и обсуждения | E12,Проверки и обсуждения / Поиск,2026-12-15,https://www.bmwgroup-classic.com/en/models/bmw-classics/product-description-page.ad-1353-1.bmw-5-series-sedan-e12.html
+src-883d811d9b93,bmw,indexed,,,,E23,Поиск,2026-12-15,https://www.bmwgroup-classic.com/en/models/bmw-classics/product-description-page.ad-1356-1.bmw-7-series-sedan-e23.html
+src-d1597079834e,bmw,indexed,,,,E32,Поиск,2026-12-15,https://www.bmwgroup-classic.com/en/models/bmw-classics/product-description-page.ad-1357-1.bmw-7-series-sedan-e32.html
+src-6eb95910f1a6,bmw,indexed,,,,E65,Поиск,2026-12-15,https://www.bmwgroup-classic.com/en/models/bmw-classics/product-description-page.ad-1359-1.bmw-7-series-sedan-e65.html
+src-f4dca23f8529,bmw,indexed,,,,E38,Поиск,2026-12-15,https://www.bmwgroup-classic.com/en/models/bmw-classics/product-description-page.ad-15-1.bmw-7-series-e38.html
+src-4ba36766b053,bmw,read,,,,m5 | DT65 • ранний пилот,DT65 v1 / DT65 • ранний пилот,2026-12-15,https://www.bmwgroup-classic.com/en/models/bmw-classics/product-description-page.ad-1569-1.bmw-m5-e39.html
+src-b009e0b32542,bmw,indexed,,,,E31,Поиск,2026-12-15,https://www.bmwgroup-classic.com/en/models/bmw-classics/product-description-page.ad-16-0.bmw-8-series-e31.html
+src-3aab1c384e26,bmw,indexed,,,,E21,Поиск,2026-12-15,https://www.bmwgroup-classic.com/en/models/bmw-classics/product-description-page.ad-2-1.bmw-3-series-e21.html
+src-6d8d42c597b9,bmw,read,,,,Z3 | engine-pilot.json,BimmerBase-catalogue-plan.md / engine-pilot.json,2026-12-15,https://www.bmwgroup-classic.com/en/models/bmw-classics/product-description-page.ad-23-10.bmw-z3-coupe-3-0i-e36.html
+src-38ebd56a1e8f,bmw,indexed,,,,E26,Поиск,2026-12-15,https://www.bmwgroup-classic.com/en/models/bmw-classics/product-description-page.ad-234-1.bmw-m1-e26.html
+src-1766e3555a4f,bmw,read,,,,engine-pilot.json,engine-pilot.json,2026-12-15,https://www.bmwgroup-classic.com/en/models/bmw-classics/product-description-page.ad-243-1.bmw-m5-e39.content.html
+src-56ef8d8008e8,bmw,read,,,,M1,BimmerBase-catalogue-plan.md,2026-12-15,https://www.bmwgroup-classic.com/en/models/bmw-classics/product-description-page.ad-2747-1.bmw-m1-e26.html
+src-011d96b6c75e,bmw,read,,,,Проверки и обсуждения,Проверки и обсуждения,2026-12-15,https://www.bmwgroup-classic.com/en/models/bmw-classics/product-description-page.ad-2748-1.bmw-m1-e26-model-series.html
+src-a1161ea47c66,bmw,read,,,,Z8 | E52,BimmerBase-catalogue-plan.md / Поиск,2026-12-15,https://www.bmwgroup-classic.com/en/models/bmw-classics/product-description-page.ad-2752-1.bmw-z8-series-e52.html
+src-18f01023887f,bmw,indexed,,,,E30,Поиск,2026-12-15,https://www.bmwgroup-classic.com/en/models/bmw-classics/product-description-page.ad-3-0.bmw-3-series-e30.html
+src-92ba5c4f8db5,bmw,read,,,,BMW Classic E36 | E36,BimmerBase-catalogue-plan.md / Поиск,2026-12-15,https://www.bmwgroup-classic.com/en/models/bmw-classics/product-description-page.ad-4-1.bmw-3-series-e36.html
+src-1187a0c2adc3,bmw,indexed,,,,E20,Поиск,2026-12-15,https://www.bmwgroup-classic.com/en/models/bmw-classics/product-description-page.ad-45-1.bmw-2002-turbo.html
+src-cbe2883505a1,bmw,read,,,,E46,BimmerBase-catalogue-plan.md,2026-12-15,https://www.bmwgroup-classic.com/en/models/bmw-classics/product-description-page.ad-5-1.bmw-3-series-e46.html
+src-7d1052ae77a7,bmw,read,,,,Проверки и обсуждения,Проверки и обсуждения,2026-12-15,https://www.bmwgroup-classic.com/en/models/bmw-classics/product-description-page.ad-523-1.bmw-5-series-sedan-e39.html
+src-fc178ab0d9be,bmw,read,,,,touring | DT65 • ранний пилот,DT65 v1 / DT65 • ранний пилот,2026-12-15,https://www.bmwgroup-classic.com/en/models/bmw-classics/product-description-page.ad-649-1.bmw-530i-touring-e39.html
+src-512bd3152660,bmw,indexed,,,,E85,Поиск,2026-12-15,https://www.bmwgroup-classic.com/en/models/bmw-classics/product-description-page.ad-858-1.bmw-z4-3-0i-e85.html
+src-ca52fbf7f31a,bmw,indexed,,,,E66,Поиск,2026-12-15,https://www.bmwgroup-classic.com/en/models/bmw-classics/product-description-page.ad-860-1.bmw-760li-e66.html
+src-092620602251,bmw,indexed,,,,E46,Поиск,2026-12-15,https://www.bmwgroup-classic.com/en/models/bmw-classics/product-description-page.ad-867-1.bmw-330i-e46.html
+src-dd32f18b8ce2,bmw,indexed,,,,E28,Поиск,2026-12-15,https://www.bmwgroup-classic.com/en/models/bmw-classics/product-description-page.ad-9-0.bmw-5-series-e28.html
+src-51c8a4cdf2ac,bmw,indexed,,,,E53,Поиск,2026-12-15,https://www.bmwgroup-classic.com/en/models/bmw-classics/product-description-page.ad-916-1.bmw-x5-4-6is-e53.html
+src-d668d1ed5e34,bmw,read,,,classic,"render.py | E39 530i, 2979 см³, 231 л.с. | saloon | DT65 • ранний пилот",render.py / DT65 v3 / DT65 v1 / DT65 • ранний пилот,2026-12-15,https://www.bmwgroup-classic.com/en/models/bmw-classics/product-description-page.ad-926-1.bmw-530i-e39.html
+src-0f772d8d899c,bmw,read,,,,BMW Group Archive,BimmerBase-catalogue-plan.md,2026-12-15,https://www.bmwgroup-classic.com/en/services/archive.html
+src-1679101f73dc,wmi-register,indexed,,,wmi,"X4X / Автотор page=1 | Идентификатор производителя, без привязки к периоду выпуска E39 page=1",Поиск / DT65 v3,2026-12-15,https://www.centrinvest.ru/files/services/fiz/pdf/avto_gos_prog_list.pdf
+src-d5c9c16b2e4c,bmw,indexed,,,,E60 page=16 | E61 page=18 | E64 page=23 | E83 page=14 | E87 page=1,Поиск,2026-12-15,https://www.press.bmwgroup.com/belux/article/attachment/T0027000FR/47155
+src-6ba420c9df1d,bmw,indexed,,,,E70 page=37,Поиск,2026-12-15,https://www.press.bmwgroup.com/belux/article/attachment/T0029240FR/49682
+src-fe8fdb1bef05,bmw,indexed,,,,E72 page=3,Поиск,2026-12-15,https://www.press.bmwgroup.com/belux/article/attachment/T0080392FR/127673
+src-6b8e339a01eb,bmw,indexed,,,,E71 page=4,Поиск,2026-12-15,https://www.press.bmwgroup.com/belux/article/attachment/T0082496FR/127607
+src-c89e6d98d91c,bmw,redirect,,,,france | DT65 • ранний пилот,DT65 v1 / DT65 • ранний пилот,2026-12-15,https://www.press.bmwgroup.com/france/article/attachment/T0029423FR/49892
+src-817880a3f3f7,bmw,redirect,,,,"BMW PressClub, ActiveHybrid X6 page=66",BimmerBase-engine-plan.md,2026-12-15,https://www.press.bmwgroup.com/global/article/attachment/T0079063EN/133015
+src-9c66b477cefc,bmw,redirect,,,,page=6,render.py,2026-12-15,https://www.press.bmwgroup.com/global/article/attachment/T0079369EN/118603
+src-11848252fef0,bmw,redirect,,,bmw-it,530i Sedan AG5 · IT page=9,DT65 v3,2026-12-15,https://www.press.bmwgroup.com/italy/article/attachment/T0020000IT/38639
+src-8026d23ff021,bmw,check,,,,"BMW PressClub, 320si",BimmerBase-engine-plan.md,2026-12-15,https://www.press.bmwgroup.com/netherlands/article/detail/T0023496NL/special-model-with-the-dna-of-motorsport%3A-the-bmw-320si-saloon?language=nl
+src-509d14d87ffa,bmw,read,,,press,"Калининград, 530i с АКПП. Код в релизе не указан",DT65 v3,2026-12-15,https://www.press.bmwgroup.com/russia/article/detail/T0066257RU/в-калининграде-произведен-5000-ый-автомобиль-bmw?language=ru
+src-0665eba898af,bmw,indexed,,,,E63 page=1,Поиск,2026-12-15,https://www.press.bmwgroup.com/spain/article/attachment/T0036661ES/56673
+src-74be80d976a4,bmw,indexed,,,,E81 page=26,Поиск,2026-12-15,https://www.press.bmwgroup.com/spain/article/attachment/T0084819ES/132018
+src-bb16ecf120c1,bmw,indexed,,,,E91 page=6,Поиск,2026-12-15,https://www.press.bmwgroup.com/spain/article/attachment/T0084820ES/132007
+src-4764efacfbe2,bmw,indexed,,,,E84 page=1,Поиск,2026-12-15,https://www.press.bmwgroup.com/spain/article/attachment/T0098608ES/152329
+src-58e45659a6dd,bmw,indexed,,,,E93 page=1,Поиск,2026-12-15,https://www.press.bmwgroup.com/spain/article/attachment/T0125279ES/185342
+src-378e89ea982e,bmw,indexed,,,,E92 page=2,Поиск,2026-12-15,https://www.press.bmwgroup.com/spain/article/attachment/T0140770ES/214365
+src-83dccbe6dcd0,bmw,indexed,,,,E89 page=1,Поиск,2026-12-15,https://www.press.bmwgroup.com/spain/article/attachment/T0140770ES/214378
+src-7d3776816a14,bmw,indexed,,,,E88 page=2,Поиск,2026-12-15,https://www.press.bmwgroup.com/united-kingdom/article/attachment/T0019872EN_GB/38461
+src-a5fce57184d5,bmw,redirect,,,,"BMW UK, стандарт page=2 | E90 page=1",BimmerBase-catalogue-plan.md / Поиск,2026-12-15,https://www.press.bmwgroup.com/united-kingdom/article/attachment/T0020081EN_GB/38737
+src-9ceb172c7019,bmw,redirect,,,,опции page=1,BimmerBase-catalogue-plan.md,2026-12-15,https://www.press.bmwgroup.com/united-kingdom/article/attachment/T0020081EN_GB/38738
+src-29ab30a761fd,bmw,redirect,,,,BMW UK page=8,BimmerBase-catalogue-plan.md,2026-12-15,https://www.press.bmwgroup.com/united-kingdom/article/attachment/T0105204EN_GB/154192
+src-16da2d53bcc8,bmw,indexed,,,,E82 page=1,Поиск,2026-12-15,https://www.press.bmwgroup.com/united-kingdom/article/attachment/T0110413EN_GB/159995
+src-fe763191238d,bmw,indexed,,,,E67,Поиск,2026-12-15,https://www.press.bmwgroup.com/united-kingdom/article/detail/T0020660EN_GB/armour-plated-security-comes-to-more-bmw-models?language=en_GB
+src-803dd0a78b86,bmw,redirect,,,,30 Jahre,BimmerBase-catalogue-plan.md,2026-12-15,https://www.press.bmwgroup.com/united-kingdom/article/detail/T0179463EN_GB/the-bmw-m5-30-jahre-edition-%E2%80%93-the-most-powerful-production-bmw-ever-offered-in-the-uk?language=en_GB
+src-088ee0fc6247,bmw,redirect,,,,История M5,BimmerBase-catalogue-plan.md,2026-12-15,https://www.press.bmwgroup.com/united-kingdom/article/detail/T0273766EN_GB/the-new-bmw-m5?language=en_GB
+src-dfd9c54947e5,bmw,redirect,,,,BMW USA,BimmerBase-catalogue-plan.md,2026-12-15,https://www.press.bmwgroup.com/usa/article/detail/T0084373EN_US/bmw-model-year-2011-fall-update?language=en_US
+src-9761c9724a47,etk,check,,,vin,Выделенные VIN за 2000–2002 годы,DT65 v3,2026-12-15,https://www.realoem.com/bmw/cs/production?model=530i&series=E39&type=DT65
+src-e3b419910414,etk,indexed,,,,E12 520i 3731 | E12 3731 | E12 3751 | E12 3752 | E12 3761 | E12 3762 | E12 4711 | E12 4712 | E12 4721 | E12 4722,Поиск / Поиск ETK,2026-12-15,https://www.realoem.com/bmw/en/partxref?diagId=23_0827&id=6232-EUR---E3-BMW-3.0Si&q=07119904911&series=E12
+src-177e7bdad492,etk,indexed,,,,E12 3731,Поиск ETK,2026-12-15,https://www.realoem.com/bmw/en/partxref?diagId=25_0065&id=4091-EUR---E28-BMW-518i&mg=25&q=25111203682&series=E12&sg=05
+src-b71a9791d942,etk,check,,,,Проверки и обсуждения,Проверки и обсуждения,2026-12-15,https://www.realoem.com/bmw/en/production?series=E12
+src-664adcd449d5,etk,indexed,,,,E20 / 114 / 2291,Поиск,2026-12-15,https://www.realoem.com/bmw/enUS/partgrp?id=2291-EUR---114-BMW-2002turbo
+src-595a1f6b2b39,etk,indexed,,,,E21 1701,Поиск ETK,2026-12-15,https://www.realoem.com/bmw/enUS/partxref?diagId=11_1048&id=3072-EUR---E21-BMW-323i&mg=11&q=07119963041&series=E21&sg=50
+src-ad57cc8619d0,etk,indexed,,,,E12 3772,Поиск ETK,2026-12-15,https://www.realoem.com/bmw/enUS/partxref?diagId=16_0030&id=5241-EUR---E24-BMW-633CSi&q=07119905729&series=E12
+src-6784a8070520,etk,indexed,,,,E12 3752,Поиск ETK,2026-12-15,https://www.realoem.com/bmw/enUS/partxref?diagId=16_0209&id=DE91-EUR---E39-BMW-M5&q=07129952104&series=E12
+src-e423a57266c1,etk,indexed,,,,E12 3731,Поиск ETK,2026-12-15,https://www.realoem.com/bmw/enUS/partxref?diagId=18_0020&id=4711-EUR---E12-BMW-520&mg=18&q=18211105635&series=E12&sg=05
+src-906b1525ec97,etk,indexed,,,,E12 3731,Поиск ETK,2026-12-15,https://www.realoem.com/bmw/enUS/partxref?diagId=23_0827&id=6232-EUR---E3-BMW-3.0Si&q=07119904911&series=E12
+src-64bd9b2d9931,etk,indexed,,,,E21 1841,Поиск ETK,2026-12-15,https://www.realoem.com/bmw/enUS/partxref?diagId=24_0929&id=6202-EUR---E3-BMW-3.0L&mg=24&q=07119932863&series=E21&sg=15
+src-0728ef0cabc4,etk,indexed,,,,E12 3731,Поиск ETK,2026-12-15,https://www.realoem.com/bmw/enUS/partxref?diagId=25_0065&id=4091-EUR---E28-BMW-518i&mg=25&q=25111203682&series=E12&sg=05
+src-aee6d16fe6fc,etk,indexed,,,,E21 1701,Поиск ETK,2026-12-15,https://www.realoem.com/bmw/enUS/partxref?diagId=32_0504&id=3972-EUR---E12-BMW-528i&mg=32&q=32321108976&series=E21&sg=30
+src-691eff7e9e02,etk,indexed,,,,E26 5991,Поиск ETK,2026-12-15,https://www.realoem.com/bmw/enUS/partxref?diagId=41_1198&id=3211-EUR---NK-BMW-1800&mg=41&q=07119907030&series=E26&sg=35
+src-484070bcf107,etk,indexed,,,,E12 3732,Поиск ETK,2026-12-15,https://www.realoem.com/bmw/enUS/partxref?diagId=51_0311&id=5142-EUR---E24-BMW-628CSi&q=07119904164&series=E12
+src-300b1b2968a2,etk,indexed,,,,E12 3731,Поиск ETK,2026-12-15,https://www.realoem.com/bmw/enUS/partxref?diagId=51_0571&id=4071-EUR---E28-BMW-520i&mg=51&q=46637651465&series=E12&sg=15
+src-7dc67c4ec491,etk,indexed,,,,E21 1701,Поиск ETK,2026-12-15,https://www.realoem.com/bmw/enUS/partxref?diagId=51_4466&id=EZ52-EUR---E46-BMW-316ti&mg=51&q=51148132375&series=E21&sg=20
+src-2df3f4f26673,etk,indexed,,,,E21 1701,Поиск ETK,2026-12-15,https://www.realoem.com/bmw/enUS/partxref?diagId=52_0220&id=6528-ZA-01-1977-E23-BMW-728&mg=52&q=52101874639&series=E21&sg=10
+src-b75128f2d2b0,etk,indexed,,,,E21 1701 | E21 1702 | E21 1711 | E21 1712 | E21 1721 | E21 1722 | E21 2711 | E21 2712 | E21 2751 | E21 2752,Поиск ETK,2026-12-15,https://www.realoem.com/bmw/enUS/partxref?diagId=71_0283&id=1471-EUR---E30-BMW-323i&mg=71&q=51142121107&series=E21&sg=03
+src-539566c31b03,etk,read,,,,Проверки и обсуждения,Проверки и обсуждения,2026-12-15,https://www.realoem.com/bmw/enUS/partxref?q=07119905549&series=E26
+src-13190ea2be42,etk,indexed,,,,E21 323i 1831/1832 | E21 1831 | E21 1832,Поиск / Поиск ETK,2026-12-15,https://www.realoem.com/bmw/enUS/partxref?q=11221264517&series=E21
+src-dcc6b1ede74b,etk,indexed,,,,E21 1811,Поиск ETK,2026-12-15,https://www.realoem.com/bmw/enUS/partxref?q=11411720898&series=E21
+src-200be74bb1fa,etk,indexed,,,,E21 1701,Поиск ETK,2026-12-15,https://www.realoem.com/bmw/enUS/partxref?q=34331117549%2C34331117549&series=E21
+src-fa091a8b5993,etk,read,,,,Проверки и обсуждения,Проверки и обсуждения,2026-12-15,https://www.realoem.com/bmw/enUS/production
+src-a4fe1ed063ec,etk,read,,,,parts | DT65 • ранний пилот,DT65 v1 / DT65 • ранний пилот,2026-12-15,https://www.realoem.com/bmw/pl/partgrp?id=DT65-RUS-05-2002-E39-BMW-530i
+src-564b0c474bf3,etk,check,,,observation,Контрольный срез каталога АКПП | gearbox,DT65 v3 / DT65 v1,2026-12-15,https://www.realoem.com/bmw/pl/partgrp?id=DT65-RUS-05-2002-E39-BMW-530i&mg=24
+src-4677ce22a49a,etk,check,,,,engine | DT65 • ранний пилот,DT65 v1 / DT65 • ранний пилот,2026-12-15,https://www.realoem.com/bmw/pl/showparts?diagId=11_7543&id=DT65-RUS-05-2002-E39-BMW-530i
+src-6cc51e08f98e,etk,indexed,,,,E20 2291,Поиск ETK,2026-12-15,https://www.realoem.com/bmw/tr/production?model=2002turbo&series=114
+src-d4c63db278c2,zf,check,,,zf,Сопоставление двигателя и коробки page=43 | zf page=43 | page=43,DT65 v3 / DT65 v1 / DT65 • ранний пилот,2026-12-15,https://www.zfservis.sk/subory/5-speed.pdf
+src-6c5ed57802cc,bmw,read,,,,Проверки и обсуждения,Проверки и обсуждения,2026-12-15,https://xoutpost.com/attachments/x5-e53-forum/74416d1537985724-transmission-fluid-change-diy-bmw_atf_application.pdf

@@ -1,0 +1,29 @@
+file,kind,scope,sha256
+BMW & Mini Option Codes.pdf,pdf,"23 стр. Сводка кодов BMW и MINI. Разделять марки, рынок и годы. Проверить происхождение",b45f07549afed262736df512ad99d8f59df2de032b6b90f6c87539df6f3bffac
+BMW_1_Series_Hatch_April_2011_Pricelist.PDF,pdf,"12 стр. BMW UK, Sports Hatch, апрель 2011. Пакеты и цены только в этом контексте",03b0e6d6a1a80f546b4f5986122e0daecd53b2ef3dccfbcb0d34f4476b3af4ca
+FastFacts_April08.pdf,pdf,"276 стр. Fast Facts, апрель 2008. Сверять рынок и модельный год по разделам",281b2afa17ba23671b4da912d43c4a7eb1864e761d067ec7460b26dadccec34b
+all-model-codes-v2.json,derived,"Старый парсинг, заблокирован для переноса",5ea66355e40bc46094e64b8d2f5a92656088309a0d82ea51e1dd646759791b6a
+engine-api-snapshot.json,derived,"Снимок старого API, 29 семейств, 71 двигатель, 55 версий",f216055bd7a06fd09432c201548177225b60bec89b9f5052b4758b636f2da89b
+e38-types.json,derived,"Контрольная выборка, 70 строк, входит в общий архив",0aa7fb1ac6c92fb6e3ac38728c09688936c99d59e8c71f2593c512491f013a2d
+e39-types.json,derived,"Контрольная выборка, 173 строк, входит в общий архив",c4ec777fc0a2822f1d6a1f69ec2fa8142fbf80d04b7f760fe8eceab1adffce84
+e46-types.json,derived,"Контрольная выборка, 284 строк, входит в общий архив",8eb376d9eacfca5f07e24faf59958d6fc57152a822f42c583e903430918b4f80
+BimmerBase-catalogue-plan.md,plan,"Старый проект, источник ссылок и гипотез",0e3f90a988743dc5c5a2fa208d980d5c5fe16e23e556f38ce0f7e49435d0ba3d
+BimmerBase-engine-plan.md,plan,"Старый проект, источник ссылок и гипотез",ad395bec3e62d5010853c4f9eacab78f09e8b9922d9d8b98bac9c03558c8ed56
+BimmerBase-DT65.json,derived,Результат прежнего пилота,b5d4c638afdc1e9bd447c7e27a7febf00a05edb01807b73dfc8b29710b39e903
+verified3.json,derived,Результат прежнего пилота,b6dfb0a935ce42ab81bc6f13666a3ba38ab83246c2020ce8ae1a534d32823e72
+backup-fixed.json,cms,"Исторические файлы CMS, не использовать как независимое подтверждение",673cdb62127206c17fbcffaff708cf41be67fd0424cd60acaaacffa78a9211ec
+backup.json,cms,"Исторические файлы CMS, не использовать как независимое подтверждение",c8f16cff0ae76eedb9a0867f1fe2359b117f95b60b49c170cfb196533426f243
+engines-new.json,cms,"Исторические файлы CMS, не использовать как независимое подтверждение",9fab11598a1c23adff4c4e718ef2aac912baaee55a90183a3fb6213c4df3d679
+engines.json,cms,"Исторические файлы CMS, не использовать как независимое подтверждение",9c595f339c79bb0122fadd80a85ff1671048257c5fa66d71e8bb2d4bfc03ba17
+families-new.json,cms,"Исторические файлы CMS, не использовать как независимое подтверждение",6db6c7ed6565ec98ee5a63303aff30300c0972ca2aaa3a838ca74356727b7d2f
+families.json,cms,"Исторические файлы CMS, не использовать как независимое подтверждение",b63e65e3c9f723552895d48625a5c1848b7a46ecaceaf5d5c308bc8df44c7b2a
+generations.json,cms,"Исторические файлы CMS, не использовать как независимое подтверждение",5889521a6ff68e4642ddd6910a4905505fe1f45faf83d5c2774cf687ef9dc1e8
+new-families.json,cms,"Исторические файлы CMS, не использовать как независимое подтверждение",6516c3277553de1789e2318e2f72e23d6cca5abf48d67ac03e051d6cf536d57a
+populate-family-content.json,cms,"Исторические файлы CMS, не использовать как независимое подтверждение",27f88f0684b10ce56d06a88835627afd93ebd36e6a0252618bc18fdfb45b5ef7
+relations.json,cms,"Исторические файлы CMS, не использовать как независимое подтверждение",2649cec2ec02753f02169ee2eb5f90125f8a55c695b63592bc95f0109f8858c8
+series-docids.json,cms,"Исторические файлы CMS, не использовать как независимое подтверждение",e5fb06ecb2c43615a7275260ba363f431cddf43d73ca53215c665d5c9673b21d
+series.json,cms,"Исторические файлы CMS, не использовать как независимое подтверждение",20e35ac36949d51dcd603872782b4cb7185079ac54e7f261b41578bcd58d548e
+update-families-ru.json,cms,"Исторические файлы CMS, не использовать как независимое подтверждение",308c0d7378c50645cdd1f77c867bde53161d93d177698f3183ee07f81800f92f
+update-families.json,cms,"Исторические файлы CMS, не использовать как независимое подтверждение",788ba3ccd28d9877f88c27759532ffe3d0b20e861b3d8fa053a89ab7451dad2f
+versions-new.json,cms,"Исторические файлы CMS, не использовать как независимое подтверждение",91e2321e427a9b8f0d3638096a6233af67bee2daf174b822223e191ff14ddc05
+versions.json,cms,"Исторические файлы CMS, не использовать как независимое подтверждение",71c0f0365186598abaf1138241e542fe3786cb554ca3bfa0122f4c77641379e9

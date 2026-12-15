@@ -79,7 +79,29 @@ const body = choices(
 const range = { start_month: month, end_month: month };
 
 const types = {
-  source: { title: str, url: str, scope: str },
+  source: {
+    title: str,
+    url: str,
+    scope: str,
+    origin: str,
+    primary_document: { type: 'boolean' },
+  },
+  fact: {
+    subject_type: str,
+    subject_key: str,
+    field_path: str,
+    scope: str,
+    grade: choices('A', 'B', 'C', 'D', 'E'),
+    review_note: { type: 'text' },
+  },
+  citation: {
+    fact: relation('fact', 'citations', true),
+    source: relation('source', 'citations', true),
+    locator: str,
+    observation: { type: 'text' },
+    normalized: str,
+    kind: choices('direct', 'support', 'context'),
+  },
   'car-series': { title: str },
   generation: { series: relation('car-series', 'generations'), ordinal: int },
   development: {
@@ -162,7 +184,8 @@ const types = {
 };
 const links = {};
 for (const [name, fields] of Object.entries(types)) {
-  if (name !== 'source') fields.source = relation('source');
+  if (!['source', 'fact', 'citation'].includes(name))
+    fields.source = relation('source');
   links[name] = {};
   for (const [field, a] of Object.entries(fields)) {
     if (a.relation !== 'manyToOne') continue;
@@ -220,4 +243,4 @@ function emit() {
     });
   }
 }
-module.exports = { emit, uid, types, links };
+module.exports = { emit, uid, types, links, components };

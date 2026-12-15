@@ -103,5 +103,6 @@ function validate(data) {
     if (p.power_kw && p.power_rpm && p.torque_nm)
       assert((p.power_kw * 9549.3) / p.power_rpm <= p.torque_nm + 2, 'power');
   }
+  require('./trust').checkFacts(data, index);
 }
 module.exports = { validate, inherit };

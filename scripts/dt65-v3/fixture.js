@@ -177,3 +177,213 @@ module.exports = {
     }),
   ],
 };
+
+const data = module.exports;
+data.source.push(
+  src(
+    'decode',
+    'BMW5erclub · DT65',
+    'https://bmw5erclub.ru/forum/archive/index.php/t-5504-p-129.html',
+    'Разбор российского 530i, префикс X4X, без хранения VIN',
+  ),
+  src(
+    'wmi',
+    'Таблица WMI',
+    'https://www.centrinvest.ru/files/services/fiz/pdf/avto_gos_prog_list.pdf#page=1',
+    'Идентификатор производителя, без привязки к периоду выпуска E39',
+  ),
+);
+for (const s of data.source) {
+  s.origin = {
+    'bmw-it': 'bmw',
+    classic: 'bmw',
+    press: 'bmw',
+    training: 'bmw',
+    archive: 'bimmerarchiv',
+    etk: 'etk',
+    observation: 'etk',
+    vin: 'etk',
+    zf: 'zf',
+    decode: 'vehicle-observation',
+    wmi: 'wmi-register',
+  }[s.catalogue_key];
+  s.primary_document = [
+    'training',
+    'classic',
+    'press',
+    'bmw-it',
+    'zf',
+  ].includes(s.catalogue_key);
+}
+function fact(
+  key,
+  subject_type,
+  subject_key,
+  field_path,
+  scope,
+  grade,
+  review_note,
+) {
+  return row(key, {
+    subject_type,
+    subject_key,
+    field_path,
+    scope,
+    grade,
+    review_note,
+  });
+}
+data.fact = [
+  fact(
+    'stroke',
+    'engine',
+    'm54b30',
+    'geometry.stroke_mm',
+    'M54 3.0, мм',
+    'A',
+    'Технический документ BMW на стороннем хосте',
+  ),
+  fact(
+    'site',
+    'assembly',
+    'dt65-ru',
+    'plant',
+    'Факт сборки DT65 в РФ',
+    'B',
+    'Сопоставлены запись о машине с X4X, таблица WMI и сообщение BMW о заводе. Это не доказательство единственности площадки или периода.',
+  ),
+  fact(
+    'dt65-start',
+    'model-code',
+    'dt65',
+    'start_month',
+    'Начало выпуска DT65',
+    'C',
+    'Две языковые версии одного архива',
+  ),
+  fact(
+    'dt65-count',
+    'model-code',
+    'dt65',
+    'production_count',
+    'Фактический выпуск DT65',
+    'E',
+    'Выделенные номера не доказывают тираж',
+  ),
+];
+function cite(key, fact, source, locator, kind, observation, normalized) {
+  return row(key, {
+    fact,
+    source,
+    locator,
+    kind,
+    observation,
+    ...(normalized != null ? { normalized } : {}),
+  });
+}
+data.citation = [
+  cite(
+    'stroke-document',
+    'stroke',
+    'training',
+    'PDF p. 3, STROKE',
+    'direct',
+    'M54 3.0, ход поршня в мм',
+    '89.6',
+  ),
+  cite(
+    'plant-release',
+    'site',
+    'press',
+    'T0066257RU, 06/2002',
+    'support',
+    'BMW описывает калининградское производство на Автоторе без кода DT65',
+    'avtotor',
+  ),
+  cite(
+    'decode-plant',
+    'site',
+    'decode',
+    '20.07.2011 • DT65',
+    'support',
+    'У одного 530i RUS указан X4X. Сопоставление с таблицей WMI',
+    'avtotor',
+  ),
+  cite(
+    'plant-wmi',
+    'site',
+    'wmi',
+    'PDF p. 1 • X4X',
+    'context',
+    'X4X связан с Автотором',
+  ),
+  cite(
+    'period',
+    'dt65-start',
+    'archive',
+    'E39 / DT65',
+    'support',
+    'Первый месяц диапазона',
+    '2000-09',
+  ),
+  cite(
+    'allocation',
+    'dt65-count',
+    'vin',
+    'DT65 • 2000–2002',
+    'context',
+    'Расчёт по диапазонам VIN относится к другому показателю',
+  ),
+];
+
+// The publicly mirrored type list describes transmission type, not the exact gearbox.
+data.source.push({
+  ...src(
+    'ista-list',
+    'ISTA OSS 3.61.1.001 · public copy',
+    'https://f80.bimmerpost.com/forums/attachment.php?attachmentid=1581421&d=1488312117#page=126',
+    'DT65 RUS, тип автоматической трансмиссии и задний привод',
+  ),
+  origin: 'bmw',
+  primary_document: false,
+});
+data.fact.push(
+  fact(
+    'dt65-drive',
+    'model-code',
+    'dt65',
+    'drive_type',
+    'DT65 RUS',
+    'B',
+    'Строка типа сопоставлена с данными конкретного автомобиля. Языковые копии одного каталога не дают дополнительных подтверждений.',
+  ),
+);
+data.citation.push(
+  cite(
+    'drive-archive',
+    'dt65-drive',
+    'archive',
+    'E39 / DT65',
+    'support',
+    'Архив моделей',
+    'RWD',
+  ),
+  cite(
+    'drive-list',
+    'dt65-drive',
+    'ista-list',
+    'PDF p. 126 • DT65',
+    'support',
+    'Копия перечня типов RUS',
+    'RWD',
+  ),
+  cite(
+    'drive-sample',
+    'dt65-drive',
+    'decode',
+    '20.07.2011 • DT65',
+    'support',
+    'Привод отдельного российского 530i',
+    'RWD',
+  ),
+);

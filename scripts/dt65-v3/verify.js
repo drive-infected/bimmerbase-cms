@@ -7,6 +7,39 @@ const data = require('./fixture');
 const appType = 'powertrain-application';
 function rejectionTests() {
   const tests = [
+    [
+      /grade/,
+      (d) =>
+        (d.source.find((s) => s.catalogue_key === 'training').primary_document =
+          false),
+    ],
+    [
+      /grade/,
+      (d) =>
+        (d.source.find((s) => s.catalogue_key === 'decode').origin = 'bmw'),
+    ],
+    [
+      /grade/,
+      (d) =>
+        (d.citation.find((c) => c.catalogue_key === 'decode-plant').normalized =
+          'other'),
+    ],
+    [
+      /fact value/,
+      (d) =>
+        (d.citation.find((c) => c.catalogue_key === 'period').normalized =
+          '2000-01'),
+    ],
+    [/field path/, (d) => (d.fact[0].field_path = 'geometry.unknown')],
+    [/fact value/, (d) => (d['model-code'][0].production_count = 684)],
+    [
+      /grade/,
+      (d) => (d.fact.find((f) => f.catalogue_key === 'dt65-start').grade = 'B'),
+    ],
+    [
+      /duplicate fact/,
+      (d) => d.fact.push({ ...d.fact[0], catalogue_key: 'same' }),
+    ],
     [/geometry/, (d) => (d.engine[0].geometry.stroke_mm = 75)],
     [/units/, (d) => (d[appType][0].performance.power_ps = 170)],
     [/torque/, (d) => (d[appType][0].performance.torque_rpm = 6500)],
@@ -120,6 +153,15 @@ async function readGraph(app, ids) {
       rows[name].push(actual);
     }
   }
+  require('./trust').checkFacts(
+    rows,
+    Object.fromEntries(
+      Object.entries(rows).map(([k, v]) => [
+        k,
+        new Map(v.map((r) => [r.catalogue_key, r])),
+      ]),
+    ),
+  );
   const [motor] = rows.engine;
   const architecture = inherit(
     rows['engine-family'][0].architecture,
