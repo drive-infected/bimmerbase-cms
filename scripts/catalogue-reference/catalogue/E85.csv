@@ -1,0 +1,43 @@
+key,series,model,body,market,steering,drive,doors,gear_group,gearbox,power_ps,power_basis,first,last,allocated,assembly,site_scope,evidence,review,status
+E85/BT01,Z4,Z4 M Roadster,ROA,EUR,LHD,RWD,2,AUT,,,,,,,,,I,type_only,type_only
+E85/BT02,Z4,Z4 M Roadster,ROA,EUR,RHD,RWD,2,AUT,,,,,,,,,I,type_only,type_only
+E85/BT03,Z4,Z4 M Roadster,ROA,USA,LHD,RWD,2,AUT,,,,,,,,,I,type_only,type_only
+E85/BT11,Z4,Z4 2.2i,ROA,EUR,LHD,RWD,2,MECH,,170,archive_kw,2002-12,2005-11,,,,AI,,dated
+E85/BT12,Z4,Z4 2.2i,ROA,EUR,RHD,RWD,2,MECH,,170,archive_kw,2002-12,2005-11,,,,AI,,dated
+E85/BT21,Z4,Z4 2.2i,ROA,EUR,LHD,RWD,2,AUT,,,,,,,,,I,type_only,type_only
+E85/BT22,Z4,Z4 2.2i,ROA,EUR,RHD,RWD,2,AUT,,,,,,,,,I,type_only,type_only
+E85/BT31,Z4,Z4 2.5i,ROA,EUR,LHD,RWD,2,MECH,,192,archive_kw,2002-04,2005-11,,,,AI,,dated
+E85/BT32,Z4,Z4 2.5i,ROA,EUR,RHD,RWD,2,MECH,,192,archive_kw,2002-08,2005-11,,,,AI,,dated
+E85/BT33,Z4,Z4 2.5i,ROA,USA,LHD,RWD,2,MECH,,192,archive_kw,2002-01,2005-11,,,,AI,,dated
+E85/BT41,Z4,Z4 2.5i,ROA,EUR,LHD,RWD,2,AUT,,,,,,,,,I,type_only,type_only
+E85/BT42,Z4,Z4 2.5i,ROA,EUR,RHD,RWD,2,AUT,,,,,,,,,I,type_only,type_only
+E85/BT43,Z4,Z4 2.5i,ROA,USA,LHD,RWD,2,AUT,,,,,,,,,I,type_only,type_only
+E85/BT51,Z4,Z4 3.0i,ROA,EUR,LHD,RWD,2,MECH,,231,archive_kw,2002-04,2005-11,17955,,,AIV,,vin
+E85/BT52,Z4,Z4 3.0i,ROA,EUR,RHD,RWD,2,MECH,,231,archive_kw,2002-08,2005-11,7037,,,AIV,,vin
+E85/BT53,Z4,Z4 3.0i,ROA,USA,LHD,RWD,2,MECH,,231,archive_kw,2002-01,2005-11,21071,,,AIV,,vin
+E85/BT61,Z4,Z4 3.0i,ROA,EUR,LHD,RWD,2,AUT,,,,,,,,,I,type_only,type_only
+E85/BT62,Z4,Z4 3.0i,ROA,EUR,RHD,RWD,2,AUT,,,,,,,,,I,type_only,type_only
+E85/BT63,Z4,Z4 3.0i,ROA,USA,LHD,RWD,2,AUT,,,,,,,,,I,type_only,type_only
+E85/BT91,Z4,Z4 M Roadster,ROA,EUR,LHD,RWD,2,MECH,,343,archive_kw,2004-11,2008-07,,,,AI,labels,dated
+E85/BT92,Z4,Z4 M Roadster,ROA,EUR,RHD,RWD,2,MECH,,343,archive_kw,2004-12,2008-07,,,,AI,labels,dated
+E85/BT93,Z4,Z4 M Roadster,ROA,USA,LHD,RWD,2,MECH,,334,archive_kw,2004-11,2008-08,,,,AI,labels,dated
+E85/BU11,Z4,Z4 2.5i,ROA,EUR,LHD,RWD,2,MECH,,177,archive_kw,2004-10,2008-07,,,,AI,,dated
+E85/BU12,Z4,Z4 2.5i,ROA,EUR,RHD,RWD,2,MECH,,177,archive_kw,2004-10,2008-07,,,,AI,,dated
+E85/BU21,Z4,Z4 2.5i,ROA,EUR,LHD,RWD,2,AUT,,,,,,,,,I,type_only,type_only
+E85/BU22,Z4,Z4 2.5i,ROA,EUR,RHD,RWD,2,AUT,,,,,,,,,I,type_only,type_only
+E85/BU31,Z4,Z4 2.5si,ROA,EUR,LHD,RWD,2,MECH,,218,archive_kw,2004-10,2008-08,,,,AI,,dated
+E85/BU32,Z4,Z4 2.5si,ROA,EUR,RHD,RWD,2,MECH,,218,archive_kw,2005-04,2008-07,,,,AI,,dated
+E85/BU33,Z4,Z4 3.0i,ROA,USA,LHD,RWD,2,MECH,,218,archive_kw,2004-10,2008-08,13922,,,AIV,,vin
+E85/BU41,Z4,Z4 2.5si,ROA,EUR,LHD,RWD,2,AUT,,,,,,,,,I,type_only,type_only
+E85/BU42,Z4,Z4 2.5si,ROA,EUR,RHD,RWD,2,AUT,,,,,,,,,I,type_only,type_only
+E85/BU43,Z4,Z4 3.0i,ROA,USA,LHD,RWD,2,AUT,,,,,,,,,I,type_only,type_only
+E85/BU51,Z4,Z4 3.0si,ROA,EUR,LHD,RWD,2,MECH,,265,archive_kw,2004-10,2008-07,4077,,,AIV,,vin
+E85/BU52,Z4,Z4 3.0si,ROA,EUR,RHD,RWD,2,MECH,,265,archive_kw,2004-10,2008-07,1607,,,AIV,,vin
+E85/BU53,Z4,Z4 3.0si,ROA,USA,LHD,RWD,2,MECH,,258,archive_kw,2004-10,2008-08,8202,,,AIV,,vin
+E85/BU61,Z4,Z4 3.0si,ROA,EUR,LHD,RWD,2,AUT,,,,,,,,,I,type_only,type_only
+E85/BU62,Z4,Z4 3.0si,ROA,EUR,RHD,RWD,2,AUT,,,,,,,,,I,type_only,type_only
+E85/BU63,Z4,Z4 3.0si,ROA,USA,LHD,RWD,2,AUT,,,,,,,,,I,type_only,type_only
+E85/BZ11,Z4,Z4 2.0i,ROA,EUR,LHD,RWD,2,MECH,,150,archive_kw,2004-06,2008-08,,,,AI,,dated
+E85/BZ12,Z4,Z4 2.0i,ROA,EUR,RHD,RWD,2,MECH,,150,archive_kw,2004-06,2008-08,,,,AI,,dated
+E85/BZ21,Z4,Z4 2.0i,ROA,EUR,LHD,RWD,2,AUT,,,,,,,,,I,type_only,type_only
+E85/BZ22,Z4,Z4 2.0i,ROA,EUR,RHD,RWD,2,AUT,,,,,,,,,I,type_only,type_only

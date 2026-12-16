@@ -1,0 +1,44 @@
+key,series,model,body,market,steering,drive,doors,gear_group,gearbox,power_ps,power_basis,first,last,allocated,assembly,site_scope,evidence,review,status
+E12/4701,5,M535i,LIM,EUR,LHD,,,MECH,,,,,,960,,,VP,historic_label,conflict
+E12/4702,5,M535i,LIM,EUR,RHD,,,MECH,,,,,,450,,,VP,historic_label,conflict
+E12/DF38,5,518i,LIM,EUR,RHD,RWD,,,,,,,,,,,A,historic_label,conflict
+E12/DF48,5,,LIM,EUR,RHD,RWD,,,,,,,,,,,A,unresolved_label|historic_label,conflict
+E23/6689,7,733i,LIM,,LHD,RWD,,AUT,,,,,,1264,,,AV,labels|market,conflict
+E23/6889,7,735i,LIM,,LHD,RWD,,AUT,,,,,,420,,,AV,market,conflict
+E23/6928,7,745i,LIM,,RHD,RWD,,AUT,,,,,,212,,,AV,labels|market,conflict
+E23/6969,7,745i,LIM,,LHD,RWD,,AUT,,,,,,67,,,AV,market,conflict
+E23/6999,7,745i,LIM,,LHD,RWD,,AUT,,,,,,1046,,,AV,labels|market,conflict
+E23/FD71,7,725,LIM,EUR,LHD,RWD,,,,,,,,,,,A,historic_label,conflict
+E24/5389,6,635CSi,COU,,LHD,RWD,,AUT,,,,,,1848,,,AV,market,conflict
+E24/5519,6,635 cs,COU,EUR,LHD,RWD,,,,,,,,,,,A,historic_label,conflict
+E24/EA81,6,628 Csi,COU,EUR,LHD,RWD,,,,,,,,,,,A,reused_code,conflict
+E26/5991,M1,M1,COU,EUR,LHD,RWD,2,MECH,,277,m1card,,,,Baur Stuttgart,M1 mechanical assembly,P,engine|layout_review,conflict
+E28/4058,5,520i,LIM,,RHD,RWD,,MECH,,,,,,1602,,,AV,labels|market,conflict
+E28/4068,5,520i,LIM,,RHD,RWD,,AUT,,,,,,1468,,,AV,market,conflict
+E28/4089,5,528e,LIM,,LHD,RWD,,AUT,,,,,,5281,,,AV,market,conflict
+E28/4099,5,518i,LIM,,LHD,RWD,,AUT,,,,,,1019,,,AV,labels|market,conflict
+E28/4178,5,528i,LIM,,RHD,RWD,,MECH,,,,,,744,,,AV,labels|market,conflict
+E28/4188,5,528i,LIM,,RHD,RWD,,AUT,,,,,,821,,,AV,market,conflict
+E28/4258,5,525e,LIM,,RHD,RWD,,MECH,,,,,,1707,,,AV,market,conflict
+E28/4268,5,525e,LIM,,RHD,RWD,,AUT,,,,,,1803,,,AV,market,conflict
+E28/4289,5,533i,LIM,,LHD,RWD,,AUT,,,,,,1487,,,AV,labels|market,conflict
+E28/4748,5,520i,LIM,,RHD,RWD,,AUT,,,,,,3188,,,AV,market,conflict
+E28/DC29,5,535i,LIM,,LHD,RWD,,AUT,,,,1985-01,1987-09,1814,,,AV,labels|market,conflict
+E28/DC78,5,535i,LIM,,RHD,RWD,,MECH,,,,1985-01,1990-08,1480,,,AV,labels|market,conflict
+E28/DC88,5,535i,LIM,,RHD,RWD,,AUT,,,,1986-01,1990-08,1638,,,AV,labels|market,conflict
+E28/DC89,5,m535i,LIM,,LHD,RWD,,AUT,,,,1984-10,1987-09,1140,,,AV,labels|market,conflict
+E30/1079,3,318i,LIM,,LHD,RWD,2,MECH,,,,,,398,,,IV,market|body_alias,conflict
+E30/1089,3,318i,LIM,,LHD,RWD,2,AUT,,,,1983-01,1986-11,5097,,,AIV,market|body_alias,conflict
+E30/1092,3,318i,LIM,,RHD,RWD,2,MECH,,,,1984-10,1985-11,341,,,AIV,market|body_alias,conflict
+E30/1094,3,318i,LIM,,RHD,RWD,2,AUT,,,,1984-11,1987-03,1949,,,AIV,market|body_alias,conflict
+E30/1384,3,318i,LIM,,,RWD,4,AUT,,,,1984-07,1985-09,5012,,,AIV,market|steering,conflict
+E30/1394,3,318i,LIM,,RHD,RWD,4,,,,,1984-11,1987-05,2429,,,AIV,market|trans,conflict
+E30/1411,3,325i,LIM,EUR,,RWD,4,MECH,,170,archive_kw,1986-11,1990-11,16084,,,AIVP,steering,conflict
+E30/1569,3,325e,LIM,,LHD,RWD,4,AUT,,,,1983-12,1986-09,4421,,,AIV,labels|market,conflict
+E36/CA08,3,318i,LIM,,RHD,RWD,4,AUT,,116,archive_kw,1992-02,1998-10,2535,,,AIV,market,conflict
+E36/CD18,3,328i,LIM,,RHD,RWD,4,MECH,,204,archive_kw,1995-07,1998-10,4841,,,AIV,market,conflict
+E36/CD28,3,328i,LIM,,RHD,RWD,4,AUT,,193,archive_kw,1995-07,1998-10,2039,,,AIV,market,conflict
+E36/CD78,3,318is,LIM,,RHD,RWD,4,MECH,,140,archive_kw,1996-02,1998-11,7088,,,AIV,market,conflict
+E36/CD88,3,318is,LIM,,RHD,RWD,4,AUT,,140,archive_kw,1996-02,1998-10,1138,,,AIV,labels|market,conflict
+E36/CD98,3,M3,LIM,,RHD,RWD,4,MECH,,321,archive_kw,1996-11,1998-10,700,,,AIV,market,conflict
+E63/EA81,6,635d,COU,EUR,LHD,RWD,2,AUT,,,,,,,,,I,reused_code|type_only,conflict

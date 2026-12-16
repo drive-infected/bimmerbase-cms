@@ -1,0 +1,3 @@
+key,series,model,body,market,steering,drive,doors,gear_group,gearbox,power_ps,power_basis,first,last,allocated,assembly,site_scope,evidence,review,status
+E72/FH03,X6,ActiveHybrid X6,SAC,USA,LHD,AWD,5,AUT,,408,archive_kw,2008-10,2010-02,,,,AI,,dated
+E72/FH21,X6,ActiveHybrid X6,SAC,EUR,LHD,AWD,5,AUT,,408,archive_kw,2009-01,2010-02,,,,AI,,dated

@@ -1,0 +1,118 @@
+group,code,archive,ista_page,archive_model,ista_model,archive_engine,kw,first,last,body,ista_body,market,ista_market,drive,ista_drive,steer,ista_steer,doors,ista_trans,vin_group,vin_model,vin_body,vin_market,vin_engine,vin_steer,vin_trans,vin_from,vin_to,vin_count,vin_source,parts_model,parts_body,parts_engine,parts_trans,parts_market,parts_source
+E28,4011,src-0ef29be3fc07,,518 I,,M20,,,,Limousine,,Europa,,Heckantrieb,,links,,,,E28,518,Sedan,EUR,M10,LHD,Manual,1980,1984,39259,src-b2db01951baa,518,Sedan,M10,MANUAL,EUR,src-9879f3c27988
+E28,4012,src-0ef29be3fc07,,518,,M20,,,,Limousine,,Europa,,Heckantrieb,,rechts,,,,E28,518,Sedan,EUR,M10,RHD,Manual,1981,1984,1647,src-b2db01951baa,518,Sedan,M10,MANUAL,EUR,src-9879f3c27988
+E28,4031,src-0ef29be3fc07,,520 I,,M20,,,,Limousine,,Europa,,Heckantrieb,,links,,,,E28,520i,Sedan,EUR,M20,LHD,Manual,1986,1987,10010,src-f412a645a665,520i,Sedan,M20,MANUAL,EUR,src-9879f3c27988
+E28,4035,src-0ef29be3fc07,,518 I,,M20,,,,Limousine,,Europa,,Heckantrieb,,links,,,,E28,518i,Sedan,EUR,M10,LHD,Manual,1981,1983,3575,src-b1d1c5db87b6,518i,Sedan,M10,MANUAL,EUR,src-9879f3c27988
+E28,4041,src-0ef29be3fc07,,520 I A,,M20,,,,Limousine,,Europa,,Heckantrieb,,links,,,,E28,520i,Sedan,EUR,M20,LHD,Auto,1986,1987,8638,src-f412a645a665,520i,Sedan,M20,AUTO,EUR,src-9879f3c27988
+E28,4049,,,,,,,,,,,,,,,,,,,E28,518i,Sedan,JAP,M10,LHD,Auto,1981,1983,826,src-b1d1c5db87b6,,,,,,
+E28,4051,src-0ef29be3fc07,,520 I,,M20,,,,Limousine,,Europa,,Heckantrieb,,links,,,,E28,520i,Sedan,EUR,M20,LHD,Manual,1982,1987,93790,src-f412a645a665,520i,Sedan,M20,MANUAL,EUR,src-9879f3c27988
+E28,4052,src-0ef29be3fc07,,520 I RL,,M20,,,,Limousine,,Europa,,Heckantrieb,,rechts,,,,E28,520i,Sedan,EUR,M20,RHD,Manual,1982,1987,11893,src-f412a645a665,520i,Sedan,M20,MANUAL,EUR,src-9879f3c27988
+E28,4058,src-0ef29be3fc07,,520 I RL,,M20,,,,Limousine,,Europa,,Heckantrieb,,rechts,,,,E28,520i,Sedan,ZA,M20,RHD,Manual,1984,1988,1602,src-f412a645a665,,,,,,
+E28,4061,src-0ef29be3fc07,,520 I A,,M20,,,,Limousine,,Europa,,Heckantrieb,,links,,,,E28,520i,Sedan,EUR,M20,LHD,Auto,1982,1987,17180,src-f412a645a665,520i,Sedan,M20,AUTO,EUR,src-9879f3c27988
+E28,4062,src-0ef29be3fc07,,520 I A,,M20,,,,Limousine,,Europa,,Heckantrieb,,rechts,,,,E28,520i,Sedan,EUR,M20,RHD,Auto,1982,1987,8528,src-f412a645a665,520i,Sedan,M20,AUTO,EUR,src-bf4f60eb03cb
+E28,4068,src-0ef29be3fc07,,520 I,,M20,,,,Limousine,,Europa,,Heckantrieb,,rechts,,,,E28,520i,Sedan,ZA,M20,RHD,Auto,1984,1988,1468,src-f412a645a665,,,,,,
+E28,4071,,,,,,,,,,,,,,,,,,,E28,520i,Sedan,EUR,M20,LHD,Manual,1980,1982,45798,src-f412a645a665,520i,Sedan,M20,MANUAL,EUR,src-bf4f60eb03cb
+E28,4072,,,,,,,,,,,,,,,,,,,E28,520i,Sedan,EUR,M20,RHD,Manual,1981,1982,2199,src-f412a645a665,520i,Sedan,M20,MANUAL,EUR,src-bf4f60eb03cb
+E28,4073,src-0ef29be3fc07,,528 E,,M20,,,,Limousine,,USA,,Heckantrieb,,links,,,,E28,528e,Sedan,USA,M20,LHD,Manual,1981,1987,29350,src-c1dfcf26af40,528e,Sedan,M20,MANUAL,USA,src-8d977c397c8f
+E28,4081,,,,,,,,,,,,,,,,,,,E28,520i,Sedan,EUR,M20,LHD,Auto,1980,1982,5709,src-f412a645a665,520i,Sedan,M20,AUTO,EUR,src-bf4f60eb03cb
+E28,4082,,,,,,,,,,,,,,,,,,,E28,520i,Sedan,EUR,M20,RHD,Auto,1981,1982,1752,src-f412a645a665,520i,Sedan,M20,AUTO,EUR,src-bf4f60eb03cb
+E28,4083,src-0ef29be3fc07,,528 E,,M20,,,,Limousine,,USA,,Heckantrieb,,links,,,,E28,528e,Sedan,USA,M20,LHD,Auto,1981,1987,56222,src-c1dfcf26af40,528e,Sedan,M20,AUTO,USA,src-8d977c397c8f
+E28,4089,src-0ef29be3fc07,,528 E,,M20,,,,Limousine,,Europa,,Heckantrieb,,links,,,,E28,528e,Sedan,JAP,M20,LHD,Auto,1981,1987,5281,src-c1dfcf26af40,,,,,,
+E28,4091,src-0ef29be3fc07,,518 I,,M10,,,,Limousine,,Europa,,Heckantrieb,,links,,,,E28,518i,Sedan,EUR,M10,LHD,Manual,1983,1987,24732,src-b1d1c5db87b6,518i,Sedan,M10,MANUAL,EUR,src-9879f3c27988
+E28,4092,src-0ef29be3fc07,,518 I,,M10,,,,Limousine,,Europa,,Heckantrieb,,rechts,,,,E28,518i,Sedan,EUR,M10,RHD,Manual,1984,1987,6502,src-b1d1c5db87b6,518i,Sedan,M10,MANUAL,EUR,src-9879f3c27988
+E28,4093,src-0ef29be3fc07,,518 I,,M10,,,,Limousine,,Europa,,Heckantrieb,,links,,,,E28,518i,Sedan,EUR,M10,LHD,Auto,1984,1987,614,src-b1d1c5db87b6,518i,Sedan,M10,AUTO,EUR,src-9879f3c27988
+E28,4099,src-0ef29be3fc07,,518,,M10,,,,Limousine,,Europa,,Heckantrieb,,links,,,,E28,518i,Sedan,JAP,M10,LHD,Auto,1983,1986,1019,src-b1d1c5db87b6,,,,,,
+E28,4131,src-0ef29be3fc07,,525 I,,M30,,,,Limousine,,Europa,,Heckantrieb,,links,,,,E28,525i,Sedan,EUR,M30,LHD,Manual,1981,1987,37810,src-56fe9e672d2f,525i,Sedan,M30,MANUAL,EUR,src-8d977c397c8f
+E28,4132,src-0ef29be3fc07,,525,,M30,,,,Limousine,,Europa,,Heckantrieb,,rechts,,,,E28,525i,Sedan,EUR,M30,RHD,Manual,1981,1987,3681,src-56fe9e672d2f,525i,Sedan,M30,MANUAL,EUR,src-8d977c397c8f
+E28,4141,src-0ef29be3fc07,,525 I A,,M30,,,,Limousine,,Europa,,Heckantrieb,,links,,,,E28,525i,Sedan,EUR,M30,LHD,Auto,1981,1987,8535,src-56fe9e672d2f,525i,Sedan,M30,AUTO,EUR,src-8d977c397c8f
+E28,4142,src-0ef29be3fc07,,525 i,,M30,,,,Limousine,,Europa,,Heckantrieb,,rechts,,,,E28,525i,Sedan,EUR,M30,RHD,Auto,1981,1987,4039,src-56fe9e672d2f,525i,Sedan,M30,AUTO,EUR,src-8d977c397c8f
+E28,4171,src-0ef29be3fc07,,528 I,,M30,,,,Limousine,,Europa,,Heckantrieb,,links,,,,E28,528i,Sedan,EUR,M30,LHD,Manual,1980,1987,54019,src-52f2ce023215,528i,Sedan,M30,MANUAL,EUR,src-dd7e5c745afc
+E28,4172,src-0ef29be3fc07,,528 I,,M30,,,,Limousine,,Europa,,Heckantrieb,,rechts,,,,E28,528i,Sedan,EUR,M30,RHD,Manual,1981,1987,5846,src-52f2ce023215,528i,Sedan,M30,MANUAL,EUR,src-dd7e5c745afc
+E28,4178,src-0ef29be3fc07,,528,,M30,,,,Limousine,,Europa,,Heckantrieb,,rechts,,,,E28,528i,Sedan,ZA,M30,RHD,Manual,1984,1988,744,src-52f2ce023215,,,,,,
+E28,4181,src-0ef29be3fc07,,528 I A,,M30,,,,Limousine,,Europa,,Heckantrieb,,links,,,,E28,528i,Sedan,EUR,M30,LHD,Auto,1980,1987,12106,src-52f2ce023215,528i,Sedan,M30,AUTO,EUR,src-dd7e5c745afc
+E28,4182,src-0ef29be3fc07,,528 I A,,M30,,,,Limousine,,Europa,,Heckantrieb,,rechts,,,,E28,528i,Sedan,EUR,M30,RHD,Auto,1981,1987,8808,src-52f2ce023215,528i,Sedan,M30,AUTO,EUR,src-dd7e5c745afc
+E28,4188,src-0ef29be3fc07,,528i,,M30,,,,Limousine,,Europa,,Heckantrieb,,rechts,,,,E28,528i,Sedan,ZA,M30,RHD,Auto,1984,1988,821,src-52f2ce023215,,,,,,
+E28,4211,src-0ef29be3fc07,,524 TD,,M21,,,,Limousine,,Europa,,Heckantrieb,,links,,,,E28,524td,Sedan,EUR,M21,LHD,Manual,1982,1987,52251,src-99ad4fc04992,524td,Sedan,M21,MANUAL,EUR,src-11c2cfa59b69
+E28,4214,,,,,,,,,,,,,,,,,,,E28,524td,Sedan,USA,M21,LHD,Manual,1983,1984,11,src-99ad4fc04992,524td,Sedan,M21,MANUAL,USA,src-11c2cfa59b69
+E28,4221,src-0ef29be3fc07,,524 TD A,,M21,,,,Limousine,,Europa,,Heckantrieb,,links,,,,E28,524td,Sedan,EUR,M21,LHD,Auto,1982,1987,18397,src-99ad4fc04992,524td,Sedan,M21,AUTO,EUR,src-11c2cfa59b69
+E28,4224,src-0ef29be3fc07,,524 TD A,,M21,,,,Limousine,,USA,,Heckantrieb,,links,,,,E28,524td,Sedan,USA,M21,LHD,Auto,1983,1985,3773,src-99ad4fc04992,524td,Sedan,M21,AUTO,USA,src-11c2cfa59b69
+E28,4231,src-0ef29be3fc07,,525 E,,M20,,,,Limousine,,Europa,,Heckantrieb,,links,,,,E28,525e,Sedan,EUR,M20,LHD,Manual,1984,1987,10417,src-f1ea105dbced,525e,Sedan,M20,MANUAL,EUR,src-11c2cfa59b69
+E28,4232,src-0ef29be3fc07,,525,,M20,,,,Limousine,,Europa,,Heckantrieb,,rechts,,,,E28,525e,Sedan,EUR,M20,RHD,Manual,1985,1987,149,src-f1ea105dbced,525e,Sedan,M20,MANUAL,EUR,src-bf4f60eb03cb
+E28,4241,src-0ef29be3fc07,,525 E A,,M20,,,,Limousine,,Europa,,Heckantrieb,,links,,,,E28,525e,Sedan,EUR,M20,LHD,Auto,1984,1987,4274,src-f1ea105dbced,525e,Sedan,M20,AUTO,EUR,src-bf4f60eb03cb
+E28,4242,src-0ef29be3fc07,,525 E A,,M20,,,,Limousine,,Europa,,Heckantrieb,,rechts,,,,E28,525e,Sedan,EUR,M20,RHD,Auto,1985,1987,916,src-f1ea105dbced,525e,Sedan,M20,AUTO,EUR,src-bf4f60eb03cb
+E28,4251,src-0ef29be3fc07,,525 E,,M20,,,,Limousine,,Europa,,Heckantrieb,,links,,,,E28,525e,Sedan,EUR,M20,LHD,Manual,1982,1987,7345,src-f1ea105dbced,525e,Sedan,M20,MANUAL,EUR,src-bf4f60eb03cb
+E28,4252,src-0ef29be3fc07,,525,,M20,,,,Limousine,,Europa,,Heckantrieb,,rechts,,,,E28,525e,Sedan,EUR,M20,RHD,Manual,1982,1987,45,src-f1ea105dbced,525e,Sedan,M20,MANUAL,EUR,src-8d977c397c8f
+E28,4258,src-0ef29be3fc07,,525 E,,M20,,,,Limousine,,Europa,,Heckantrieb,,rechts,,,,E28,525e,Sedan,ZA,M20,RHD,Manual,1986,1989,1707,src-f1ea105dbced,,,,,,
+E28,4261,src-0ef29be3fc07,,525 E A,,M20,,,,Limousine,,Europa,,Heckantrieb,,links,,,,E28,525e,Sedan,EUR,M20,LHD,Auto,1982,1987,9392,src-f1ea105dbced,525e,Sedan,M20,AUTO,EUR,src-8d977c397c8f
+E28,4262,src-0ef29be3fc07,,525 E A,,M20,,,,Limousine,,Europa,,Heckantrieb,,rechts,,,,E28,525e,Sedan,EUR,M20,RHD,Auto,1982,1987,8083,src-f1ea105dbced,525e,Sedan,M20,AUTO,EUR,src-dd7e5c745afc
+E28,4268,src-0ef29be3fc07,,525 E,,M20,,,,Limousine,,Europa,,Heckantrieb,,rechts,,,,E28,525e,Sedan,ZA,M20,RHD,Auto,1986,1989,1803,src-f1ea105dbced,,,,,,
+E28,4274,src-0ef29be3fc07,,533 I,,M30,,,,Limousine,,USA,,Heckantrieb,,links,,,,E28,533i,Sedan,USA,M30,LHD,Manual,1982,1984,8409,src-0ebccc3ee905,533i,Sedan,M30,MANUAL,USA,src-8d977c397c8f
+E28,4284,src-0ef29be3fc07,,533 I A,,M30,,,,Limousine,,USA,,Heckantrieb,,links,,,,E28,533i,Sedan,USA,M30,LHD,Auto,1982,1984,2901,src-0ebccc3ee905,533i,Sedan,M30,AUTO,USA,src-8d977c397c8f
+E28,4289,src-0ef29be3fc07,,533 I A,,M30,,,,Limousine,,Europa,,Heckantrieb,,links,,,,E28,533i,Sedan,JAP,M30,LHD,Auto,1982,1984,1487,src-0ebccc3ee905,,,,,,
+E28,4291,src-0ef29be3fc07,,524 D,,M21,,,,Limousine,,Europa,,Heckantrieb,,links,,,,,,,,,,,,,,,524d,Sedan,M21,MANUAL,EUR,src-11c2cfa59b69
+E28,4708,,,,,,,,,,,,,,,,,,,E28,535i,Sedan,ZA,M30,RHD,Manual,1981,1981,241,src-4e3a607d871c,,,,,,
+E28,4709,src-0ef29be3fc07,,535,,M30,,,,Limousine,,Südafrika,,Heckantrieb,,rechts,,,,E28,535i,Sedan,ZA,M30,RHD,Manual,1981,1985,1440,src-4e3a607d871c,,,,,,
+E28,4738,src-0ef29be3fc07,,520 I,,M20,,,,Limousine,,Südafrika,,Heckantrieb,,rechts,,,,E28,520i,Sedan,ZA,M20,RHD,Manual,1980,1988,3253,src-f412a645a665,,,,,,
+E28,4748,src-0ef29be3fc07,,520i,,M20,,,,Limousine,,Europa,,Heckantrieb,,rechts,,,,E28,520i,Sedan,ZA,M20,RHD,Auto,1981,1985,3188,src-f412a645a665,,,,,,
+E28,DA31,src-0ef29be3fc07,,525 I,,M30,,,,Limousine,,Europa,,Heckantrieb,,links,,,,,,,,,,,,,,,,,,,,
+E28,DA41,src-0ef29be3fc07,,525 I A,,M30,,,,Limousine,,Europa,,Heckantrieb,,links,,,,,,,,,,,,,,,,,,,,
+E28,DA42,src-0ef29be3fc07,,525 I A,,M30,,,,Limousine,,Europa,,Heckantrieb,,rechts,,,,,,,,,,,,,,,,,,,,
+E28,DA71,src-0ef29be3fc07,,528 I,,M30,,,,Limousine,,Europa,,Heckantrieb,,links,,,,,,,,,,,,,,,,,,,,
+E28,DA72,src-0ef29be3fc07,,528 I,,M30,,,,Limousine,,Europa,,Heckantrieb,,rechts,,,,,,,,,,,,,,,,,,,,
+E28,DA81,src-0ef29be3fc07,,528 I A,,M30,,,,Limousine,,Europa,,Heckantrieb,,links,,,,,,,,,,,,,,,,,,,,
+E28,DA82,src-0ef29be3fc07,,528 I A,,M30,,,,Limousine,,Europa,,Heckantrieb,,rechts,,,,,,,,,,,,,,,,,,,,
+E28,DB11,src-0ef29be3fc07,,524 Td,,M21,,,,Limousine,,Europa,,Heckantrieb,,links,,,,,,,,,,,,,,,,,,,,
+E28,DB21,src-0ef29be3fc07,,524 Td A,,M21,,,,Limousine,,Europa,,Heckantrieb,,links,,,,,,,,,,,,,,,,,,,,
+E28,DB24,src-0ef29be3fc07,,524 Td A,,M21,,,,Limousine,,USA,,Heckantrieb,,links,,,,,,,,,,,,,,,,,,,,
+E28,DB31,src-0ef29be3fc07,,525 E,,M20,,,,Limousine,,Europa,,Heckantrieb,,links,,,,,,,,,,,,,,,,,,,,
+E28,DB32,src-0ef29be3fc07,,525 E,,M20,,,,Limousine,,Europa,,Heckantrieb,,rechts,,,,,,,,,,,,,,,,,,,,
+E28,DB41,src-0ef29be3fc07,,525 E A,,M20,,,,Limousine,,Europa,,Heckantrieb,,links,,,,,,,,,,,,,,,,,,,,
+E28,DB51,src-0ef29be3fc07,,525 E,,M20,,,,Limousine,,Europa,,Heckantrieb,,links,,,,,,,,,,,,,,,,,,,,
+E28,DB52,src-0ef29be3fc07,,525 E,,M20,,,,Limousine,,Europa,,Heckantrieb,,rechts,,,,,,,,,,,,,,,,,,,,
+E28,DB58,src-0ef29be3fc07,,525 E,,M20,,,,Limousine,,Europa,,Heckantrieb,,rechts,,,,,,,,,,,,,,,,,,,,
+E28,DB61,src-0ef29be3fc07,,525 E A,,M20,,,,Limousine,,Europa,,Heckantrieb,,links,,,,,,,,,,,,,,,,,,,,
+E28,DB62,src-0ef29be3fc07,,525 E A,,M20,,,,Limousine,,Europa,,Heckantrieb,,rechts,,,,,,,,,,,,,,,,,,,,
+E28,DB68,src-0ef29be3fc07,,525 E A,,M20,,,,Limousine,,Europa,,Heckantrieb,,rechts,,,,,,,,,,,,,,,,,,,,
+E28,DB74,src-0ef29be3fc07,,533 I,,M30,,,,Limousine,,USA,,Heckantrieb,,links,,,,,,,,,,,,,,,,,,,,
+E28,DB84,src-0ef29be3fc07,,533 I A,,M30,,,,Limousine,,USA,,Heckantrieb,,links,,,,,,,,,,,,,,,,,,,,
+E28,DB91,src-0ef29be3fc07,,524 D,,M21,,,,Limousine,,Europa,,Heckantrieb,,links,,,,,,,,,,,,,,,,,,,,
+E28,DC11,src-0ef29be3fc07,,535I LL,,M30,155,1985-01,1987-11,Limousine,,Europa,,Heckantrieb,,links,,,,E28,535i,Sedan,EUR,M30,LHD,Manual,1985,1987,1335,src-4e3a607d871c,535i,Sedan,M30,MANUAL,EUR,src-dd7e5c745afc
+E28,DC12,src-0ef29be3fc07,,535i,,M30,155,1985-07,1985-07,Limousine,,Europa,,Heckantrieb,,rechts,,,,E28,535i,Sedan,EUR,M30,RHD,Manual,1985,1985,2,src-4e3a607d871c,535i,Sedan,M30,MANUAL,EUR,src-8d977c397c8f
+E28,DC21,src-0ef29be3fc07,,535 I A,,M30,155,1985-01,1987-12,Limousine,,Europa,,Heckantrieb,,links,,,,E28,535i,Sedan,EUR,M30,LHD,Auto,1985,1987,607,src-4e3a607d871c,535i,Sedan,M30,AUTO,EUR,src-8d977c397c8f
+E28,DC22,src-0ef29be3fc07,,535 I A,,M30,155,1985-07,1987-09,Limousine,,Europa,,Heckantrieb,,rechts,,,,E28,535i,Sedan,EUR,M30,RHD,Auto,1985,1987,752,src-4e3a607d871c,535i,Sedan,M30,AUTO,EUR,src-8d977c397c8f
+E28,DC29,src-0ef29be3fc07,,535 I A,,M30,,1985-01,1987-09,Limousine,,Europa,,Heckantrieb,,links,,,,E28,535i,Sedan,JAP,M30,LHD,Auto,1985,1987,1814,src-4e3a607d871c,,,,,,
+E28,DC31,src-0ef29be3fc07,,535 I,,M30,,1985-01,1987-11,Limousine,,Europa,,Heckantrieb,,links,,,,E28,535i,Sedan,EUR,M30,LHD,Manual,1985,1987,3089,src-4e3a607d871c,535i,Sedan,M30,MANUAL,EUR,src-8d977c397c8f
+E28,DC32,src-0ef29be3fc07,,535 I RL,,M30,,1985-01,1987-10,Limousine,,Europa,,Heckantrieb,,rechts,,,,E28,535i,Sedan,EUR,M30,RHD,Manual,1985,1987,287,src-4e3a607d871c,535i,Sedan,M30,MANUAL,EUR,src-8d977c397c8f
+E28,DC41,src-0ef29be3fc07,,535 I A,,M30,,1984-12,1987-09,Limousine,,Europa,,Heckantrieb,,links,,,,E28,535i,Sedan,EUR,M30,LHD,Auto,1984,1987,625,src-4e3a607d871c,535i,Sedan,M30,AUTO,EUR,src-8d977c397c8f
+E28,DC42,src-0ef29be3fc07,,535 I A,,M30,,1985-02,1987-11,Limousine,,Europa,,Heckantrieb,,rechts,,,,E28,535i,Sedan,EUR,M30,RHD,Auto,1985,1987,446,src-4e3a607d871c,535i,Sedan,M30,AUTO,EUR,src-8d977c397c8f
+E28,DC51,src-0ef29be3fc07,,535 I K,,M30,,1985-03,1987-09,Limousine,,Europa,,Heckantrieb,,links,,,,E28,M535i,Sedan,EUR,M30,LHD,Manual,1985,1987,718,src-bcc0e2e48d96,M535i,Sedan,M30,MANUAL,EUR,src-8d977c397c8f
+E28,DC52,src-0ef29be3fc07,,535 I RL,,M30,,1985-09,1987-03,Limousine,,Europa,,Heckantrieb,,rechts,,,,E28,M535i,Sedan,EUR,M30,RHD,Manual,1985,1987,224,src-bcc0e2e48d96,M535i,Sedan,M30,MANUAL,EUR,src-8d977c397c8f
+E28,DC61,src-0ef29be3fc07,,535 I A,,M30,,1985-03,1987-09,Limousine,,Europa,,Heckantrieb,,links,,,,E28,M535i,Sedan,EUR,M30,LHD,Auto,1985,1987,216,src-bcc0e2e48d96,M535i,Sedan,M30,AUTO,EUR,src-8d977c397c8f
+E28,DC71,src-0ef29be3fc07,,535 I,,M30,,1984-07,1987-12,Limousine,,Europa,,Heckantrieb,,links,,,,E28,M535i,Sedan,EUR,M30,LHD,Manual,1984,1987,4475,src-bcc0e2e48d96,M535i,Sedan,M30,MANUAL,EUR,src-8d977c397c8f
+E28,DC72,src-0ef29be3fc07,,535 I RL,,M30,,1984-07,1987-10,Limousine,,Europa,,Heckantrieb,,rechts,,,,E28,M535i,Sedan,EUR,M30,RHD,Manual,1984,1987,1137,src-bcc0e2e48d96,M535i,Sedan,M30,MANUAL,EUR,src-8d977c397c8f
+E28,DC74,src-0ef29be3fc07,,535 I US,,M30,,1984-09,1987-12,Limousine,,USA,,Heckantrieb,,links,,,,E28,535i,Sedan,USA,M30,LHD,Manual,1984,1987,15058,src-4e3a607d871c,535i,Sedan,M30,MANUAL,USA,src-8d977c397c8f
+E28,DC78,src-0ef29be3fc07,,535 I RL,,M30,,1985-01,1990-08,Limousine,,Europa,,Heckantrieb,,rechts,,,,E28,535i,Sedan,ZA,M30,RHD,Manual,1985,1990,1480,src-4e3a607d871c,,,,,,
+E28,DC81,src-0ef29be3fc07,,535 I A,,M30,,1984-09,1987-09,Limousine,,Europa,,Heckantrieb,,links,,,,E28,M535i,Sedan,EUR,M30,LHD,Auto,1984,1987,861,src-bcc0e2e48d96,M535i,Sedan,M30,AUTO,EUR,src-8d977c397c8f
+E28,DC82,src-0ef29be3fc07,,535 I A,,M30,,1985-01,1987-11,Limousine,,Europa,,Heckantrieb,,rechts,,,,E28,M535i,Sedan,EUR,M30,RHD,Auto,1985,1987,712,src-bcc0e2e48d96,M535i,Sedan,M30,AUTO,EUR,src-f4cf4b292b27
+E28,DC84,src-0ef29be3fc07,,535 I A,,M30,,1984-09,1987-12,Limousine,,USA,,Heckantrieb,,links,,,,E28,535i,Sedan,USA,M30,LHD,Auto,1984,1987,12157,src-4e3a607d871c,535i,Sedan,M30,AUTO,USA,src-8d977c397c8f
+E28,DC88,src-0ef29be3fc07,,535 I A,,M30,,1986-01,1990-08,Limousine,,Europa,,Heckantrieb,,rechts,,,,E28,535i,Sedan,ZA,M30,RHD,Auto,1986,1990,1638,src-4e3a607d871c,,,,,,
+E28,DC89,src-0ef29be3fc07,,535 I A,,M30,,1984-10,1987-09,Limousine,,Europa,,Heckantrieb,,links,,,,E28,M535i,Sedan,JAP,M30,LHD,Auto,1984,1987,1140,src-bcc0e2e48d96,,,,,,
+E28,DC91,src-0ef29be3fc07,,M5,,S38,,1984-10,1987-09,Limousine,,Europa,,Heckantrieb,,links,,,,E28,M5,Sedan,EUR,S38,LHD,Manual,1984,1987,588,src-1f0de71f8b52,M5,Sedan,S38,MANUAL,EUR,src-5b792055087b
+E28,DC92,src-0ef29be3fc07,,M 5 RL,,S38,,1986-03,1987-11,Limousine,,Europa,,Heckantrieb,,rechts,,,,E28,M5,Sedan,EUR,S38,RHD,Manual,1986,1987,187,src-1f0de71f8b52,M5,Sedan,S38,MANUAL,EUR,src-9ceaae0d741d
+E28,DC93,src-0ef29be3fc07,,M5,,S38,,1986-11,1987-11,Limousine,,USA,,Heckantrieb,,links,,,,E28,M5,Sedan,USA,S38,LHD,Manual,1986,1987,1370,src-1f0de71f8b52,M5,Sedan,S38,MANUAL,USA,src-5b792055087b
+E28,DC98,,,,,,,,,,,,,,,,,,,E28,M5,Sedan,ZA,S38,RHD,Manual,1987,1988,2,src-1f0de71f8b52,,,,,,
+E28,DG48,src-0ef29be3fc07,,520 I A,,M20,,,,Limousine,,Europa,,Heckantrieb,,rechts,,,,,,,,,,,,,,,,,,,,
+E28,DK11,src-0ef29be3fc07,,518 I,,M20,,,,Limousine,,Europa,,Heckantrieb,,links,,,,,,,,,,,,,,,,,,,,
+E28,DK31,src-0ef29be3fc07,,520 I,,M20,,,,Limousine,,Europa,,Heckantrieb,,links,,,,,,,,,,,,,,,,,,,,
+E28,DK41,src-0ef29be3fc07,,520 I A,,M20,,,,Limousine,,Europa,,Heckantrieb,,links,,,,,,,,,,,,,,,,,,,,
+E28,DK51,src-0ef29be3fc07,,520 I,,M20,,,,Limousine,,Europa,,Heckantrieb,,links,,,,,,,,,,,,,,,,,,,,
+E28,DK52,src-0ef29be3fc07,,520 I Rl,,M20,,,,Limousine,,Europa,,Heckantrieb,,rechts,,,,,,,,,,,,,,,,,,,,
+E28,DK58,src-0ef29be3fc07,,520 I Rl,,M20,,,,Limousine,,Europa,,Heckantrieb,,rechts,,,,,,,,,,,,,,,,,,,,
+E28,DK61,src-0ef29be3fc07,,520 I A,,M20,,,,Limousine,,Europa,,Heckantrieb,,links,,,,,,,,,,,,,,,,,,,,
+E28,DK62,src-0ef29be3fc07,,520 I A,,M20,,,,Limousine,,Europa,,Heckantrieb,,rechts,,,,,,,,,,,,,,,,,,,,
+E28,DK68,src-0ef29be3fc07,,520 I A,,M20,,,,Limousine,,Europa,,Heckantrieb,,rechts,,,,,,,,,,,,,,,,,,,,
+E28,DK73,src-0ef29be3fc07,,528 E,,M20,,,,Limousine,,USA,,Heckantrieb,,links,,,,,,,,,,,,,,,,,,,,
+E28,DK83,src-0ef29be3fc07,,528 E,,M20,,,,Limousine,,USA,,Heckantrieb,,links,,,,,,,,,,,,,,,,,,,,
+E28,DK89,src-0ef29be3fc07,,528 E,,M20,,,,Limousine,,Europa,,Heckantrieb,,links,,,,,,,,,,,,,,,,,,,,
+E28,DK91,src-0ef29be3fc07,,518 I,,M10,,,,Limousine,,Europa,,Heckantrieb,,links,,,,,,,,,,,,,,,,,,,,
+E28,DK92,src-0ef29be3fc07,,518 I,,M10,,,,Limousine,,Europa,,Heckantrieb,,rechts,,,,,,,,,,,,,,,,,,,,

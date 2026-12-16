@@ -1,0 +1,10 @@
+key,series,model,body,market,steering,drive,doors,gear_group,gearbox,power_ps,power_basis,first,last,allocated,assembly,site_scope,evidence,review,status
+E86/DU51,Z4,Z4 3.0si,COU,EUR,LHD,RWD,2,MECH,,265,archive_kw,2005-10,2008-08,7202,,,AIV,,vin
+E86/DU52,Z4,Z4 3.0si,COU,EUR,RHD,RWD,2,MECH,,265,archive_kw,2005-10,2008-08,3207,,,AIV,,vin
+E86/DU53,Z4,Z4 3.0si,COU,USA,LHD,RWD,2,MECH,,265,archive_kw,2005-10,2008-08,2104,,,AIV,,vin
+E86/DU61,Z4,Z4 3.0si,COU,EUR,LHD,RWD,2,AUT,,,,,,,,,I,type_only,type_only
+E86/DU62,Z4,Z4 3.0si,COU,EUR,RHD,RWD,2,AUT,,,,,,,,,I,type_only,type_only
+E86/DU63,Z4,Z4 3.0si,COU,USA,LHD,RWD,2,AUT,,,,,,,,,I,type_only,type_only
+E86/DU91,Z4,Z4 M Coupé,COU,EUR,LHD,RWD,2,MECH,,343,archive_kw,2005-10,2008-07,1714,,,AIV,labels,vin
+E86/DU92,Z4,Z4 M Coupé,COU,EUR,RHD,RWD,2,MECH,,343,archive_kw,2006-02,2008-06,1052,,,AIV,labels,vin
+E86/DU93,Z4,Z4 M Coupé,COU,USA,LHD,RWD,2,MECH,,334,archive_kw,2005-10,2008-08,1815,,,AIV,labels,vin

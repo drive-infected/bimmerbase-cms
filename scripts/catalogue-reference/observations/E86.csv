@@ -1,0 +1,10 @@
+group,code,archive,ista_page,archive_model,ista_model,archive_engine,kw,first,last,body,ista_body,market,ista_market,drive,ista_drive,steer,ista_steer,doors,ista_trans,vin_group,vin_model,vin_body,vin_market,vin_engine,vin_steer,vin_trans,vin_from,vin_to,vin_count,vin_source,parts_model,parts_body,parts_engine,parts_trans,parts_market,parts_source
+E86,DU51,src-e3a4e36e3236,126,Z4 3.0si,Z4 3.0si,N52B30O0,195,2005-10,2008-08,Coupé,COU,Europa,EUR,Heckantrieb,RWD,links,LL,2,MECH,E86,Z4 3.0si,Coupe,EUR,N52,LHD,,2005,2008,7202,src-557a1bd6b56c,,,,,,
+E86,DU52,src-e3a4e36e3236,126,Z4 3.0si,Z4 3.0si,N52B30O0,195,2005-10,2008-08,Coupé,COU,Europa,EUR,Heckantrieb,RWD,rechts,RL,2,MECH,E86,Z4 3.0si,Coupe,EUR,N52,RHD,,2005,2008,3207,src-557a1bd6b56c,,,,,,
+E86,DU53,src-e3a4e36e3236,126,Z4 3.0si,Z4 3.0si,N52B30O0,195,2005-10,2008-08,Coupé,COU,USA,USA,Heckantrieb,RWD,links,LL,2,MECH,E86,Z4 3.0si,Coupe,USA,N52,LHD,,2005,2008,2104,src-557a1bd6b56c,,,,,,
+E86,DU61,,126-127,,Z4 3.0si,,,,,,COU,,EUR,,RWD,,LL,2,AUT,,,,,,,,,,,,,,,,,
+E86,DU62,,126-127,,Z4 3.0si,,,,,,COU,,EUR,,RWD,,RL,2,AUT,,,,,,,,,,,,,,,,,
+E86,DU63,,127,,Z4 3.0si,,,,,,COU,,USA,,RWD,,LL,2,AUT,,,,,,,,,,,,,,,,,
+E86,DU91,src-c7eaa8f28744,127,Z4 M Coupé,Z4 M 3.2,S54,252,2005-10,2008-07,Coupé,COU,Europa,EUR,Heckantrieb,RWD,links,LL,2,MECH,E86,Z4 M3.2,Coupe,EUR,S54,LHD,,2005,2008,1714,src-30d17394fa07,,,,,,
+E86,DU92,src-c7eaa8f28744,127,Z4 M Coupé,Z4 M 3.2,S54,252,2006-02,2008-06,Coupé,COU,Europa,EUR,Heckantrieb,RWD,rechts,RL,2,MECH,E86,Z4 M3.2,Coupe,EUR,S54,RHD,,2006,2008,1052,src-30d17394fa07,,,,,,
+E86,DU93,src-c7eaa8f28744,127,Z4 M Coupé,Z4 M 3.2,S54,246,2005-10,2008-08,Coupé,COU,USA,USA,Heckantrieb,RWD,links,LL,2,MECH,E86,Z4 M3.2,Coupe,USA,S54,LHD,,2005,2008,1815,src-30d17394fa07,,,,,,

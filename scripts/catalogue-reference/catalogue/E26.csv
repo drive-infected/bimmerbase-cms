@@ -1,0 +1,2 @@
+key,series,model,body,market,steering,drive,doors,gear_group,gearbox,power_ps,power_basis,first,last,allocated,assembly,site_scope,evidence,review,status
+E26/5991,M1,M1,COU,EUR,LHD,RWD,2,MECH,,277,m1card,,,,Baur Stuttgart,M1 mechanical assembly,P,engine|layout_review,conflict

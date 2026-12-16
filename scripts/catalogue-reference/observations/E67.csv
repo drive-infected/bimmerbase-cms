@@ -1,0 +1,9 @@
+group,code,archive,ista_page,archive_model,ista_model,archive_engine,kw,first,last,body,ista_body,market,ista_market,drive,ista_drive,steer,ista_steer,doors,ista_trans,vin_group,vin_model,vin_body,vin_market,vin_engine,vin_steer,vin_trans,vin_from,vin_to,vin_count,vin_source,parts_model,parts_body,parts_engine,parts_trans,parts_market,parts_source
+E67,GP61,src-db88d0e6dde2,172,745Li,745LiS,N62B44O0,245,2002-10,2004-12,Limousine,LIM,Europa,EUR,Heckantrieb,RWD,links,LL,4,AUT,,,,,,,,,,,,,,,,,
+E67,GP62,src-db88d0e6dde2,172,745i,745LiS,N62B44O0,245,2003-06,2004-12,Limousine,LIM,Europa,EUR,Heckantrieb,RWD,rechts,RL,4,AUT,,,,,,,,,,,,,,,,,
+E67,GP81,src-db88d0e6dde2,172,760Li,760LiS,N73B60O0,327,2002-10,2005-01,Limousine,LIM,Europa,EUR,Heckantrieb,RWD,links,LL,4,AUT,E67,760LiS,Sedan,EUR,N73,LHD,Auto,2002,2005,178,src-8c50269d4b95,,,,,,
+E67,GP82,src-db88d0e6dde2,172,760i,760LiS,N73B60O0,327,2003-05,2005-01,Limousine,LIM,Europa,EUR,Heckantrieb,RWD,rechts,RL,4,AUT,E67,760LiS,Sedan,EUR,N73,RHD,Auto,2003,2005,18,src-8c50269d4b95,,,,,,
+E67,HP61,src-db88d0e6dde2,153,745Li,745LiS,N62B44O0,245,2005-02,2008-06,Limousine,LIM,Europa,EUR,Heckantrieb,RWD,links,LL,4,AUT,,,,,,,,,,,,,,,,,
+E67,HP62,src-db88d0e6dde2,153,745Li,745LiS,N62B44O0,245,2004-10,2008-06,Limousine,LIM,Europa,EUR,Heckantrieb,RWD,rechts,RL,4,AUT,,,,,,,,,,,,,,,,,
+E67,HP81,src-db88d0e6dde2,153,760Li,760LiS,N73B60O1,327,2004-09,2008-06,Limousine,LIM,Europa,EUR,Heckantrieb,RWD,links,LL,4,AUT,E67,760LiS,Sedan,EUR,N73,LHD,Auto,2004,2008,266,src-8c50269d4b95,,,,,,
+E67,HP82,src-db88d0e6dde2,153,760i,760LiS,N73B60O1,327,2005-05,2008-06,Limousine,LIM,Europa,EUR,Heckantrieb,RWD,rechts,RL,4,AUT,E67,760LiS,Sedan,EUR,N73,RHD,Auto,2005,2008,61,src-8c50269d4b95,,,,,,

@@ -1,0 +1,58 @@
+group,model,reason,type_ps,classic_hp,refs
+E81,120tis,type_list_only,,,
+E30,316i,check_output_scope,90 99,100 102,src-86475d093fe6 src-99f45052da3a
+E30,318i,check_output_scope,102 113 140,105 113,src-5f38ee0e4ab7 src-b97aca16862e src-d54f06dbff6c
+E30,318is,check_output_scope,140,136,src-e54175c0c86b
+E30,320i,check_output_scope,129 150,125 129,src-e202c3aacc02 src-3ef1118ecf3a src-4ec5a5b71de2
+E30,320is,check_output_scope,150 192,192,src-11f34edb0915
+E30,325e,check_output_scope,122 170,122,src-30fcc08f0dcd
+E30,325es,no_code_match,,122,src-1c5b1c2a8dee
+E30,325i,check_output_scope,170 192,170,src-233829949a76 src-b0ae78872ca6 src-78ac89d49003
+E30,325iX,check_output_scope,170 171 192,171,src-094b977cd0b6
+E30,333i,no_code_match,,197,src-7b24e2c26ed6
+E30,M3,check_output_scope,215 220 238,220 238,src-b71f20186357 src-59827c3de49b src-60cb7cfe599a src-86ed708ef64e src-9327e82f7bd4 src-0822345551c9
+E36,316g,check_output_scope,88,102,src-4371e42e209b
+E36,316i,check_output_scope,99 102 105 113,100 102,src-e1fc4f425e5b src-81870f7e7dbf src-835aa1b6b30a src-158efbd02faf
+E36,323i,check_output_scope,170 190,170,src-6569ed949df0 src-b9f5a0a17c9e src-61188e77fb33 src-cec2076e7a8c
+E36,328i,check_output_scope,193 204,193,src-53a139017eb1 src-08c1ea92e393 src-41a5067717c1 src-f4b00216f8e9
+E36,M3,check_output_scope,239 243 286 295 321,243 286 321,src-9805223a7a08 src-44e1088e786c src-863c3ca9601a src-71e919570e9b src-31685fa4ba5c src-f365d7c7dc22 src-f51450cfba81 src-5e64f36ec2ac src-3496b0c8260a
+E46,316Ci,check_output_scope,105 116,115,src-70f90727bbd3
+E46,316i,check_output_scope,102 105 116,115,src-0adf9b2090b5 src-2c9d4e6ac06e
+E46,318Ci,check_output_scope,118 143 150,143,src-f33f22f703ce src-3bc463ceaae5
+E46,320Ci,check_output_scope,150 170,170,src-452992994920 src-f51e38c47ebe
+E46,323i,check_output_scope,170 184,170,src-6c90256771e6 src-af53836b7d6e
+E46,325Ci,check_output_scope,179 192,192,src-9c5e982b5692 src-d0427d6cd132
+E46,325i,check_output_scope,179 190 192,192,src-e761c4a3bbe7 src-9db844d4b4f7
+E46,330i,check_output_scope,219 231,231,src-092620602251
+E46,330xd,check_output_scope,184 204,184,src-19909e904138 src-65a79566a4c7
+E90,M3 GT,type_list_only,,,
+E12,533i,no_code_match,,,src-0d0d2e2c0cf7
+E28,535i,check_output_scope,211,218,src-a3e6e1cd5b32
+E34,520i,check_output_scope,129 150,150,src-d2c59faffbd6 src-59f721ac55b7
+E34,525i,check_output_scope,170 192,192,src-fcc426294034 src-4d841048224d
+E34,M5,check_output_scope,315 347,315 340,src-7811d2b8008d src-cf35e573dc54 src-5a2d13cfe02e src-96dcbd849da3 src-47d285735582 src-3cff1c24d910
+E39,518i,type_list_only,,,
+E39,520i,check_output_scope,136 150 170,150,src-1dc5ff5d2d75 src-e578e455ae91
+E39,523i,check_output_scope,170 184 190,170,src-6eb8f70e4cc7 src-72fec2800558
+E39,528iP,type_list_only,,,
+E39,530i,check_output_scope,219 231,231,src-d668d1ed5e34 src-fc178ab0d9be
+E39,535i,check_output_scope,231 245,235,src-59e28ba69819
+E32,730iL,check_output_scope,188 218,184 218,src-c63910d9d8ac src-3e38d1f43ff5
+E32,735i,check_output_scope,211 220,211,src-667485bedfc4
+E38,735i,check_output_scope,231 238,235,src-afdac40b1494
+E38,735iL,check_output_scope,231 238,235,src-4e48fcebc14d
+E38,740d,check_output_scope,245,238,src-38894528a525
+E65,730d,check_output_scope,204 218 231,218,src-cbdef99f2407
+E65,730i,check_output_scope,231 258,231,src-36030748efbf
+E65,745d,check_output_scope,329,300,src-bd38aaea7006
+E66,730Li,check_output_scope,219 231 258,231,src-66b72608a4f1
+E31,850Ci,check_output_scope,299 326,327,src-0647e185272b
+E31,850i,no_code_match,,300,src-1a1089b93e32
+E53,X5 3.0d,check_output_scope,184 218,184,src-f18ba154a925
+E53,X5 4.4i,check_output_scope,286 320,286,src-97eeec8c2da6
+E36,Z3 1.8,check_output_scope,116 118,115,src-e23def8ff226
+E36,Z3 1.9i,no_code_match,,118,src-888b34f0f727
+E85,Z4 2.5i,check_output_scope,177 192,192,src-11371225f7fd
+E85,Z4 3.0i,check_output_scope,218 231,231,src-512bd3152660
+E85,Z4 3.0si,check_output_scope,258 265,265,src-c75281d8dc3b src-898aa329c739
+E86,Z4 M Coupé,check_output_scope,334 343,343,src-575eba50cdf9

@@ -1,0 +1,69 @@
+group,code,archive,ista_page,archive_model,ista_model,archive_engine,kw,first,last,body,ista_body,market,ista_market,drive,ista_drive,steer,ista_steer,doors,ista_trans,vin_group,vin_model,vin_body,vin_market,vin_engine,vin_steer,vin_trans,vin_from,vin_to,vin_count,vin_source,parts_model,parts_body,parts_engine,parts_trans,parts_market,parts_source
+E24,5111,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,630CS,Coupe,M30,MANUAL,EUR,src-386f0b51d428
+E24,5121,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,630CS,Coupe,M30,AUTO,EUR,src-386f0b51d428
+E24,5131,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,628CSi,Coupe,M30,MANUAL,EUR,src-c43a438dd4b8
+E24,5132,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,628CSi,Coupe,M30,MANUAL,EUR,src-23eff74316f5
+E24,5133,,,,,,,,,,,,,,,,,,,E24,630CSi,Coupe,USA,M30,LHD,Manual,1976,1977,432,src-85a5460b1d26,630CSi,Coupe,M30,MANUAL,USA,src-c43a438dd4b8
+E24,5134,,,,,,,,,,,,,,,,,,,E24,630CSi,Coupe,USA,M30,LHD,Manual,1976,1977,496,src-85a5460b1d26,630CSi,Coupe,M30,MANUAL,USA,src-c43a438dd4b8
+E24,5141,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,628CSi,Coupe,M30,AUTO,EUR,src-23eff74316f5
+E24,5142,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,628CSi,Coupe,M30,AUTO,EUR,src-23eff74316f5
+E24,5143,,,,,,,,,,,,,,,,,,,E24,630CSi,Coupe,USA,M30,LHD,Auto,1976,1977,430,src-85a5460b1d26,630CSi,Coupe,M30,AUTO,USA,src-c43a438dd4b8
+E24,5144,,,,,,,,,,,,,,,,,,,E24,630CSi,Coupe,USA,M30,LHD,Auto,1976,1977,436,src-85a5460b1d26,630CSi,Coupe,M30,AUTO,USA,src-c43a438dd4b8
+E24,5171,src-8b5789c7cbe6,,628 CSi,,M30,,,,Coupé,,Europa,,Heckantrieb,,links,,,,,,,,,,,,,,,628CSi,Coupe,M30,MANUAL,EUR,src-23eff74316f5
+E24,5172,src-8b5789c7cbe6,,628 cs,,M30,,,,Coupé,,Europa,,Heckantrieb,,rechts,,,,,,,,,,,,,,,628CSi,Coupe,M30,MANUAL,EUR,src-4ef73fa84f47
+E24,5181,src-8b5789c7cbe6,,628 CSI,,M30,,,,Coupé,,Europa,,Heckantrieb,,links,,,,,,,,,,,,,,,628CSi,Coupe,M30,AUTO,EUR,src-386f0b51d428
+E24,5182,src-8b5789c7cbe6,,628 CSI,,M30,,,,Coupé,,Europa,,Heckantrieb,,rechts,,,,,,,,,,,,,,,628CSi,Coupe,M30,AUTO,EUR,src-386f0b51d428
+E24,5231,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,633CSi,Coupe,M30,MANUAL,EUR,src-4ef73fa84f47
+E24,5232,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,633CSi,Coupe,M30,MANUAL,EUR,src-4ef73fa84f47
+E24,5233,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,633CSi,Coupe,M30,MANUAL,USA,src-d94a36976fda
+E24,5234,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,633CSi,Coupe,M30,MANUAL,USA,src-d94a36976fda
+E24,5235,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,633CSi,Coupe,M30,MANUAL,USA,src-d94a36976fda
+E24,5236,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,633CSi,Coupe,M30,MANUAL,USA,src-d94a36976fda
+E24,5241,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,633CSi,Coupe,M30,AUTO,EUR,src-4ef73fa84f47
+E24,5242,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,633CSi,Coupe,M30,AUTO,EUR,src-4ef73fa84f47
+E24,5243,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,633CSi,Coupe,M30,AUTO,USA,src-d94a36976fda
+E24,5244,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,633CSi,Coupe,M30,AUTO,USA,src-d94a36976fda
+E24,5245,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,633CSi,Coupe,M30,AUTO,USA,src-d94a36976fda
+E24,5246,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,633CSi,Coupe,M30,AUTO,USA,src-d94a36976fda
+E24,5274,src-8b5789c7cbe6,,633 CSI,,M30,,,,Coupé,,USA,,Heckantrieb,,links,,,,,,,,,,,,,,,633CSi,Coupe,M30,MANUAL,USA,src-d94a36976fda
+E24,5284,src-8b5789c7cbe6,,633 CSI,,M30,,,,Coupé,,USA,,Heckantrieb,,links,,,,,,,,,,,,,,,633CSi,Coupe,M30,AUTO,USA,src-d94a36976fda
+E24,5289,src-8b5789c7cbe6,,633 CSI,,M30,,,,Coupé,,Europa,,Heckantrieb,,links,,,,,,,,,,,,,,,,,,,,
+E24,5331,,,,,,,,,,,,,,,,,,,E24,635CSi,Coupe,EUR,M30,LHD,Manual,1977,1982,8072,src-0aaea4d6323f,635CSi,Coupe,M30,MANUAL,EUR,src-d94a36976fda
+E24,5332,,,,,,,,,,,,,,,,,,,E24,635CSi,Coupe,EUR,M30,RHD,Manual,1978,1982,825,src-0aaea4d6323f,635CSi,Coupe,M30,MANUAL,EUR,src-4bcccbb0df9e
+E24,5341,,,,,,,,,,,,,,,,,,,E24,635CSi,Coupe,EUR,M30,LHD,Auto,1979,1982,1958,src-0aaea4d6323f,635CSi,Coupe,M30,AUTO,EUR,src-4bcccbb0df9e
+E24,5342,,,,,,,,,,,,,,,,,,,E24,635CSi,Coupe,EUR,M30,RHD,Auto,1979,1982,1143,src-0aaea4d6323f,635CSi,Coupe,M30,AUTO,EUR,src-4bcccbb0df9e
+E24,5351,src-8b5789c7cbe6,,635 CSi,,M30,,,,Coupé,,Europa,,Heckantrieb,,links,,,,E24,635CSi,Coupe,EUR,M30,LHD,Manual,1985,1989,949,src-0aaea4d6323f,635CSi,Coupe,M30,MANUAL,EUR,src-4bcccbb0df9e
+E24,5352,src-8b5789c7cbe6,,635 CSI,,M30,,,,Coupé,,Europa,,Heckantrieb,,rechts,,,,E24,635CSi,Coupe,EUR,M30,RHD,Manual,1986,1987,58,src-0aaea4d6323f,635CSi,Coupe,M30,MANUAL,EUR,src-d94a36976fda
+E24,5361,src-8b5789c7cbe6,,635 CSI,,M30,,,,Coupé,,Europa,,Heckantrieb,,links,,,,E24,635CSi,Coupe,EUR,M30,LHD,Auto,1985,1989,940,src-0aaea4d6323f,635CSi,Coupe,M30,AUTO,EUR,src-d94a36976fda
+E24,5362,src-8b5789c7cbe6,,635 CSI,,M30,,,,Coupé,,Europa,,Heckantrieb,,rechts,,,,E24,635CSi,Coupe,EUR,M30,RHD,Auto,1986,1989,270,src-0aaea4d6323f,635CSi,Coupe,M30,AUTO,EUR,src-d94a36976fda
+E24,5371,src-8b5789c7cbe6,,635 CSI,,M30,,,,Coupé,,Europa,,Heckantrieb,,links,,,,E24,635CSi,Coupe,EUR,M30,LHD,Manual,1981,1989,7343,src-0aaea4d6323f,635CSi,Coupe,M30,MANUAL,EUR,src-d94a36976fda
+E24,5372,src-8b5789c7cbe6,,635 CSI,,M30,,,,Coupé,,Europa,,Heckantrieb,,rechts,,,,E24,635CSi,Coupe,EUR,M30,RHD,Manual,1982,1989,467,src-0aaea4d6323f,635CSi,Coupe,M30,MANUAL,EUR,src-d94a36976fda
+E24,5374,src-8b5789c7cbe6,,635 CSI,,M30,,,,Coupé,,USA,,Heckantrieb,,links,,,,E24,635CSi,Coupe,USA,M30,LHD,Manual,1984,1989,3713,src-0aaea4d6323f,635CSi,Coupe,M30,MANUAL,USA,src-d94a36976fda
+E24,5381,src-8b5789c7cbe6,,635 CSI,,M30,,,,Coupé,,Europa,,Heckantrieb,,links,,,,E24,635CSi,Coupe,EUR,M30,LHD,Auto,1982,1989,4573,src-0aaea4d6323f,635CSi,Coupe,M30,AUTO,EUR,src-c264f2f57ddd
+E24,5382,src-8b5789c7cbe6,,635 CSI,,M30,,,,Coupé,,Europa,,Heckantrieb,,rechts,,,,E24,635CSi,Coupe,EUR,M30,RHD,Auto,1982,1989,3767,src-0aaea4d6323f,635CSi,Coupe,M30,AUTO,EUR,src-c264f2f57ddd
+E24,5384,src-8b5789c7cbe6,,635 CSI,,M30,,,,Coupé,,USA,,Heckantrieb,,links,,,,E24,635CSi,Coupe,USA,M30,LHD,Auto,1984,1989,9289,src-0aaea4d6323f,635CSi,Coupe,M30,AUTO,USA,src-c264f2f57ddd
+E24,5389,src-8b5789c7cbe6,,635 CSI,,M30,,,,Coupé,,Europa,,Heckantrieb,,links,,,,E24,635CSi,Coupe,JAP,M30,LHD,Auto,1984,1988,1848,src-c135f204d0c8,,,,,,
+E24,5511,src-8b5789c7cbe6,,635 CSI,,S38,191,,,Coupé,,Europa,,Heckantrieb,,links,,,,,,,,,,,,,,,M635CSi,Coupe,S38,MANUAL,EUR,src-c264f2f57ddd
+E24,5514,src-8b5789c7cbe6,,635 CSI,,S38,,,,Coupé,,USA,,Heckantrieb,,links,,,,,,,,,,,,,,,M6,Coupe,S38,MANUAL,USA,src-c264f2f57ddd
+E24,5519,src-8b5789c7cbe6,,635 cs,,S38,,,,Coupé,,Europa,,Heckantrieb,,links,,,,,,,,,,,,,,,,,,,,
+E24,5531,src-8b5789c7cbe6,,635 CSi,,S38,,,,Coupé,,Europa,,Heckantrieb,,links,,,,,,,,,,,,,,,M635CSi,Coupe,S38,MANUAL,EUR,src-c264f2f57ddd
+E24,5532,src-8b5789c7cbe6,,635 CSI,,S38,,,,Coupé,,Europa,,Heckantrieb,,rechts,,,,,,,,,,,,,,,M635CSi,Coupe,S38,MANUAL,EUR,src-c264f2f57ddd
+E24,EA81,src-8b5789c7cbe6,,628 Csi,,M30,,,,Coupé,,Europa,,Heckantrieb,,links,,,,,,,,,,,,,,,,,,,,
+E24,EB74,src-8b5789c7cbe6,,633 Csi,,M30,,,,Coupé,,USA,,Heckantrieb,,links,,,,,,,,,,,,,,,,,,,,
+E24,EB84,src-8b5789c7cbe6,,633 Csi,,M30,,,,Coupé,,USA,,Heckantrieb,,links,,,,,,,,,,,,,,,,,,,,
+E24,EB89,src-8b5789c7cbe6,,633 Csi,,M30,,,,Coupé,,Europa,,Heckantrieb,,links,,,,,,,,,,,,,,,,,,,,
+E24,EC51,src-8b5789c7cbe6,,635 Csi,,M30,,,,Coupé,,Europa,,Heckantrieb,,links,,,,,,,,,,,,,,,,,,,,
+E24,EC52,src-8b5789c7cbe6,,635 Csi,,M30,,,,Coupé,,Europa,,Heckantrieb,,rechts,,,,,,,,,,,,,,,,,,,,
+E24,EC61,src-8b5789c7cbe6,,635 Csi,,M30,,,,Coupé,,Europa,,Heckantrieb,,links,,,,,,,,,,,,,,,,,,,,
+E24,EC62,src-8b5789c7cbe6,,635 Csi,,M30,,,,Coupé,,Europa,,Heckantrieb,,rechts,,,,,,,,,,,,,,,,,,,,
+E24,EC71,src-8b5789c7cbe6,,635 Csi,,M30,,,,Coupé,,Europa,,Heckantrieb,,links,,,,,,,,,,,,,,,,,,,,
+E24,EC72,src-8b5789c7cbe6,,635 Csi,,M30,,,,Coupé,,Europa,,Heckantrieb,,rechts,,,,,,,,,,,,,,,,,,,,
+E24,EC81,src-8b5789c7cbe6,,635 Csi,,M30,,,,Coupé,,Europa,,Heckantrieb,,links,,,,,,,,,,,,,,,,,,,,
+E24,EC82,src-8b5789c7cbe6,,635 Csi,,M30,,,,Coupé,,Europa,,Heckantrieb,,rechts,,,,,,,,,,,,,,,,,,,,
+E24,EC84,src-8b5789c7cbe6,,635 Csi,,M30,,,,Coupé,,USA,,Heckantrieb,,links,,,,,,,,,,,,,,,,,,,,
+E24,EC89,src-8b5789c7cbe6,,635 Csi,,M30,,,,Coupé,,Europa,,Heckantrieb,,links,,,,,,,,,,,,,,,,,,,,
+E24,EE11,src-8b5789c7cbe6,,635 Csi,,S38,191,,,Coupé,,Europa,,Heckantrieb,,links,,,,,,,,,,,,,,,,,,,,
+E24,EE14,src-8b5789c7cbe6,,635 Csi,,S38,,,,Coupé,,USA,,Heckantrieb,,links,,,,,,,,,,,,,,,,,,,,
+E24,EE19,src-8b5789c7cbe6,,635 Csi,,S38,,,,Coupé,,Europa,,Heckantrieb,,links,,,,,,,,,,,,,,,,,,,,
+E24,EE31,src-8b5789c7cbe6,,635 Csi,,S38,,,,Coupé,,Europa,,Heckantrieb,,links,,,,,,,,,,,,,,,,,,,,
+E24,EE32,src-8b5789c7cbe6,,635 Csi,,S38,,,,Coupé,,Europa,,Heckantrieb,,rechts,,,,,,,,,,,,,,,,,,,,

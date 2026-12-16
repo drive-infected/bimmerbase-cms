@@ -1,0 +1,174 @@
+key,series,model,body,market,steering,drive,doors,gear_group,gearbox,power_ps,power_basis,first,last,allocated,assembly,site_scope,evidence,review,status
+E92/KD02,3,318i,COU,EUR,RHD,RWD,2,AUT,,,,,,,,,I,type_only,type_only
+E92/KD11,3,316i,COU,EUR,LHD,RWD,2,MECH,,122,archive_kw,2009-12,2009-12,176,,,AIV,period,vin
+E92/KD12,3,316i,COU,EUR,RHD,RWD,2,MECH,,122,archive_kw,,,22,,,AIV,,vin
+E92/KD21,3,316i,COU,EUR,LHD,RWD,2,AUT,,,,,,,,,I,type_only,type_only
+E92/KD22,3,316i,COU,EUR,RHD,RWD,2,AUT,,,,,,,,,I,type_only,type_only
+E92/KD51,3,320i,COU,EUR,LHD,RWD,2,MECH,,156,archive_kw,2009-09,2009-12,3052,,,AIV,period,vin
+E92/KD52,3,320i,COU,EUR,RHD,RWD,2,MECH,,156,archive_kw,,,570,,,AIV,,vin
+E92/KD61,3,320i,COU,EUR,LHD,RWD,2,AUT,,,,,,,,,I,type_only,type_only
+E92/KD62,3,320i,COU,EUR,RHD,RWD,2,AUT,,,,,,,,,I,type_only,type_only
+E92/KD71,3,320i,COU,EUR,LHD,RWD,2,MECH,,170,archive_kw,2009-10,2009-10,2593,,,AIV,period,vin
+E92/KD72,3,320i,COU,EUR,RHD,RWD,2,MECH,,170,archive_kw,2008-11,2009-09,2918,,,AIV,period,vin
+E92/KD81,3,320i,COU,EUR,LHD,RWD,2,AUT,,,,,,,,,I,type_only,type_only
+E92/KD82,3,320i,COU,EUR,RHD,RWD,2,AUT,,,,,,,,,I,type_only,type_only
+E92/KD91,3,318i,COU,EUR,LHD,RWD,2,MECH,,143,archive_kw,2009-10,2009-11,,,,AI,,dated
+E92/KD92,3,318i,COU,EUR,RHD,RWD,2,MECH,,143,archive_kw,,,,,,AI,,reference
+E92/KE12,3,323i,COU,EUR,RHD,RWD,2,MECH,,190,archive_kw,2009-11,2009-11,,,,AI,labels,dated
+E92/KE22,3,323i,COU,EUR,RHD,RWD,2,AUT,,,,,,,,,I,type_only,type_only
+E92/KE31,3,325i,COU,EUR,LHD,RWD,2,MECH,,204,archive_kw,2009-09,2009-12,,,,AI,,dated
+E92/KE32,3,325i,COU,EUR,RHD,RWD,2,MECH,,204,archive_kw,2009-11,2009-11,,,,AI,,dated
+E92/KE33,3,328i,COU,USA,LHD,RWD,2,MECH,,234,archive_kw,2009-10,2009-10,,,,AI,,dated
+E92/KE41,3,325i,COU,EUR,LHD,RWD,2,AUT,,,,,,,,,I,type_only,type_only
+E92/KE42,3,325i,COU,EUR,RHD,RWD,2,AUT,,,,,,,,,I,type_only,type_only
+E92/KE43,3,328i,COU,USA,LHD,RWD,2,AUT,,,,,,,,,I,type_only,type_only
+E92/KE51,3,325i,COU,EUR,LHD,RWD,2,MECH,,218,archive_kw,2009-11,2009-11,,,,AI,,dated
+E92/KE52,3,325i,COU,EUR,RHD,RWD,2,MECH,,218,archive_kw,2009-10,2009-10,,,,AI,,dated
+E92/KE53,3,328i,COU,USA,LHD,RWD,2,MECH,,234,archive_kw,2009-10,2009-10,,,,AI,,dated
+E92/KE61,3,325i,COU,EUR,LHD,RWD,2,AUT,,,,,,,,,I,type_only,type_only
+E92/KE62,3,325i,COU,EUR,RHD,RWD,2,AUT,,,,,,,,,I,type_only,type_only
+E92/KE63,3,328i,COU,USA,LHD,RWD,2,AUT,,,,,,,,,I,type_only,type_only
+E92/KF01,3,335i xDrive,COU,EUR,LHD,AWD,2,AUT,,,,,,,,,I,type_only,type_only
+E92/KF03,3,335i xDrive,COU,USA,LHD,AWD,2,AUT,,,,,,,,,I,type_only,type_only
+E92/KF31,3,325i xDrive,COU,EUR,LHD,AWD,2,MECH,,204,archive_kw,,,207,,,AIV,labels,vin
+E92/KF33,3,328i xDrive,COU,USA,LHD,AWD,2,MECH,,234,archive_kw,2009-10,2009-10,5084,,,AIV,labels|period,vin
+E92/KF41,3,325i xDrive,COU,EUR,LHD,AWD,2,AUT,,,,,,,,,I,type_only,type_only
+E92/KF43,3,328i xDrive,COU,USA,LHD,AWD,2,AUT,,,,,,,,,I,type_only,type_only
+E92/KF51,3,325i xDrive,COU,EUR,LHD,AWD,2,MECH,,218,archive_kw,,,408,,,AIV,labels,vin
+E92/KF53,3,328i xDrive,COU,USA,LHD,AWD,2,MECH,,234,archive_kw,2009-09,2009-09,5930,,,AIV,labels|period,vin
+E92/KF61,3,325i xDrive,COU,EUR,LHD,AWD,2,AUT,,,,,,,,,I,type_only,type_only
+E92/KF63,3,328i xDrive,COU,USA,LHD,AWD,2,AUT,,,,,,,,,I,type_only,type_only
+E92/KF71,3,330i xDrive,COU,EUR,LHD,AWD,2,MECH,,272,archive_kw,,,231,,,AIV,labels,vin
+E92/KF81,3,330i xDrive,COU,EUR,LHD,AWD,2,AUT,,,,,,,,,I,type_only,type_only
+E92/KF91,3,335i xDrive,COU,EUR,LHD,AWD,2,MECH,,306,archive_kw,2008-11,2009-11,821,,,AIV,labels|period,vin
+E92/KF93,3,335i xDrive,COU,USA,LHD,AWD,2,MECH,,306,archive_kw,2008-11,2009-11,6012,,,AIV,labels|period,vin
+E92/KG01,3,M3,COU,EUR,LHD,RWD,2,AUT,,,,,,,,,I,type_only,type_only
+E92/KG02,3,M3,COU,EUR,RHD,RWD,2,AUT,,,,,,,,,I,type_only,type_only
+E92/KG03,3,M3,COU,USA,LHD,RWD,2,AUT,,,,,,,,,I,type_only,type_only
+E92/KG13,3,335is,COU,USA,LHD,RWD,2,MECH,,326,archive_kw,,,3597,,,AIV,,vin
+E92/KG23,3,335is,COU,USA,LHD,RWD,2,AUT,,,,,,,,,I,type_only,type_only
+E92/KG31,3,330i,COU,EUR,LHD,RWD,2,MECH,,258,archive_kw,2009-09,2009-12,1045,,,AIV,period,vin
+E92/KG32,3,330i,COU,EUR,RHD,RWD,2,MECH,,258,archive_kw,,,3,,,AIV,,vin
+E92/KG41,3,330i,COU,EUR,LHD,RWD,2,AUT,,,,,,,,,I,type_only,type_only
+E92/KG42,3,330i,COU,EUR,RHD,RWD,2,AUT,,,,,,,,,I,type_only,type_only
+E92/KG51,3,330i,COU,EUR,LHD,RWD,2,MECH,,272,archive_kw,2009-11,2009-11,402,,,AIV,period,vin
+E92/KG52,3,330i,COU,EUR,RHD,RWD,2,MECH,,272,archive_kw,,,309,,,AIV,,vin
+E92/KG61,3,330i,COU,EUR,LHD,RWD,2,AUT,,,,,,,,,I,type_only,type_only
+E92/KG62,3,330i,COU,EUR,RHD,RWD,2,AUT,,,,,,,,,I,type_only,type_only
+E92/KG71,3,335i,COU,EUR,LHD,RWD,2,MECH,,306,archive_kw,2008-11,2009-12,3829,,,AIV,period,vin
+E92/KG72,3,335i,COU,EUR,RHD,RWD,2,MECH,,306,archive_kw,2009-09,2009-09,1558,,,AIV,period,vin
+E92/KG73,3,335i,COU,USA,LHD,RWD,2,MECH,,306,archive_kw,2008-12,2009-11,6242,,,AIV,period,vin
+E92/KG81,3,335i,COU,EUR,LHD,RWD,2,AUT,,,,,,,,,I,type_only,type_only
+E92/KG82,3,335i,COU,EUR,RHD,RWD,2,AUT,,,,,,,,,I,type_only,type_only
+E92/KG83,3,335i,COU,USA,LHD,RWD,2,AUT,,,,,,,,,I,type_only,type_only
+E92/KG91,3,M3,COU,EUR,LHD,RWD,2,MECH,,420,archive_kw,2009-09,2009-12,6213,,,AIV,period,vin
+E92/KG92,3,M3,COU,EUR,RHD,RWD,2,MECH,,420,archive_kw,2009-09,2009-10,4016,,,AIV,period,vin
+E92/KG93,3,M3,COU,USA,LHD,RWD,2,MECH,,420,archive_kw,2009-09,2009-12,8299,,,AIV,period,vin
+E92/KH31,3,320d xDrive,COU,EUR,LHD,AWD,2,MECH,,184,archive_kw,2008-11,2009-09,,,,AI,,dated
+E92/KH41,3,320d xDrive,COU,EUR,LHD,AWD,2,AUT,,,,,,,,,I,type_only,type_only
+E92/KH51,3,330d xDrive,COU,EUR,LHD,AWD,2,MECH,,245,archive_kw,,,,,,AI,,reference
+E92/KH61,3,330d xDrive,COU,EUR,LHD,AWD,2,AUT,,,,,,,,,I,type_only,type_only
+E92/KK01,3,335d,COU,EUR,LHD,RWD,2,AUT,,,,,,,,,I,type_only,type_only
+E92/KK02,3,335d,COU,EUR,RHD,RWD,2,AUT,,,,,,,,,I,type_only,type_only
+E92/KK31,3,320d,COU,EUR,LHD,RWD,2,MECH,,184,archive_kw,2008-11,2009-12,9740,,,AIV,period,vin
+E92/KK32,3,320d,COU,EUR,RHD,RWD,2,MECH,,184,archive_kw,,,7753,,,AIV,,vin
+E92/KK41,3,320d,COU,EUR,LHD,RWD,2,AUT,,,,,,,,,I,type_only,type_only
+E92/KK42,3,320d,COU,EUR,RHD,RWD,2,AUT,,,,,,,,,I,type_only,type_only
+E92/KK51,3,325d,COU,EUR,LHD,RWD,2,MECH,,204,archive_kw,2009-09,2009-12,,,,AI,,dated
+E92/KK52,3,325d,COU,EUR,RHD,RWD,2,MECH,,204,archive_kw,,,,,,AI,,reference
+E92/KK61,3,325d,COU,EUR,LHD,RWD,2,AUT,,,,,,,,,I,type_only,type_only
+E92/KK62,3,325d,COU,EUR,RHD,RWD,2,AUT,,,,,,,,,I,type_only,type_only
+E92/KK71,3,330d,COU,EUR,LHD,RWD,2,MECH,,245,archive_kw,2009-07,2009-09,1275,,,AIV,period,vin
+E92/KK72,3,330d,COU,EUR,RHD,RWD,2,MECH,,245,archive_kw,2009-09,2009-09,1324,,,AIV,period,vin
+E92/KK81,3,330d,COU,EUR,LHD,RWD,2,AUT,,,,,,,,,I,type_only,type_only
+E92/KK82,3,330d,COU,EUR,RHD,RWD,2,AUT,,,,,,,,,I,type_only,type_only
+E92/KK91,3,335d,COU,EUR,LHD,RWD,2,MECH,,286,archive_kw,2009-10,2009-10,968,,,AIV,period,vin
+E92/KK92,3,335d,COU,EUR,RHD,RWD,2,MECH,,286,archive_kw,,,604,,,AIV,,vin
+E92/WA01,3,330d,COU,EUR,LHD,RWD,2,AUT,,,,,,,,,I,type_only,type_only
+E92/WA02,3,330d,COU,EUR,RHD,RWD,2,AUT,,,,,,,,,I,type_only,type_only
+E92/WA11,3,316i,COU,EUR,LHD,RWD,2,MECH,,122,archive_kw,2007-03,2010-02,914,,,AIV,,vin
+E92/WA12,3,316i,COU,EUR,RHD,RWD,2,MECH,,122,archive_kw,2008-04,2010-01,85,,,AIV,,vin
+E92/WA21,3,316i,COU,EUR,LHD,RWD,2,AUT,,,,,,,,,I,type_only,type_only
+E92/WA22,3,316i,COU,EUR,RHD,RWD,2,AUT,,,,,,,,,I,type_only,type_only
+E92/WA51,3,320i,COU,EUR,LHD,RWD,2,MECH,,156,archive_kw,2006-09,2010-01,2993,,,AIV,,vin
+E92/WA52,3,320i,COU,EUR,RHD,RWD,2,MECH,,156,archive_kw,2006-10,2010-01,4081,,,AIV,,vin
+E92/WA61,3,320i,COU,EUR,LHD,RWD,2,AUT,,,,,,,,,I,type_only,type_only
+E92/WA62,3,320i,COU,EUR,RHD,RWD,2,AUT,,,,,,,,,I,type_only,type_only
+E92/WA71,3,320i,COU,EUR,LHD,RWD,2,MECH,,170,archive_kw,2006-09,2010-02,11135,,,AIV,,vin
+E92/WA72,3,320i,COU,EUR,RHD,RWD,2,MECH,,170,archive_kw,2006-09,2010-02,8343,,,AIV,,vin
+E92/WA81,3,320i,COU,EUR,LHD,RWD,2,AUT,,,,,,,,,I,type_only,type_only
+E92/WA82,3,320i,COU,EUR,RHD,RWD,2,AUT,,,,,,,,,I,type_only,type_only
+E92/WA91,3,330d,COU,EUR,LHD,RWD,2,MECH,,245,archive_kw,2008-03,2010-02,1222,,,AIV,,vin
+E92/WA92,3,330d,COU,EUR,RHD,RWD,2,MECH,,245,archive_kw,2008-04,2010-02,755,,,AIV,,vin
+E92/WB01,3,330xd,COU,EUR,LHD,AWD,2,AUT,,,,,,,,,I,type_only,type_only
+E92/WB12,3,323i,COU,EUR,RHD,RWD,2,MECH,,190,archive_kw,2006-04,2009-11,,,,AI,,dated
+E92/WB22,3,323i,COU,EUR,RHD,RWD,2,AUT,,,,,,,,,I,type_only,type_only
+E92/WB31,3,325i,COU,EUR,LHD,RWD,2,MECH,,218,archive_kw,2005-05,2010-02,12875,,,AIV,,vin
+E92/WB32,3,325i,COU,EUR,RHD,RWD,2,MECH,,218,archive_kw,2005-06,2010-01,7879,,,AIV,,vin
+E92/WB33,3,328i,COU,USA,LHD,RWD,2,MECH,,234,archive_kw,2005-05,2010-02,18404,,,AIV,,vin
+E92/WB41,3,325i,COU,EUR,LHD,RWD,2,AUT,,,,,,,,,I,type_only,type_only
+E92/WB42,3,325i,COU,EUR,RHD,RWD,2,AUT,,,,,,,,,I,type_only,type_only
+E92/WB43,3,328i,COU,USA,LHD,RWD,2,AUT,,,,,,,,,I,type_only,type_only
+E92/WB51,3,330i,COU,EUR,LHD,RWD,2,MECH,,272,archive_kw,2005-05,2010-02,3237,,,AIV,,vin
+E92/WB52,3,330i,COU,EUR,RHD,RWD,2,MECH,,272,archive_kw,2006-03,2010-01,910,,,AIV,,vin
+E92/WB61,3,330i,COU,EUR,LHD,RWD,2,AUT,,,,,,,,,I,type_only,type_only
+E92/WB62,3,330i,COU,EUR,RHD,RWD,2,AUT,,,,,,,,,I,type_only,type_only
+E92/WB71,3,335i,COU,EUR,LHD,RWD,2,MECH,,306,archive_kw,2005-11,2010-02,13285,,,AIV,,vin
+E92/WB72,3,335i,COU,EUR,RHD,RWD,2,MECH,,306,archive_kw,2005-11,2010-02,9059,,,AIV,,vin
+E92/WB73,3,335i,COU,USA,LHD,RWD,2,MECH,,306,archive_kw,2005-06,2010-02,29892,,,AIV,,vin
+E92/WB81,3,335i,COU,EUR,LHD,RWD,2,AUT,,,,,,,,,I,type_only,type_only
+E92/WB82,3,335i,COU,EUR,RHD,RWD,2,AUT,,,,,,,,,I,type_only,type_only
+E92/WB83,3,335i,COU,USA,LHD,RWD,2,AUT,,,,,,,,,I,type_only,type_only
+E92/WB91,3,330xd,COU,EUR,LHD,AWD,2,MECH,,245,archive_kw,2008-03,2010-02,,,,AI,labels,dated
+E92/WC01,3,330xd,COU,EUR,LHD,AWD,2,AUT,,,,,,,,,I,type_only,type_only
+E92/WC11,3,320xd,COU,EUR,LHD,AWD,2,MECH,,177,archive_kw,2008-03,2010-02,1480,,,AIV,,vin
+E92/WC21,3,320xd,COU,EUR,LHD,AWD,2,AUT,,,,,,,,,I,type_only,type_only
+E92/WC31,3,325xi,COU,EUR,LHD,AWD,2,MECH,,218,archive_kw,2005-11,2010-02,1702,,,AIV,,vin
+E92/WC33,3,328xi,COU,USA,LHD,AWD,2,MECH,,234,archive_kw,2006-03,2010-02,10311,,,AIV,,vin
+E92/WC41,3,325xi,COU,EUR,LHD,AWD,2,AUT,,,,,,,,,I,type_only,type_only
+E92/WC43,3,328xi,COU,USA,LHD,AWD,2,AUT,,,,,,,,,I,type_only,type_only
+E92/WC51,3,330xi,COU,EUR,LHD,AWD,2,MECH,,272,archive_kw,2005-06,2007-08,685,,,AIV,,vin
+E92/WC61,3,330xi,COU,EUR,LHD,AWD,2,AUT,,,,,,,,,I,type_only,type_only
+E92/WC71,3,335xi,COU,EUR,LHD,AWD,2,MECH,,306,archive_kw,2007-03,2010-02,1267,,,AIV,,vin
+E92/WC73,3,335xi,COU,USA,LHD,AWD,2,MECH,,306,archive_kw,2007-03,2010-02,9481,,,AIV,,vin
+E92/WC81,3,335xi,COU,EUR,LHD,AWD,2,AUT,,,,,,,,,I,type_only,type_only
+E92/WC83,3,335xi,COU,USA,LHD,AWD,2,AUT,,,,,,,,,I,type_only,type_only
+E92/WC91,3,330xd,COU,EUR,LHD,AWD,2,MECH,,231,archive_kw,2005-05,2008-08,,,,AI,,dated
+E92/WD01,3,M3,COU,EUR,LHD,RWD,2,AUT,,,,,,,,,I,type_only,type_only
+E92/WD02,3,M3,COU,EUR,RHD,RWD,2,AUT,,,,,,,,,I,type_only,type_only
+E92/WD03,3,M3,COU,USA,LHD,RWD,2,AUT,,,,,,,,,I,type_only,type_only
+E92/WD11,3,320d,COU,EUR,LHD,RWD,2,MECH,,177,archive_kw,2005-06,2010-02,27666,,,AIV,,vin
+E92/WD12,3,320d,COU,EUR,RHD,RWD,2,MECH,,177,archive_kw,2006-11,2010-02,9815,,,AIV,,vin
+E92/WD21,3,320d,COU,EUR,LHD,RWD,2,AUT,,,,,,,,,I,type_only,type_only
+E92/WD22,3,320d,COU,EUR,RHD,RWD,2,AUT,,,,,,,,,I,type_only,type_only
+E92/WD31,3,325d,COU,EUR,LHD,RWD,2,MECH,,197,archive_kw,2006-09,2010-02,4992,,,AIV,,vin
+E92/WD32,3,325d,COU,EUR,RHD,RWD,2,MECH,,197,archive_kw,2006-11,2010-01,1826,,,AIV,,vin
+E92/WD41,3,325d,COU,EUR,LHD,RWD,2,AUT,,,,,,,,,I,type_only,type_only
+E92/WD42,3,325d,COU,EUR,RHD,RWD,2,AUT,,,,,,,,,I,type_only,type_only
+E92/WD51,3,330d,COU,EUR,LHD,RWD,2,MECH,,231,archive_kw,2005-05,2008-08,6809,,,AIV,,vin
+E92/WD52,3,330d,COU,EUR,RHD,RWD,2,MECH,,231,archive_kw,2006-03,2008-08,2498,,,AIV,,vin
+E92/WD61,3,330d,COU,EUR,LHD,RWD,2,AUT,,,,,,,,,I,type_only,type_only
+E92/WD62,3,330d,COU,EUR,RHD,RWD,2,AUT,,,,,,,,,I,type_only,type_only
+E92/WD71,3,335d,COU,EUR,LHD,RWD,2,MECH,,286,archive_kw,2005-05,2010-02,,,,AI,,dated
+E92/WD72,3,335d,COU,EUR,RHD,RWD,2,MECH,,286,archive_kw,2005-05,2010-01,,,,AI,,dated
+E92/WD81,3,335d,COU,EUR,LHD,RWD,2,AUT,,,,,,,,,I,type_only,type_only
+E92/WD82,3,335d,COU,EUR,RHD,RWD,2,AUT,,,,,,,,,I,type_only,type_only
+E92/WD91,3,M3,COU,EUR,LHD,RWD,2,MECH,,420,archive_kw,2006-07,2010-02,8562,,,AIV,,vin
+E92/WD92,3,M3,COU,EUR,RHD,RWD,2,MECH,,420,archive_kw,2006-07,2010-01,5502,,,AIV,,vin
+E92/WD93,3,M3,COU,USA,LHD,RWD,2,MECH,,420,archive_kw,2006-07,2010-01,7500,,,AIV,,vin
+E92/WE01,3,330xi,COU,EUR,LHD,AWD,2,AUT,,,,,,,,,I,type_only,type_only
+E92/WE31,3,325i,COU,EUR,LHD,RWD,2,MECH,,218,archive_kw,2005-05,2010-02,4180,,,AIV,,vin
+E92/WE32,3,325i,COU,EUR,RHD,RWD,2,MECH,,218,archive_kw,2005-12,2010-02,2068,,,AIV,,vin
+E92/WE41,3,325i,COU,EUR,LHD,RWD,2,AUT,,,,,,,,,I,type_only,type_only
+E92/WE42,3,325i,COU,EUR,RHD,RWD,2,AUT,,,,,,,,,I,type_only,type_only
+E92/WE51,3,325xi,COU,EUR,LHD,AWD,2,MECH,,218,archive_kw,2007-03,2010-01,634,,,AIV,,vin
+E92/WE61,3,325xi,COU,EUR,LHD,AWD,2,AUT,,,,,,,,,I,type_only,type_only
+E92/WE71,3,330i,COU,EUR,LHD,RWD,2,MECH,,272,archive_kw,2005-06,2010-01,1203,,,AIV,,vin
+E92/WE72,3,330i,COU,EUR,RHD,RWD,2,MECH,,272,archive_kw,2007-04,2010-02,888,,,AIV,,vin
+E92/WE81,3,330i,COU,EUR,LHD,RWD,2,AUT,,,,,,,,,I,type_only,type_only
+E92/WE82,3,330i,COU,EUR,RHD,RWD,2,AUT,,,,,,,,,I,type_only,type_only
+E92/WE91,3,330xi,COU,EUR,LHD,AWD,2,MECH,,272,archive_kw,2007-03,2010-01,435,,,AIV,,vin
+E92/WV13,3,328i,COU,USA,LHD,RWD,2,MECH,,234,archive_kw,2005-12,2010-02,10106,,,AIV,,vin
+E92/WV23,3,328i,COU,USA,LHD,RWD,2,AUT,,,,,,,,,I,type_only,type_only
+E92/WV53,3,328xi,COU,USA,LHD,AWD,2,MECH,,234,archive_kw,2005-06,2010-02,7821,,,AIV,,vin
+E92/WV63,3,328xi,COU,USA,LHD,AWD,2,AUT,,,,,,,,,I,type_only,type_only

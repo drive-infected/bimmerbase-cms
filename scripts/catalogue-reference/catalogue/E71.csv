@@ -1,0 +1,24 @@
+key,series,model,body,market,steering,drive,doors,gear_group,gearbox,power_ps,power_basis,first,last,allocated,assembly,site_scope,evidence,review,status
+E71/FG01,X6,X6 xDrive35d,SAC,EUR,LHD,AWD,5,AUT,,286,archive_kw,2007-01,2010-02,,,,AI,,dated
+E71/FG02,X6,X6 xDrive35d,SAC,EUR,RHD,AWD,5,AUT,,286,archive_kw,2007-07,2010-02,,,,AI,,dated
+E71/FG21,X6,X6 xDrive35i,SAC,EUR,LHD,AWD,5,AUT,,306,archive_kw,2009-07,2009-11,,,,AI,,dated
+E71/FG22,X6,X6 xDrive35i,SAC,EUR,RHD,AWD,5,AUT,,306,archive_kw,2009-07,2009-11,,,,AI,,dated
+E71/FG23,X6,X6 xDrive35i,SAC,USA,LHD,AWD,5,AUT,,306,archive_kw,2009-07,2009-12,,,,AI,,dated
+E71/FG41,X6,X6 xDrive35i,SAC,EUR,LHD,AWD,5,AUT,,306,archive_kw,2007-06,2010-02,,,,AI,,dated
+E71/FG42,X6,X6 xDrive35i,SAC,EUR,RHD,AWD,5,AUT,,306,archive_kw,2007-10,2010-02,,,,AI,,dated
+E71/FG43,X6,X6 xDrive35i,SAC,USA,LHD,AWD,5,AUT,,306,archive_kw,2007-01,2010-02,,,,AI,,dated
+E71/FG61,X6,X6 xDrive30d,SAC,EUR,LHD,AWD,5,AUT,,235,archive_kw,2007-09,2010-02,,,,AI,,dated
+E71/FG62,X6,X6 xDrive30d,SAC,EUR,RHD,AWD,5,AUT,,235,archive_kw,2007-09,2010-02,,,,AI,,dated
+E71/FG81,X6,X6 xDrive50i,SAC,EUR,LHD,AWD,5,AUT,,408,archive_kw,2007-01,2010-02,,,,AI,,dated
+E71/FG82,X6,X6 xDrive50i,SAC,EUR,RHD,AWD,5,AUT,,408,archive_kw,2008-01,2010-01,,,,AI,,dated
+E71/FG83,X6,X6 xDrive50i,SAC,USA,LHD,AWD,5,AUT,,408,archive_kw,2007-10,2010-02,,,,AI,,dated
+E71/FH01,X6,X6 xDrive40d,SAC,EUR,LHD,AWD,5,AUT,,306,archive_kw,2009-07,2009-12,,,,AI,,dated
+E71/FH02,X6,X6 xDrive40d,SAC,EUR,RHD,AWD,5,AUT,,306,archive_kw,2009-09,2009-12,,,,AI,,dated
+E71/FH61,X6,X6 xDrive30d,SAC,EUR,LHD,AWD,5,AUT,,245,archive_kw,2009-04,2009-11,,,,AI,,dated
+E71/FH62,X6,X6 xDrive30d,SAC,EUR,RHD,AWD,5,AUT,,245,archive_kw,2009-10,2009-10,,,,AI,,dated
+E71/FH81,X6,X6 M50d,SAC,EUR,LHD,AWD,5,AUT,,381,archive_kw,,,,,,AI,,reference
+E71/FH82,X6,X6 M50d,SAC,EUR,RHD,AWD,5,AUT,,381,archive_kw,,,,,,AI,,reference
+E71/GZ01,X6,X6 M,SAC,EUR,LHD,AWD,5,AUT,,555,archive_kw,2008-07,2010-02,,,,AI,,dated
+E71/GZ02,X6,X6 M,SAC,EUR,RHD,AWD,5,AUT,,555,archive_kw,2008-08,2010-02,,,,AI,,dated
+E71/GZ03,X6,X6 M,SAC,USA,LHD,AWD,5,AUT,,555,archive_kw,2008-08,2010-02,,,,AI,,dated
+E71/GZ21,X6,X6 xDrive40i,SAC,EUR,LHD,AWD,5,AUT,,306,archive_kw,,,,,,AI,,reference

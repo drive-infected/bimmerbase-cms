@@ -1,0 +1,44 @@
+series,generation,ordinal,group,scope,reference
+02,02,,E20,2002 turbo,e20m
+1,1-1,1,E81,3 doors,lei
+1,1-1,1,E82,Coupé,lei
+1,1-1,1,E87,5 doors,src-d5c9c16b2e4c
+1,1-1,1,E88,Convertible,lei
+3,3-1,1,E21,Sedan,three
+3,3-2,2,E30,3 Series,three
+3,3-3,3,E36,3 Series,three
+3,3-4,4,E46,3 Series,three
+3,3-5,5,E90,Sedan,lei
+3,3-5,5,E91,Touring,src-bb16ecf120c1
+3,3-5,5,E92,Coupé,src-378e89ea982e
+3,3-5,5,E93,Convertible,src-58e45659a6dd
+5,5-1,1,E12,Sedan,e12
+5,5-2,2,E28,5 Series,classic
+5,5-3,3,E34,5 Series,classic
+5,5-4,4,E39,5 Series,e39
+5,5-5,5,E60,Sedan,src-d5c9c16b2e4c
+5,5-5,5,E61,Touring,src-d5c9c16b2e4c
+6,6-1,1,E24,Coupé,classic
+6,6-2,2,E63,Coupé,src-0665eba898af
+6,6-2,2,E64,Convertible,src-d5c9c16b2e4c
+7,7-1,1,E23,Sedan,classic
+7,7-2,2,E32,Sedan,classic
+7,7-3,3,E38,Sedan,classic
+7,7-4,4,E65,Sedan,classic
+7,7-4,4,E66,Long wheelbase,classic
+7,7-4,4,E67,High Security,src-fe763191238d
+7,7-4,4,E68,Hydrogen 7,e68
+8,8-1,1,E31,Coupé,classic
+M1,M1-1,1,E26,M1,m1
+X1,X1-1,1,E84,X1,lei
+X3,X3-1,1,E83,X3,e83
+X5,X5-1,1,E53,X5,x5
+X5,X5-2,2,E70,X5,src-6ba420c9df1d
+X6,X6-1,1,E71,X6,src-6b8e339a01eb
+X6,X6-1,1,E72,ActiveHybrid X6,e72
+Z1,Z1-1,1,E30,Z1 Roadster,z1
+Z3,Z3-1,1,E36,Z3 Roadster and Coupé,z3
+Z4,Z4-1,1,E85,Roadster,classic
+Z4,Z4-1,1,E86,Coupé,classic
+Z4,Z4-2,2,E89,Roadster,z4b
+Z8,Z8-1,1,E52,Z8,z8

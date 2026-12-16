@@ -1,0 +1,9 @@
+key,series,model,body,market,steering,drive,doors,gear_group,gearbox,power_ps,power_basis,first,last,allocated,assembly,site_scope,evidence,review,status
+E67/GP61,7,745LiS,LIM,EUR,LHD,RWD,4,AUT,,333,archive_kw,2002-10,2004-12,,,,AI,labels,dated
+E67/GP62,7,745LiS,LIM,EUR,RHD,RWD,4,AUT,,333,archive_kw,2003-06,2004-12,,,,AI,labels,dated
+E67/GP81,7,760LiS,LIM,EUR,LHD,RWD,4,AUT,,445,archive_kw,2002-10,2005-01,178,,,AIV,labels,vin
+E67/GP82,7,760LiS,LIM,EUR,RHD,RWD,4,AUT,,445,archive_kw,2003-05,2005-01,18,,,AIV,labels,vin
+E67/HP61,7,745LiS,LIM,EUR,LHD,RWD,4,AUT,,333,archive_kw,2005-02,2008-06,,,,AI,labels,dated
+E67/HP62,7,745LiS,LIM,EUR,RHD,RWD,4,AUT,,333,archive_kw,2004-10,2008-06,,,,AI,labels,dated
+E67/HP81,7,760LiS,LIM,EUR,LHD,RWD,4,AUT,,445,archive_kw,2004-09,2008-06,266,,,AIV,labels,vin
+E67/HP82,7,760LiS,LIM,EUR,RHD,RWD,4,AUT,,445,archive_kw,2005-05,2008-06,61,,,AIV,labels,vin

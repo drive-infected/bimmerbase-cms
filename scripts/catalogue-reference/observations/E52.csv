@@ -1,0 +1,4 @@
+group,code,archive,ista_page,archive_model,ista_model,archive_engine,kw,first,last,body,ista_body,market,ista_market,drive,ista_drive,steer,ista_steer,doors,ista_trans,vin_group,vin_model,vin_body,vin_market,vin_engine,vin_steer,vin_trans,vin_from,vin_to,vin_count,vin_source,parts_model,parts_body,parts_engine,parts_trans,parts_market,parts_source
+E52,EJ11,src-9e02d26ca1b0,129,Z8,Z8,S62,294,1998-12,2003-07,Roadster,ROA,Europa,EUR,Heckantrieb,RWD,links,LL,2,MECH,,,,,,,,,,,,,,,,,
+E52,EJ13,src-9e02d26ca1b0,129,Z8,Z8,S62,294,1999-01,2003-06,Roadster,ROA,USA,USA,Heckantrieb,RWD,links,LL,2,MECH,,,,,,,,,,,,,,,,,
+E52,EJ23,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,BMW ALPINA V8,Roadster,M62,AUTO,USA,src-6c2f319a9c93

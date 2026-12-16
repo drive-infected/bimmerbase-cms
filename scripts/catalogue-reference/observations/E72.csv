@@ -1,0 +1,3 @@
+group,code,archive,ista_page,archive_model,ista_model,archive_engine,kw,first,last,body,ista_body,market,ista_market,drive,ista_drive,steer,ista_steer,doors,ista_trans,vin_group,vin_model,vin_body,vin_market,vin_engine,vin_steer,vin_trans,vin_from,vin_to,vin_count,vin_source,parts_model,parts_body,parts_engine,parts_trans,parts_market,parts_source
+E72,FH03,src-4262cf87e37d,140,ActiveHybrid X6,ActiveHybrid X6,N63B44O0,300,2008-10,2010-02,Sports Activity Coupé,SAC,USA,USA,Allrad,AWD,links,LL,5,AUT,,,,,,,,,,,,,,,,,
+E72,FH21,src-4262cf87e37d,140,ActiveHybrid X6,ActiveHybrid X6,N63B44O0,300,2009-01,2010-02,Sports Activity Coupé,SAC,Europa,EUR,Allrad,AWD,links,LL,5,AUT,,,,,,,,,,,,,,,,,

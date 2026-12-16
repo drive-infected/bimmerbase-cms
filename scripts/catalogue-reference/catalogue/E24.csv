@@ -1,0 +1,69 @@
+key,series,model,body,market,steering,drive,doors,gear_group,gearbox,power_ps,power_basis,first,last,allocated,assembly,site_scope,evidence,review,status
+E24/5111,6,630CS,COU,EUR,,,,MECH,,,,,,,,,P,,reference
+E24/5121,6,630CS,COU,EUR,,,,AUT,,,,,,,,,P,,reference
+E24/5131,6,628CSi,COU,EUR,,,,MECH,,,,,,,,,P,,reference
+E24/5132,6,628CSi,COU,EUR,,,,MECH,,,,,,,,,P,,reference
+E24/5133,6,630CSi,COU,USA,LHD,,,MECH,,,,,,432,,,VP,,vin
+E24/5134,6,630CSi,COU,USA,LHD,,,MECH,,,,,,496,,,VP,,vin
+E24/5141,6,628CSi,COU,EUR,,,,AUT,,,,,,,,,P,,reference
+E24/5142,6,628CSi,COU,EUR,,,,AUT,,,,,,,,,P,,reference
+E24/5143,6,630CSi,COU,USA,LHD,,,AUT,,,,,,430,,,VP,,vin
+E24/5144,6,630CSi,COU,USA,LHD,,,AUT,,,,,,436,,,VP,,vin
+E24/5171,6,628CSi,COU,EUR,LHD,RWD,,MECH,,,,,,,,,AP,,reference
+E24/5172,6,628CSi,COU,EUR,RHD,RWD,,MECH,,,,,,,,,AP,labels,reference
+E24/5181,6,628CSi,COU,EUR,LHD,RWD,,AUT,,,,,,,,,AP,,reference
+E24/5182,6,628CSi,COU,EUR,RHD,RWD,,AUT,,,,,,,,,AP,,reference
+E24/5231,6,633CSi,COU,EUR,,,,MECH,,,,,,,,,P,,reference
+E24/5232,6,633CSi,COU,EUR,,,,MECH,,,,,,,,,P,,reference
+E24/5233,6,633CSi,COU,USA,,,,MECH,,,,,,,,,P,,reference
+E24/5234,6,633CSi,COU,USA,,,,MECH,,,,,,,,,P,,reference
+E24/5235,6,633CSi,COU,USA,,,,MECH,,,,,,,,,P,,reference
+E24/5236,6,633CSi,COU,USA,,,,MECH,,,,,,,,,P,,reference
+E24/5241,6,633CSi,COU,EUR,,,,AUT,,,,,,,,,P,,reference
+E24/5242,6,633CSi,COU,EUR,,,,AUT,,,,,,,,,P,,reference
+E24/5243,6,633CSi,COU,USA,,,,AUT,,,,,,,,,P,,reference
+E24/5244,6,633CSi,COU,USA,,,,AUT,,,,,,,,,P,,reference
+E24/5245,6,633CSi,COU,USA,,,,AUT,,,,,,,,,P,,reference
+E24/5246,6,633CSi,COU,USA,,,,AUT,,,,,,,,,P,,reference
+E24/5274,6,633CSi,COU,USA,LHD,RWD,,MECH,,,,,,,,,AP,,reference
+E24/5284,6,633CSi,COU,USA,LHD,RWD,,AUT,,,,,,,,,AP,,reference
+E24/5289,6,633 CSI,COU,EUR,LHD,RWD,,,,,,,,,,,A,,reference
+E24/5331,6,635CSi,COU,EUR,LHD,,,MECH,,,,,,8072,,,VP,,vin
+E24/5332,6,635CSi,COU,EUR,RHD,,,MECH,,,,,,825,,,VP,,vin
+E24/5341,6,635CSi,COU,EUR,LHD,,,AUT,,,,,,1958,,,VP,,vin
+E24/5342,6,635CSi,COU,EUR,RHD,,,AUT,,,,,,1143,,,VP,,vin
+E24/5351,6,635CSi,COU,EUR,LHD,RWD,,MECH,,,,,,949,,,AVP,,vin
+E24/5352,6,635CSi,COU,EUR,RHD,RWD,,MECH,,,,,,58,,,AVP,,vin
+E24/5361,6,635CSi,COU,EUR,LHD,RWD,,AUT,,,,,,940,,,AVP,,vin
+E24/5362,6,635CSi,COU,EUR,RHD,RWD,,AUT,,,,,,270,,,AVP,,vin
+E24/5371,6,635CSi,COU,EUR,LHD,RWD,,MECH,,,,,,7343,,,AVP,,vin
+E24/5372,6,635CSi,COU,EUR,RHD,RWD,,MECH,,,,,,467,,,AVP,,vin
+E24/5374,6,635CSi,COU,USA,LHD,RWD,,MECH,,,,,,3713,,,AVP,,vin
+E24/5381,6,635CSi,COU,EUR,LHD,RWD,,AUT,,,,,,4573,,,AVP,,vin
+E24/5382,6,635CSi,COU,EUR,RHD,RWD,,AUT,,,,,,3767,,,AVP,,vin
+E24/5384,6,635CSi,COU,USA,LHD,RWD,,AUT,,,,,,9289,,,AVP,,vin
+E24/5389,6,635CSi,COU,,LHD,RWD,,AUT,,,,,,1848,,,AV,market,conflict
+E24/5511,6,M635CSi,COU,EUR,LHD,RWD,,MECH,,260,archive_kw,,,,,,AP,labels,reference
+E24/5514,6,M6,COU,USA,LHD,RWD,,MECH,,,,,,,,,AP,labels,reference
+E24/5519,6,635 cs,COU,EUR,LHD,RWD,,,,,,,,,,,A,historic_label,conflict
+E24/5531,6,M635CSi,COU,EUR,LHD,RWD,,MECH,,,,,,,,,AP,labels,reference
+E24/5532,6,M635CSi,COU,EUR,RHD,RWD,,MECH,,,,,,,,,AP,labels,reference
+E24/EA81,6,628 Csi,COU,EUR,LHD,RWD,,,,,,,,,,,A,reused_code,conflict
+E24/EB74,6,633 Csi,COU,USA,LHD,RWD,,,,,,,,,,,A,,reference
+E24/EB84,6,633 Csi,COU,USA,LHD,RWD,,,,,,,,,,,A,,reference
+E24/EB89,6,633 Csi,COU,EUR,LHD,RWD,,,,,,,,,,,A,,reference
+E24/EC51,6,635 Csi,COU,EUR,LHD,RWD,,,,,,,,,,,A,,reference
+E24/EC52,6,635 Csi,COU,EUR,RHD,RWD,,,,,,,,,,,A,,reference
+E24/EC61,6,635 Csi,COU,EUR,LHD,RWD,,,,,,,,,,,A,,reference
+E24/EC62,6,635 Csi,COU,EUR,RHD,RWD,,,,,,,,,,,A,,reference
+E24/EC71,6,635 Csi,COU,EUR,LHD,RWD,,,,,,,,,,,A,,reference
+E24/EC72,6,635 Csi,COU,EUR,RHD,RWD,,,,,,,,,,,A,,reference
+E24/EC81,6,635 Csi,COU,EUR,LHD,RWD,,,,,,,,,,,A,,reference
+E24/EC82,6,635 Csi,COU,EUR,RHD,RWD,,,,,,,,,,,A,,reference
+E24/EC84,6,635 Csi,COU,USA,LHD,RWD,,,,,,,,,,,A,,reference
+E24/EC89,6,635 Csi,COU,EUR,LHD,RWD,,,,,,,,,,,A,,reference
+E24/EE11,6,635 Csi,COU,EUR,LHD,RWD,,,,260,archive_kw,,,,,,A,,reference
+E24/EE14,6,635 Csi,COU,USA,LHD,RWD,,,,,,,,,,,A,,reference
+E24/EE19,6,635 Csi,COU,EUR,LHD,RWD,,,,,,,,,,,A,,reference
+E24/EE31,6,635 Csi,COU,EUR,LHD,RWD,,,,,,,,,,,A,,reference
+E24/EE32,6,635 Csi,COU,EUR,RHD,RWD,,,,,,,,,,,A,,reference

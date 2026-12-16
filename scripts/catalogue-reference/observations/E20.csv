@@ -1,0 +1,2 @@
+group,code,archive,ista_page,archive_model,ista_model,archive_engine,kw,first,last,body,ista_body,market,ista_market,drive,ista_drive,steer,ista_steer,doors,ista_trans,vin_group,vin_model,vin_body,vin_market,vin_engine,vin_steer,vin_trans,vin_from,vin_to,vin_count,vin_source,parts_model,parts_body,parts_engine,parts_trans,parts_market,parts_source
+E20,2291,,,,,,,,,,,,,,,,,,,114,2002turbo,Sedan,EUR,M10,LHD,Manual,1973,1975,1690,src-6cc51e08f98e,2002turbo,,M10,MANUAL,EUR,src-6cc51e08f98e

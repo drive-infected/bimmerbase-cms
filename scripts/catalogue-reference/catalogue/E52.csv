@@ -1,0 +1,4 @@
+key,series,model,body,market,steering,drive,doors,gear_group,gearbox,power_ps,power_basis,first,last,allocated,assembly,site_scope,evidence,review,status
+E52/EJ11,Z8,Z8,ROA,EUR,LHD,RWD,2,MECH,,400,archive_kw,1998-12,2003-07,,,,AI,,dated
+E52/EJ13,Z8,Z8,ROA,USA,LHD,RWD,2,MECH,,400,archive_kw,1999-01,2003-06,,,,AI,,dated
+E52/EJ23,Z8,BMW ALPINA V8,ROA,USA,,,,AUT,,,,,,,,,P,scope,scope
