@@ -1,6 +1,7 @@
 'use strict';
 
 const isMissing = value => value == null || (typeof value === 'string' && !value.trim());
+const decimalFields = new Set(['bore_mm', 'stroke_mm', 'compression_ratio', 'power_kw', 'torque_nm']);
 const monthPattern = /^\d{4}-(0[1-9]|1[0-2])$/;
 
 function validateManifest(manifest, scope = manifest.scope ?? 'pilot') {
@@ -29,6 +30,9 @@ function validateManifest(manifest, scope = manifest.scope ?? 'pilot') {
       for (const field of ['power_kw', 'power_rpm', 'torque_nm', 'torque_rpm', 'displacement_cc', 'bore_mm', 'stroke_mm', 'compression_ratio']) {
         if (!isMissing(row[field]) && (typeof row[field] !== 'number' || !Number.isFinite(row[field]) || row[field] <= 0)) {
           issues.push(`${key}: invalid ${field}`);
+        } else if (!isMissing(row[field]) && decimalFields.has(field)
+          && (row[field] >= 1e7 || Number(row[field].toFixed(3)) !== row[field])) {
+          issues.push(`${key}: ${field} exceeds decimal(10,3)`);
         }
       }
     }

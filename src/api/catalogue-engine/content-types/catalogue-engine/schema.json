@@ -34,14 +34,17 @@
     },
     "bore_mm": {
       "type": "decimal",
+      "column": { "args": [10, 3] },
       "min": 0.001
     },
     "stroke_mm": {
       "type": "decimal",
+      "column": { "args": [10, 3] },
       "min": 0.001
     },
     "compression_ratio": {
       "type": "decimal",
+      "column": { "args": [10, 3] },
       "min": 0.001
     },
     "source_url": {

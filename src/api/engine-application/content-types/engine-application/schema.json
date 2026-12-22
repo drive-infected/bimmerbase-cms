@@ -54,6 +54,7 @@
     },
     "power_kw": {
       "type": "decimal",
+      "column": { "args": [10, 3] },
       "min": 0.001
     },
     "power_rpm": {
@@ -62,6 +63,7 @@
     },
     "torque_nm": {
       "type": "decimal",
+      "column": { "args": [10, 3] },
       "min": 0.001
     },
     "torque_rpm": {

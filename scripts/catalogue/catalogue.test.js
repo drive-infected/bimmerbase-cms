@@ -38,6 +38,7 @@ for (const [name, mutate] of Object.entries({
   'extra application': m => m.applications.push({ ...m.applications[0], catalogue_key: 'extra' }),
   'extra type': m => m.types.push({ ...m.types[0], catalogue_key: 'extra' }),
   'duplicate code': m => { m.types[1].type_code = m.types[0].type_code; },
+  'excess decimal precision': m => { m.engines[0].bore_mm = 84.1251; },
   'changed power': m => { app(m, 'DT51').power_kw++; },
   'incorrect family': m => { app(m, 'DS51').family = 's62'; },
   'invented exact engine': m => { app(m, 'DT51').engine = 'm54b30'; },
