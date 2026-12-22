@@ -1,0 +1,48 @@
+name: Catalogue integrity
+on:
+  pull_request:
+  push:
+    branches: [refactor/engine-catalogue]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  catalogue:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    services:
+      postgres:
+        image: postgres:16
+        env:
+          POSTGRES_DB: catalogue_ci
+          POSTGRES_PASSWORD: catalogue_ci
+        ports:
+          - 5432:5432
+        options: >-
+          --health-cmd "pg_isready -U postgres -d catalogue_ci"
+          --health-interval 5s --health-timeout 5s --health-retries 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: node --test scripts/catalogue/catalogue.test.js
+      - run: npm ci --legacy-peer-deps --no-audit
+      - run: node scripts/catalogue/postgres-check.js
+        env:
+          NODE_ENV: catalogue-import
+          DATABASE_URL: ''
+          DATABASE_HOST: 127.0.0.1
+          DATABASE_PORT: '5432'
+          DATABASE_NAME: catalogue_ci
+          DATABASE_USERNAME: postgres
+          DATABASE_PASSWORD: catalogue_ci
+          APP_KEYS: ci-key-one,ci-key-two
+          ADMIN_JWT_SECRET: ci-admin-only
+          JWT_SECRET: ci-users-only
+          API_TOKEN_SALT: ci-api-only
+          TRANSFER_TOKEN_SALT: ci-transfer-only
+          ENCRYPTION_KEY: 0123456789abcdef0123456789abcdef
+          STRAPI_TELEMETRY_DISABLED: 'true'

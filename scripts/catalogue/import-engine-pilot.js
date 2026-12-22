@@ -1,10 +1,10 @@
 'use strict';
 
 const { setTimeout: wait } = require('node:timers/promises');
-const { compileStrapi, createStrapi } = require('@strapi/strapi');
+const { isDeepStrictEqual } = require('node:util');
 
 const config = require('./archive-sources.json');
-const { validateManifest, auditCatalogue } = require('./catalogue-audit');
+const { validateManifest, auditCatalogue, editorConflict } = require('./catalogue-audit');
 
 const collections = {
   families: 'api::catalogue-engine-family.catalogue-engine-family',
@@ -16,12 +16,27 @@ const collections = {
   applications: 'api::engine-application.engine-application',
 };
 
+const auditCollections = {
+  ...collections,
+  factoryLinks: 'api::vehicle-type-factory.vehicle-type-factory',
+  transmissionLinks: 'api::engine-application-transmission.engine-application-transmission',
+};
+
+function sameValue(actual, expected) {
+  if (typeof expected === 'number' && typeof actual === 'string' && actual.trim()) {
+    return Number(actual) === expected;
+  }
+  return isDeepStrictEqual(actual, expected);
+}
+
 async function importPilot(strapi, manifest, apply) {
+  validateManifest(manifest);
   return strapi.db.transaction(async ({ trx }) => {
     await trx.raw('select pg_advisory_xact_lock(?)', [139284001]);
     const ids = {};
     const counts = {};
-    const missingModelCodes = [];
+    const missingModelCodes = new Set();
+    const conflicts = [];
 
     for (const [group, uid] of Object.entries(collections)) {
       const documents = strapi.documents(uid);
@@ -40,21 +55,30 @@ async function importPilot(strapi, manifest, apply) {
           const modelCode = await strapi.documents('api::model-code.model-code').findFirst({
             filters: { code: row.source_type_code },
           });
-          relations.model_code = modelCode?.documentId ?? null;
-          if (!modelCode && !vehicle_type) missingModelCodes.push(row.source_type_code);
+          if (modelCode) relations.model_code = modelCode.documentId;
+          else missingModelCodes.add(row.source_type_code);
         }
 
-        const relationFields = Object.keys(relations);
+        const populate = Object.fromEntries(Object.keys(relations).map(key => [key, true]));
+        if (group === 'applications') {
+          Object.assign(populate, {
+            engine: { populate: ['family'] }, family: true, model_code: true, vehicle_type: true,
+          });
+        }
         const existing = await documents.findFirst({
           filters: { catalogue_key: row.catalogue_key },
-          ...(relationFields.length && { populate: relationFields }),
+          ...(Object.keys(populate).length && { populate }),
         });
+        if (existing && group === 'applications') {
+          const conflict = editorConflict(existing, row);
+          if (conflict) {
+            const message = `${row.catalogue_key}: ${conflict}`;
+            if (apply) throw new Error(message);
+            conflicts.push(message);
+          }
+        }
         const changed = !existing
-          || Object.entries(data).some(([key, value]) => (
-            value && typeof value === 'object'
-              ? Object.entries(value).some(([field, raw]) => existing[key]?.[field] !== raw)
-              : String(existing[key]) !== String(value)
-          ))
+          || Object.entries(data).some(([key, value]) => !sameValue(existing[key], value))
           || Object.entries(relations).some(([key, id]) => (
             (existing[key]?.documentId ?? null) !== id
           ));
@@ -77,7 +101,8 @@ async function importPilot(strapi, manifest, apply) {
     return {
       mode: apply ? 'apply' : 'dry-run',
       counts,
-      missingModelCodes,
+      missingModelCodes: [...missingModelCodes].sort(),
+      conflicts,
       unresolvedTypes: manifest.unresolvedTypes ?? [],
       unresolvedEngineTypes: manifest.unresolvedEngineTypes ?? [],
     };
@@ -95,21 +120,18 @@ async function main() {
   const manifest = scope === '--pilot'
     ? require('./engine-pilot.json')
     : require('./vehicle-manifest')(generation);
-  validateManifest(manifest);
+  validateManifest(manifest, generation ?? 'pilot');
 
+  const { compileStrapi, createStrapi } = require('@strapi/strapi');
   const context = await compileStrapi();
   const strapi = createStrapi({ ...context, serveAdminPanel: false });
   try {
     await strapi.load();
     if (mode === '--audit') {
-      const report = await auditCatalogue(strapi, {
-        ...collections,
-        factoryLinks: 'api::vehicle-type-factory.vehicle-type-factory',
-        transmissionLinks: 'api::engine-application-transmission.engine-application-transmission',
-      });
+      const report = await auditCatalogue(strapi, auditCollections, manifest);
       const drift = await importPilot(strapi, manifest, false);
       console.log(JSON.stringify({ ...report, drift }, null, 2));
-      if (report.issues.length || Object.values(drift.counts).some(row => row.create || row.update)) process.exitCode = 1;
+      if (report.issues.length || drift.conflicts.length || Object.values(drift.counts).some(row => row.create || row.update)) process.exitCode = 1;
       return;
     }
     const result = await importPilot(strapi, manifest, mode === '--apply');
@@ -124,7 +146,9 @@ async function main() {
   }
 }
 
-main().catch(error => {
+module.exports = { importPilot, auditCollections, sameValue };
+
+if (require.main === module) main().catch(error => {
   console.error(error.message);
   process.exitCode = 1;
 });

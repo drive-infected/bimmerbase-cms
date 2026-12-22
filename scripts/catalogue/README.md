@@ -117,3 +117,26 @@ Before switching the public catalogue, review these remaining areas:
 | Trim, option and package rules | Verify standard and optional equipment, substitutions, exclusions, and region/date scope against a dated order guide. |
 | Public API and frontend | Exercise both locales, navigation, search, old URLs, partial specs and errors against the new model. |
 | Release | Load the full approved source manifest in staging, verify counts and constraints, check restoration and rehearse switching the public read path. |
+
+### Regression checks
+
+Run `node --test scripts/catalogue/catalogue.test.js` without a database.
+The Catalogue integrity workflow also boots Strapi on an empty, disposable
+PostgreSQL 16 service. It tests rollback with a temporary SQL constraint,
+two concurrent imports, 1,095 unchanged records, decimal comparisons and
+editor relations. Its synthetic measurements are test fixtures only.
+Never run postgres-check.js against staging or production.
+
+Use the largest imported scope for audit. Extra types or applications fail
+the audit, including records from later waves. Missing legacy model codes
+are listed separately even for linked types and do not block import.
+A compatible editorial engine survives a family-only import. Conflicting
+relations appear in dry-run conflicts and abort apply in the transaction.
+Resolve conflicts against sources before retrying.
+
+Before staging, back up the target database and verify restoration. Confirm
+DATABASE_URL points to a dedicated database before booting Strapi. Refresh
+and diff all 16 pages using the three extraction commands above. Check
+527 types, 529 applications, seven absent periods and the E46 exceptions.
+Inspect public permissions and routes before release. CI uses the checked-in
+extracts and does not establish that the live archive is unchanged.

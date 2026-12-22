@@ -72,8 +72,9 @@ module.exports = function vehicleManifest(scope) {
     }
   }
 
-  return {
+  return structuredClone({
     ...pilot,
+    scope,
     families: [...families.values()],
     bodies: [...bodies.values()],
     markets: [...markets.values()],
@@ -81,5 +82,5 @@ module.exports = function vehicleManifest(scope) {
     applications,
     unresolvedEngineTypes,
     unresolvedTypes,
-  };
+  });
 };
