@@ -52,6 +52,22 @@
       "relation": "oneToMany",
       "target": "api::user-car.user-car",
       "mappedBy": "transmission"
+    },
+    "catalogue_key": {
+      "type": "string",
+      "unique": true
+    },
+    "gearbox_design": {
+      "type": "enumeration",
+      "enum": [
+        "manual",
+        "torque_converter_automatic",
+        "automated_manual",
+        "dual_clutch",
+        "cvt",
+        "single_speed",
+        "other"
+      ]
     }
   }
 }

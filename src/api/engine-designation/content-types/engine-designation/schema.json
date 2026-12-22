@@ -1,0 +1,37 @@
+{
+  "kind": "collectionType",
+  "collectionName": "engine_designations",
+  "info": {
+    "singularName": "engine-designation",
+    "pluralName": "engine-designations",
+    "displayName": "Engine Designation"
+  },
+  "options": {
+    "draftAndPublish": false
+  },
+  "attributes": {
+    "catalogue_key": {
+      "type": "string",
+      "required": true,
+      "unique": true
+    },
+    "designation": {
+      "type": "string",
+      "required": true
+    },
+    "notation": {
+      "type": "string",
+      "required": true
+    },
+    "engine": {
+      "type": "relation",
+      "relation": "manyToOne",
+      "target": "api::catalogue-engine.catalogue-engine",
+      "required": true
+    },
+    "source_url": {
+      "type": "string",
+      "required": true
+    }
+  }
+}

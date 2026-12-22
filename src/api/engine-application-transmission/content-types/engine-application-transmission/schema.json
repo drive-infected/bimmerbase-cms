@@ -1,0 +1,46 @@
+{
+  "kind": "collectionType",
+  "collectionName": "engine_application_transmissions",
+  "info": {
+    "singularName": "engine-application-transmission",
+    "pluralName": "engine-application-transmissions",
+    "displayName": "Engine Application Transmission"
+  },
+  "options": {
+    "draftAndPublish": false
+  },
+  "attributes": {
+    "catalogue_key": {
+      "type": "string",
+      "required": true,
+      "unique": true
+    },
+    "source_url": {
+      "type": "string",
+      "required": true
+    },
+    "source_reference": {
+      "type": "string"
+    },
+    "start_month": {
+      "type": "string",
+      "regex": "^\\d{4}-(0[1-9]|1[0-2])$"
+    },
+    "end_month": {
+      "type": "string",
+      "regex": "^\\d{4}-(0[1-9]|1[0-2])$"
+    },
+    "engine_application": {
+      "type": "relation",
+      "relation": "manyToOne",
+      "target": "api::engine-application.engine-application",
+      "required": true
+    },
+    "transmission": {
+      "type": "relation",
+      "relation": "manyToOne",
+      "target": "api::transmission.transmission",
+      "required": true
+    }
+  }
+}

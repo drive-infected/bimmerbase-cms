@@ -19,6 +19,14 @@
     },
     "region": {
       "type": "string"
+    },
+    "catalogue_key": {
+      "type": "string",
+      "unique": true
+    },
+    "country_code": {
+      "type": "string",
+      "regex": "^[A-Z]{2}$"
     }
   }
 }
