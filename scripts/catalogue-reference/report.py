@@ -23,6 +23,8 @@ def report():
             'turboaxle':'automobile-catalog','m1layout':'bmwcarmodels.ee'}
     for row in read(HERE/'research.csv'):
         register(row['source'],others.get(row['key'],'bmw'),row['url'],row['key'],'2026-12-16')
+    for row in read(HERE/'release'/'documents.csv'):
+        register(row['id'],row['origin'],row['url'],row['description'],row['first_review'])
     save(HERE/'sources.csv',[src[key] for key in sorted(src)])
 
     old={(r['group'],r['code'])for r in read(AUDIT/'early-candidates.csv')}
