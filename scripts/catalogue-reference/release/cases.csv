@@ -23,3 +23,46 @@ E82/UC72,designation,D,Техническое название 135is расхо�
 E70/ZW42,designation,D,В японском документе X5 xDrive35d. Проверить вариант названия на других рынках.,src-2abdf288b796 src-313c2a4334a9
 E90/PK91,output_split,D,Сумма по реестру для CRT равна 68 при 67 по BMW M. Индивидуальный тираж заблокирован.,src-07f8805bf150 src-8011f073a33c
 E90/PK92,output_split,D,Сумма по реестру для CRT равна 68 при 67 по BMW M. Индивидуальный тираж заблокирован.,src-07f8805bf150 src-8011f073a33c
+E36/CA08,coding_region,B,"ZCS ZAF, у Diolum метка CKD. Проверять отдельно место сборки и продажи.",src-918bc36f274b src-d52d0206dec6
+E36/CB17,coding_region,C,"ZCS IDN, у Diolum метка CKD. Проверять отдельно место сборки и продажи.",src-918bc36f274b src-d52d0206dec6
+E36/CB27,coding_region,C,"ZCS IDN, у Diolum метка CKD. Проверять отдельно место сборки и продажи.",src-918bc36f274b src-d52d0206dec6
+E36/CB39,coding_region,C,"ZCS URY, у Diolum метка CKD. Проверять отдельно место сборки и продажи.",src-918bc36f274b src-d52d0206dec6
+E36/CB47,coding_region,C,"ZCS MEX, у Diolum метка CKD. Проверять отдельно место сборки и продажи.",src-918bc36f274b src-d52d0206dec6
+E36/CB57,coding_region,C,"ZCS IDN, у Diolum метка CKD. Проверять отдельно место сборки и продажи.",src-918bc36f274b src-d52d0206dec6
+E36/CB59,coding_region,C,"ZCS VNM, у Diolum метка CKD. Проверять отдельно место сборки и продажи.",src-918bc36f274b src-d52d0206dec6
+E36/CB67,coding_region,C,"ZCS IDN, у Diolum метка CKD. Проверять отдельно место сборки и продажи.",src-918bc36f274b src-d52d0206dec6
+E36/CD18,coding_region,B,"ZCS ZAF, у Diolum метка CKD. Проверять отдельно место сборки и продажи.",src-918bc36f274b src-d52d0206dec6
+E36/CD28,coding_region,B,"ZCS ZAF, у Diolum метка CKD. Проверять отдельно место сборки и продажи.",src-918bc36f274b src-d52d0206dec6
+E36/CD78,coding_region,B,"ZCS ZAF, у Diolum метка CKD. Проверять отдельно место сборки и продажи.",src-918bc36f274b src-d52d0206dec6
+E36/CD88,coding_region,B,"ZCS ZAF, у Diolum метка CKD. Проверять отдельно место сборки и продажи.",src-918bc36f274b src-d52d0206dec6
+E36/CD88,coding_label,B,"318is по ZCS, ISTA и VIN. В архиве 318i. Сохранять обе подписи.",src-918bc36f274b src-d52d0206dec6 src-313c2a4334a9 src-a10ee807f90e src-ab08d6683e48
+E38/GH25,coding_region,C,ZCS THA. Проверить по документу конкретного рынка.,src-918bc36f274b
+E38/GH45,coding_region,C,ZCS THA. Проверить по документу конкретного рынка.,src-918bc36f274b
+E38/GH67,coding_region,C,ZCS IDN. Проверить по документу конкретного рынка.,src-918bc36f274b
+E38/GH85,coding_region,C,ZCS THA. Проверить по документу конкретного рынка.,src-918bc36f274b
+E38/GJ27,coding_region,C,ZCS IDN. Проверить по документу конкретного рынка.,src-918bc36f274b
+E38/GJ47,coding_region,C,ZCS IDN. Проверить по документу конкретного рынка.,src-918bc36f274b
+E38/GJ85,coding_region,C,ZCS THA. Проверить по документу конкретного рынка.,src-918bc36f274b
+E38/GJ87,coding_region,C,ZCS MEX. Проверить по документу конкретного рынка.,src-918bc36f274b
+E39/DD24,coding_region,C,ZCS MYS. Проверить по документу конкретного рынка.,src-918bc36f274b
+E39/DD44,coding_region,C,ZCS MYS. Проверить по документу конкретного рынка.,src-918bc36f274b
+E39/DE67,coding_region,C,ZCS MEX. Проверить по документу конкретного рынка.,src-918bc36f274b
+E39/DE87,coding_region,C,ZCS MEX. Проверить по документу конкретного рынка.,src-918bc36f274b
+E39/DM24,coding_region,C,ZCS MYS. Проверить по документу конкретного рынка.,src-918bc36f274b
+E39/DM37,coding_region,C,ZCS IDN. Проверить по документу конкретного рынка.,src-918bc36f274b
+E39/DM47,coding_region,C,ZCS IDN. Проверить по документу конкретного рынка.,src-918bc36f274b
+E39/DM67,coding_region,C,ZCS MEX. Проверить по документу конкретного рынка.,src-918bc36f274b
+E39/DM69,coding_region,C,ZCS VNM. Проверить по документу конкретного рынка.,src-918bc36f274b
+E39/DM87,coding_region,C,ZCS MEX. Проверить по документу конкретного рынка.,src-918bc36f274b
+E39/DN67,coding_region,C,ZCS MEX. Проверить по документу конкретного рынка.,src-918bc36f274b
+E39/DT49,coding_region,C,ZCS PHL. Проверить по документу конкретного рынка.,src-918bc36f274b
+E46/AV38,coding_region,C,ZCS VNM. Проверить по документу конкретного рынка.,src-918bc36f274b
+E46/AV59,coding_region,C,ZCS MEX. Проверить по документу конкретного рынка.,src-918bc36f274b
+E46/EV59,coding_region,C,ZCS MEX. Проверить по документу конкретного рынка.,src-918bc36f274b
+E12/4701,designation,B,M535i LHD по реестру сохранившихся машин. BMW подтверждает название модели. 535i остаётся технической подписью.,src-706bd060c2be src-91a934bb4a5f src-1aa90f7cd6d6
+E12/4702,designation,B,M535i RHD по реестру сохранившихся машин. BMW подтверждает название модели. 535i остаётся технической подписью.,src-706bd060c2be src-91a934bb4a5f src-1aa90f7cd6d6
+E24/EA81,identity,B,"Код повторяется у двух индексов. Сохранять обе записи, запретить привязку только по EA81.",src-56bf855bb778 src-efd2d6f56bbe src-313c2a4334a9
+E63/EA81,identity,B,"Код повторяется у двух индексов. Сохранять обе записи, запретить привязку только по EA81.",src-56bf855bb778 src-efd2d6f56bbe src-313c2a4334a9
+E26/5991,model_engine,A,M88 на уровне модели M1 по BMW. S38 оставлен как обозначение ETK. Применяемость по 5991 отдельно.,src-38ebd56a1e8f src-691eff7e9e02
+E84/VP11,parts_fitment,C,"X1 xDrive18d, N47, полный привод, МКПП по применяемости детали. Подпись sDrive у VP11 требует проверки.",src-fd760a6c16e1 src-313c2a4334a9 src-a1622527992e
+E84/VP21,parts_fitment,C,"X1 xDrive18d, N47, полный привод, АКПП по применяемости детали. Подпись sDrive у VP11 требует проверки.",src-fd760a6c16e1 src-313c2a4334a9 src-a1622527992e

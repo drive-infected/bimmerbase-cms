@@ -1,6 +1,6 @@
 # BimmerBase · автомобильный перечень v1
 
-**29 декабря 2026** · [Проверка серийного выпуска](release/README.md) · [Матрица](release/matrix.csv) · [Итоги](release/summary.csv). Реестр расширен до 1 191 URL. Ниже сохранена исходная сводка.
+**29 декабря 2026** · [Проверка серийного выпуска](release/README.md) · [Матрица](release/matrix.csv) · [Итоги](release/summary.csv). Реестр расширен до 1 196 URL. Ниже сохранена исходная сводка.
 
 16 декабря 2026 · [По сериям](index.md) · [По моделям](models.csv) · [Пример E39](E39.md) · [Реестр источников](sources.csv) · [Решения](decisions.csv)
 
@@ -61,6 +61,7 @@
 python build.py
 python report.py
 python review_production.py
+python review_exceptions.py
 python -m unittest -v
 ```
 

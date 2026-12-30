@@ -562,6 +562,7 @@ src-6f86202df9db,bimmerarchiv,https://www.bimmerarchive.org/e-code/e64-m6.html,2
 src-6fa8595a8021,etk,https://www.realoem.com/bmw/enUS/production?model=730i&series=E38,2026-12-16,RealOEM · VIN E38 730i
 src-6fac3f56bcec,etk,https://www.realoem.com/bmw/en/production?model=530xd&series=E60,2026-12-16,RealOEM · VIN E60 530xd
 src-6fd3d6ba92d5,etk,https://www.realoem.com/bmw/en/production?model=M3&series=E93N,2026-12-16,RealOEM · VIN E93N M3
+src-706bd060c2be,tonybmw,https://www.tonybmw.co.uk/pages/E12_Register/vinlist.html,2026-12-29,E12 M535i · заголовки групп 4701 и 4702
 src-70840448ddbd,etk,https://www.realoem.com/bmw/enUS/partxref?q=12421375601&series=E30,2026-12-16,RealOEM · применяемость E30
 src-70d3326eccc7,bimmerarchiv,https://www.bimmerarchiv.de/e-code/e23.html,2026-12-15,E23
 src-70f90727bbd3,bmw,https://www.bmwgroup-classic.com/en/models/bmw-classics/product-description-page.ad-1000-1.bmw-316ci-coupe-e46.html,2026-12-16,BMW 316Ci Coupé (E46)
@@ -710,6 +711,7 @@ src-90a543ec97bf,bmw,https://www.bmwgroup-classic.com/en/models/bmw-classics/pro
 src-90e11efa91b4,bimmerarchiv,https://www.bimmerarchive.org/e-code/e83.html,2026-12-15,E83
 src-90fea30e0565,bmw,https://www.bmwgroup-classic.com/en/models/bmw-classics/product-description-page.ad-502-1.bmw-5-series-sedan-e34.html,2026-12-16,BMW 5 Series Sedan (E34)
 src-91861cf0513a,bmw,https://www.bmwgroup-classic.com/en/models/bmw-classics/product-description-page.ad-932-1.bmw-528i-touring-e39.html,2026-12-16,BMW 528i Touring (E39)
+src-918bc36f274b,ediabasx,https://emdzej.github.io/ediabasx-docs-sgbd/sgbd/zcs_gm/,2026-12-29,ZCS_GM · поиск по коду типа и индексу · технические данные
 src-919646b7c8b4,etk,https://www.realoem.com/bmw/en/production?model=M3&series=E30,2026-12-16,RealOEM · VIN E30 M3
 src-91a934bb4a5f,bmw,https://www.bmwgroup-classic.com/en/models/bmw-classics/product-description-page.ad-229-1.bmw-m535i-e12.html,2026-12-16,BMW M535i (E12)
 src-91b1075340b8,bmw,https://www.bmwgroup-classic.com/en/models/bmw-classics/product-description-page.ad-462-5.bmw-325i-convertible-e36.html,2026-12-16,BMW 325i Convertible (E36)
@@ -1012,6 +1014,7 @@ src-d498f9442548,bimmerarchiv,https://www.bimmerarchiv.de/e-code/e39-2.html,2026
 src-d4c63db278c2,zf,https://www.zfservis.sk/subory/5-speed.pdf,2026-12-15,Сопоставление двигателя и коробки page=43 | zf page=43 | page=43
 src-d4d2f7659615,etk,https://www.realoem.com/bmw/en/production?model=328i&series=E36&type=BG12,2026-12-16,RealOEM · VIN E36 328i
 src-d4ffdadfd4d8,m-registry,https://bmwmregistry.com/model_faq.php?id=10,2026-12-29,BMW M Registry · Production Data · FAQ 10
+src-d52d0206dec6,diolum,https://diolum.fr/e36-wiki/e36-options,2026-12-29,E36 ZCS · поиск по коду типа и метке CKD
 src-d52eae4a03e7,etk,https://www.realoem.com/bmw/en/production?model=M6&series=E64,2026-12-16,RealOEM · VIN E64 M6
 src-d54f06dbff6c,bmw,https://www.bmwgroup-classic.com/en/models/bmw-classics/product-description-page.ad-875-1.bmw-318i-touring-e30.html,2026-12-16,BMW 318i Touring (E30)
 src-d5b0fdbdbf20,etk,https://www.realoem.com/bmw/enUS/production?model=335i&series=E90,2026-12-16,RealOEM · VIN E90 335i
@@ -1173,6 +1176,7 @@ src-fa091a8b5993,etk,https://www.realoem.com/bmw/enUS/production,2026-12-15,Пр
 src-fa69d6a3c4d8,etk,https://www.realoem.com/bmw/nl/production?model=525xi&series=E61,2026-12-16,RealOEM · VIN E61 525xi
 src-fa766701b90d,bmw,https://www.bmwgroup-classic.com/en/models/bmw-classics/product-description-page.ad-886-1.bmw-325ti-compact-e46.html,2026-12-16,BMW 325ti Compact (E46)
 src-fac4c6703360,etk,https://www.realoem.com/bmw/cs/production?model=335xi&series=E90N,2026-12-16,RealOEM · VIN E90N 335xi
+src-fb43f3cce94f,bmw,https://www.press.bmwgroup.com/global/article/detail/T0009351EN/bmw-group-introducing-new-models-for-china?language=en,2026-12-29,"BMW · 04.10.2006 · 523Li, 525Li, 530Li для Китая"
 src-fb5a398847c2,bimmerarchiv,https://www.bimmerarchive.org/e-code/e36-4.html,2026-12-15,E36 (4)
 src-fb987944ea0a,etk,https://www.realoem.com/bmw/enUS/production?model=525i&series=E34,2026-12-16,RealOEM · VIN E34 525i
 src-fbaca8007a93,etk,https://www.realoem.com/bmw/en/production?model=530Li&series=E60N,2026-12-16,RealOEM · VIN E60N 530Li
@@ -1182,6 +1186,7 @@ src-fc2fc62e7395,etk,https://www.realoem.com/bmw/en/production?model=525ix&serie
 src-fc35d36afa71,etk,https://www.realoem.com/bmw/enUS/production?model=740i&series=E32,2026-12-16,RealOEM · VIN E32 740i
 src-fc959b8fe4dc,bmw,https://www.bmwgroup-classic.com/en/models/bmw-classics/product-description-page.ad-187-1.bmw-730i-e38.html,2026-12-16,BMW 730i (E38)
 src-fcc426294034,bmw,https://www.bmwgroup-classic.com/en/models/bmw-classics/product-description-page.ad-152-1.bmw-525i-e34.html,2026-12-16,BMW 525i (E34)
+src-fd760a6c16e1,etk,https://www.leebmann24.com/de/de/product/bmw-rp-triebwerk-10068635,2026-12-29,Leebmann24 · BMW 11002163459 · применяемость VP11 и VP21
 src-fd793dbfd898,etk,https://www.realoem.com/bmw/enUS/production?model=325ix&series=E30,2026-12-16,RealOEM · VIN E30 325ix
 src-fde339caf7cd,etk,https://www.realoem.com/bmw/en/production?model=530i&series=E12,2026-12-16,RealOEM · VIN E12 530i
 src-fde8d6227cbb,etk,https://www.realoem.com/bmw/tr/production?model=X5+4.4i&series=E53,2026-12-16,RealOEM · VIN E53 X5 4.4i

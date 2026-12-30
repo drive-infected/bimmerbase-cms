@@ -38,6 +38,7 @@ src-6aaf14c9a340,mlit-jp,https://www.mlit.go.jp/common/001293438.pdf,2026-12-29,
 src-6b3381b528ef,m-registry,https://bmwmregistry.com/model_faq.php?id=9,2026-12-29,BMW M Registry · Production Data · FAQ 9
 src-6c9a9f9c88e6,bmw,https://www.press.bmwgroup.com/austria/article/attachment/T0035323DE/55124,2026-12-29,BMW · AT · прайс-лист 2003-09
 src-6d0ff24469a1,bmw,https://www.press.bmwgroup.com/austria/article/attachment/T0035352DE/55167,2026-12-29,BMW · AT · прайс-лист 2004-03
+src-706bd060c2be,tonybmw,https://www.tonybmw.co.uk/pages/E12_Register/vinlist.html,2026-12-29,E12 M535i · заголовки групп 4701 и 4702
 src-738d99e6b41e,m-registry,https://bmwmregistry.com/model_faq.php?id=19,2026-12-29,BMW M Registry · Production Data · FAQ 19
 src-779c4797213e,bmw,https://www.press.bmwgroup.com/italy/article/attachment/T0020349IT/39085,2026-12-29,BMW · IT · прайс-лист E46 Berlina
 src-827126c342ab,bmw,https://www.press.bmwgroup.com/italy/article/attachment/T0020833IT/199538,2026-12-29,BMW · IT · прайс-лист 2012-10
@@ -45,6 +46,7 @@ src-848b820721ab,vehicle-observation,https://bmw5erclub.ru/forum/archive/index.p
 src-86126df9f675,m-registry,https://bmwmregistry.com/model_faq.php?id=4,2026-12-29,BMW M Registry · Production Data · FAQ 4
 src-8739467dd2d7,bmw,https://www.press.bmwgroup.com/netherlands/article/attachment/T0024797NL/44692,2026-12-29,BMW 6 Series · 06/2007 · 635d · стр. 4
 src-8aa4952c9bac,mlit-jp,https://www.mlit.go.jp/common/001330962.pdf,2026-12-29,BMW Japan · уведомление об отзыве · поиск в таблице по префиксу
+src-918bc36f274b,ediabasx,https://emdzej.github.io/ediabasx-docs-sgbd/sgbd/zcs_gm/,2026-12-29,ZCS_GM · поиск по коду типа и индексу · технические данные
 src-9970219373a6,bmw,https://www.press.bmwgroup.com/italy/article/attachment/T0020828IT/206586,2026-12-29,BMW · IT · прайс-лист 2013-03
 src-a930b3aba1e8,m-registry,https://bmwmregistry.com/model_faq.php?id=17,2026-12-29,BMW M Registry · Production Data · FAQ 17
 src-afd66b6a981a,m-registry,https://bmwmregistry.com/model_faq.php?id=23,2026-12-29,BMW M Registry · Production Data · FAQ 23
@@ -57,6 +59,7 @@ src-c82b5550115a,bmw,https://www.press.bmwgroup.com/austria/article/attachment/T
 src-cfa3cca02d9f,bmw,https://www.press.bmwgroup.com/spain/article/attachment/T0135889ES/205945,2026-12-29,BMW · ES · прайс-лист 2013-01
 src-d060f2234073,mlit-jp,https://www.mlit.go.jp/jidosha/recall/recall06/07/list/recall07-132_l.pdf,2026-12-29,BMW Japan · уведомление об отзыве · поиск в таблице по префиксу
 src-d4ffdadfd4d8,m-registry,https://bmwmregistry.com/model_faq.php?id=10,2026-12-29,BMW M Registry · Production Data · FAQ 10
+src-d52d0206dec6,diolum,https://diolum.fr/e36-wiki/e36-options,2026-12-29,E36 ZCS · поиск по коду типа и метке CKD
 src-da0d308a4d58,bmw,https://www.press.bmwgroup.com/italy/article/attachment/T0020834IT/184713,2026-12-29,BMW · IT · прайс-лист 2012-03
 src-da85e72aa135,m-registry,https://bmwmregistry.com/model_faq.php?id=7,2026-12-29,BMW M Registry · Production Data · FAQ 7
 src-dffbe412aaf7,bmw,https://www.press.bmwgroup.com/austria/article/attachment/T0032616DE/53172,2026-12-29,BMW · AT · прайс-лист 2009-03
@@ -64,3 +67,5 @@ src-e1ff6c819296,m-registry,https://bmwmregistry.com/model_faq.php?id=14,2026-12
 src-e7c7afd3f561,bmw,https://www.press.bmwgroup.com/spain/article/attachment/T0030750ES/51406,2026-12-29,BMW · ES · прайс-лист 2008-09
 src-e9840d1c086c,mlit-jp,https://www.mlit.go.jp/common/001335634.pdf,2026-12-29,BMW Japan · уведомление об отзыве · поиск в таблице по префиксу
 src-f9a76fb25a41,bmw,https://www.press.bmwgroup.com/austria/article/attachment/T0084722DE/130754,2026-12-29,BMW · AT · прайс-лист 2010-09
+src-fb43f3cce94f,bmw,https://www.press.bmwgroup.com/global/article/detail/T0009351EN/bmw-group-introducing-new-models-for-china?language=en,2026-12-29,"BMW · 04.10.2006 · 523Li, 525Li, 530Li для Китая"
+src-fd760a6c16e1,etk,https://www.leebmann24.com/de/de/product/bmw-rp-triebwerk-10068635,2026-12-29,Leebmann24 · BMW 11002163459 · применяемость VP11 и VP21

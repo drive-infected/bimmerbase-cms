@@ -1,0 +1,38 @@
+key,review,archive_model,ista_model,vin_model,market,ista_market,vin_market,steer,ista_steer,vin_steer,ista_trans,vin_trans,parts_engine,field,next_check,sources
+E12/4701,historic_label,,,535i,,,EUR,,,LHD,,Manual,M30,designation,M535i для показа после редакционной проверки. Сохранить 535i для поиска.,src-0728ef0cabc4 src-1aa90f7cd6d6 src-706bd060c2be src-91a934bb4a5f
+E12/4702,historic_label,,,535i,,,EUR,,,RHD,,Manual,M30,designation,M535i для показа после редакционной проверки. Сохранить 535i для поиска.,src-0728ef0cabc4 src-1aa90f7cd6d6 src-706bd060c2be src-91a934bb4a5f
+E12/DF38,historic_label,518 I,,,Europa,,,rechts,,,,,,open,Проверить 518 I по прайсу для правого руля.,src-c8b4460235df
+E12/DF48,unresolved_label|historic_label,518 E,,,Europa,,,rechts,,,,,,open,Сохранить 518 E буквально. Нужна расшифровка по документу BMW.,src-c8b4460235df
+E23/6689,labels|market,732 I,,733i,Europa,,JAP,links,,LHD,,Auto,,open,732 I и 733i. Найти японскую спецификацию с кодом и объёмом.,src-70d3326eccc7 src-949999b2d5cd
+E23/6889,market,735 i,,735i,Europa,,JAP,links,,LHD,,Auto,,open,Сверить код и название по местному каталогу Японии.,src-70d3326eccc7 src-c4d6c35336ee
+E23/6969,market,745 I,,745i,Europa,,JAP,links,,LHD,,Auto,,open,Сверить код и название по местному каталогу Японии.,src-70d3326eccc7 src-bf65e1a5c87e
+E23/6999,labels|market,745,,745i,Europa,,JAP,links,,LHD,,Auto,,open,Сверить код и название по местному каталогу Японии.,src-70d3326eccc7 src-bf65e1a5c87e
+E23/FD71,historic_label,725,,,Europa,,,links,,,,,,open,Проверить 725 без добавления i и без переноса с E38.,src-70d3326eccc7
+E24/5389,market,635 CSI,,635CSi,Europa,,JAP,links,,LHD,,Auto,,open,Сверить код и название по местному каталогу Японии.,src-8b5789c7cbe6 src-c135f204d0c8
+E24/EA81,reused_code,628 Csi,,,Europa,,,links,,,,,,identity,Раздельные ключи. Для одиночного EA81 требовать индекс.,src-313c2a4334a9 src-56bf855bb778 src-8b5789c7cbe6 src-efd2d6f56bbe
+E26/5991,engine|layout_review,,,,,,,,,,,,S38,model_engine,M88 у M1. Не заменять обозначение запчастей и не выводить компоновку по нему.,src-38ebd56a1e8f src-691eff7e9e02
+E28/4058,labels|market,520 I RL,,520i,Europa,,ZA,rechts,,RHD,,Manual,,open,Сверить код и название по местному каталогу ЮАР.,src-0ef29be3fc07 src-f412a645a665
+E28/4068,market,520 I,,520i,Europa,,ZA,rechts,,RHD,,Auto,,open,Сверить код и название по местному каталогу ЮАР.,src-0ef29be3fc07 src-f412a645a665
+E28/4089,market,528 E,,528e,Europa,,JAP,links,,LHD,,Auto,,open,Сверить код и название по местному каталогу Японии.,src-0ef29be3fc07 src-c1dfcf26af40
+E28/4099,labels|market,518,,518i,Europa,,JAP,links,,LHD,,Auto,,open,518 и 518i. Проверить систему питания японской версии.,src-0ef29be3fc07 src-b1d1c5db87b6
+E28/4178,labels|market,528,,528i,Europa,,ZA,rechts,,RHD,,Manual,,open,Сверить код и название по местному каталогу ЮАР.,src-0ef29be3fc07 src-52f2ce023215
+E28/4188,market,528i,,528i,Europa,,ZA,rechts,,RHD,,Auto,,open,Сверить код и название по местному каталогу ЮАР.,src-0ef29be3fc07 src-52f2ce023215
+E28/4258,market,525 E,,525e,Europa,,ZA,rechts,,RHD,,Manual,,open,Сверить код и название по местному каталогу ЮАР.,src-0ef29be3fc07 src-f1ea105dbced
+E28/4268,market,525 E,,525e,Europa,,ZA,rechts,,RHD,,Auto,,open,Сверить код и название по местному каталогу ЮАР.,src-0ef29be3fc07 src-f1ea105dbced
+E28/4289,labels|market,533 I A,,533i,Europa,,JAP,links,,LHD,,Auto,,open,Сверить код и название по местному каталогу Японии.,src-0ebccc3ee905 src-0ef29be3fc07
+E28/4748,market,520i,,520i,Europa,,ZA,rechts,,RHD,,Auto,,open,Сверить код и название по местному каталогу ЮАР.,src-0ef29be3fc07 src-f412a645a665
+E28/DC29,labels|market,535 I A,,535i,Europa,,JAP,links,,LHD,,Auto,,open,Сверить код и название по местному каталогу Японии.,src-0ef29be3fc07 src-4e3a607d871c
+E30/1079,market|body_alias,,318i,318i,,EUR,JAP,,LL,LHD,MECH,Manual,,open,Сверить код и название по местному каталогу Японии.,src-313c2a4334a9 src-ab0d20294aa1
+E30/1089,market|body_alias,318I,318i,318i,Europa,EUR,JAP,links,LL,LHD,AUT,Auto,,open,Сверить код и название по местному каталогу Японии.,src-313c2a4334a9 src-4af02e83e035 src-ab0d20294aa1
+E30/1092,market|body_alias,318i,318i,318i,Europa,EUR,JAP,rechts,RL,RHD,MECH,Manual,,open,Сверить код и название по местному каталогу Японии.,src-313c2a4334a9 src-4af02e83e035 src-ab0d20294aa1
+E30/1094,market|body_alias,318I,318i,318i,Europa,EUR,JAP,rechts,RL,RHD,AUT,Auto,,open,Сверить код и название по местному каталогу Японии.,src-313c2a4334a9 src-4af02e83e035 src-ab0d20294aa1
+E30/1384,market|steering,318I,318i,318i,Europa,EUR,USA,rechts,RL,LHD,AUT,Auto,,open,"Расходятся и регион, и руль. Нужна заводская запись с рынком и стороной руля.",src-313c2a4334a9 src-4af02e83e035 src-d403b3fb96da
+E30/1394,market|trans,318I,318i,318i,Europa,EUR,JAP,rechts,RL,RHD,MECH,Auto,,open,MECH и Auto. Нужна запись комплектации с указанием КПП.,src-313c2a4334a9 src-4af02e83e035 src-d403b3fb96da
+E30/1411,steering,325I,325i,325i,Europa,EUR,EUR,rechts,RL,LHD,MECH,Manual,M20,open,"RL и LHD. Проверить по заводской комплектации, без вывода по последней цифре.",src-313c2a4334a9 src-448d4756f538 src-4af02e83e035 src-52f9be1b29a4
+E30/1569,labels|market,325I,325e,325e,Europa,EUR,JAP,links,LL,LHD,AUT,Auto,,open,325I и 325e. Проверить по японской омологации двигателя.,src-313c2a4334a9 src-4af02e83e035 src-6054aa7adcb5
+E36/CA08,market,318I,318i,318i,Europa,EUR,ZA,rechts,RL,RHD,AUT,Auto,,coding_region,ЮАР в ZCS. Нужен документ о поставке. Метка CKD не доказывает стадию сборки.,src-313c2a4334a9 src-918bc36f274b src-ab08d6683e48 src-d52d0206dec6 src-ebec480b9ecb
+E36/CD18,market,328I,328i,328i,Europa,EUR,ZA,rechts,RL,RHD,MECH,Manual,,coding_region,ЮАР в ZCS. Нужен документ о поставке. Метка CKD не доказывает стадию сборки.,src-313c2a4334a9 src-918bc36f274b src-ab08d6683e48 src-d4d2f7659615 src-d52d0206dec6
+E36/CD28,market,328I,328i,328i,Europa,EUR,ZA,rechts,RL,RHD,AUT,Auto,,coding_region,ЮАР в ZCS. Нужен документ о поставке. Метка CKD не доказывает стадию сборки.,src-313c2a4334a9 src-918bc36f274b src-ab08d6683e48 src-d4d2f7659615 src-d52d0206dec6
+E36/CD78,market,318IS,318is,318is,Europa,EUR,ZA,rechts,RL,RHD,MECH,Manual,,coding_region,ЮАР в ZCS. Нужен документ о поставке. Метка CKD не доказывает стадию сборки.,src-313c2a4334a9 src-918bc36f274b src-a10ee807f90e src-ab08d6683e48 src-d52d0206dec6
+E36/CD88,labels|market,318i,318is,318is,Europa,EUR,ZA,rechts,RL,RHD,AUT,Auto,,coding_region,ЮАР в ZCS. Нужен документ о поставке. Метка CKD не доказывает стадию сборки.,src-313c2a4334a9 src-918bc36f274b src-a10ee807f90e src-ab08d6683e48 src-d52d0206dec6
+E63/EA81,reused_code|type_only,,635d,,,EUR,,,LL,,AUT,,,identity,Раздельные ключи. Для одиночного EA81 требовать индекс.,src-313c2a4334a9 src-56bf855bb778 src-efd2d6f56bbe
