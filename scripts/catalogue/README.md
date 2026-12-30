@@ -140,3 +140,39 @@ and diff all 16 pages using the three extraction commands above. Check
 527 types, 529 applications, seven absent periods and the E46 exceptions.
 Inspect public permissions and routes before release. CI uses the checked-in
 extracts and does not establish that the live archive is unchanged.
+
+## Локальная проверка с Next.js · 30 декабря 2026
+
+Локальные изменения для bimmerbase-cms и bimmerbase-frontend. Основа CMS — 530471d из PR #4, основа интерфейса — 4871c63. Ветка reference/vehicles-v1 остаётся исследовательской. Все 527 пар индекса и типа найдены в 4 467 ключах снимка 102bfa8. Для E38, E39 и E46 там 871 ключ. Совпадение не подтверждает выпуск. Непроверенные записи не импортируются из реестра.
+
+### Границы данных
+
+1. PostgreSQL хранит тип машины отдельно от применяемости двигателя. Старый model_code связывается по точному совпадению code и generation.title в черновой версии. Отсутствие записи отражается в отчёте. Отсутствующее или другое поколение у найденного кода блокирует запись. До миграции проверить реальные названия поколений и локали.
+2. Аудит проверяет ключи, значения и ссылки из манифеста. Изменение уже заполненной связи останавливает импорт. Совместимое уточнение двигателя редактором сохраняется, если в источнике есть только семейство. Это не проверка достоверности всех редакторских данных.
+3. preview.js загружает Strapi, затем в одной транзакции только для чтения проверяет БД и собирает снимок. После закрытия CMS отдельный процесс HTTP отдаёт только разрешённые поля на 127.0.0.1. Для обновления снимка перезапустить процесс. Запуск Strapi может синхронизировать схему даже при чтении.
+4. GET /api/v1/vehicles возвращает data и meta с версией 1, total, page, pageSize 25 и preview. Допустимы generation (E38, E39, E46), code (четыре знака), page (1…9999). Нет совпадений — пустой массив. Неверный фильтр — 400, запись — 405. Один тип соответствует одной архивной применяемости. Две записи без типа исключены. Если появятся несколько применяемостей на тип, пересмотреть контракт до расширения.
+5. Next.js читает снимок на сервере только в development с CATALOGUE_PREVIEW=1. Старые API и навигация не меняются. Коробки, заводы, тиражи и документы редакторов не публикуются.
+
+### Повторный запуск в Bash
+
+Node 22 или 24, отдельная локальная PostgreSQL с пустой БД catalogue_preview. Использовать чистые рабочие копии без производственных .env и переменных подключения. Для Docker пример создания одноразовой базы ниже. В локально установленной PostgreSQL указать собственные параметры тестовой БД.
+
+~~~sh
+docker run --rm -d --name bb-preview -p 127.0.0.1:55432:5432 -e POSTGRES_DB=catalogue_preview -e POSTGRES_PASSWORD=local_preview postgres:16
+docker exec bb-preview pg_isready -U postgres -d catalogue_preview
+# В корне bimmerbase-cms после готовности сервера
+npm ci --legacy-peer-deps
+export NODE_ENV=catalogue-import DATABASE_URL='' DATABASE_HOST=127.0.0.1 DATABASE_PORT=55432
+export DATABASE_NAME=catalogue_preview DATABASE_USERNAME=postgres DATABASE_PASSWORD=local_preview
+export APP_KEYS=local-key-a,local-key-b ADMIN_JWT_SECRET=local-admin JWT_SECRET=local-user
+export API_TOKEN_SALT=local-api TRANSFER_TOKEN_SALT=local-transfer ENCRYPTION_KEY=0123456789abcdef0123456789abcdef
+node --test scripts/catalogue/catalogue.test.js
+node scripts/catalogue/import-engine-pilot.js --apply --e46
+node scripts/catalogue/preview.js
+~~~
+
+В другом терминале из корня bimmerbase-frontend выполнить npm ci и CATALOGUE_PREVIEW=1 npm run dev -- --webpack -H 127.0.0.1. Открыть http://127.0.0.1:3000/ru/catalogue-preview?generation=E39&code=DT65 и выполнить node scripts/check-catalogue-preview.mjs в третьем терминале. При смене порта задать PORT. Остановить оба процесса через Ctrl+C. Для удаления одноразовой БД выполнить docker stop bb-preview.
+
+### Проверено локально
+
+Node 24, Strapi 5.44.0, PostgreSQL 19 из embedded-postgres, Next.js 16.2.7. Установка по package.json. Проверены 21 модульный тест, postgres-check.js и пять проверок серверного HTML. Отдельная база с синтетическими поколениями и кодом проверяет конфликт, откат, конкурентный импорт, 1 095 неизменённых записей и блокировку выдачи при конфликте. Другая база проверяет обычный импорт и повторный запуск предпросмотра. Сценарий CI с PostgreSQL 16, полная сборка сайтов и миграция копии рабочей базы требуют отдельного прогона. До этого сохранять прежнее публичное чтение.

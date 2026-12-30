@@ -85,3 +85,19 @@ test('audit rejects extra, missing and duplicate records and invalid link eviden
     transmissionLinks: 'transmissionLinks' }, { types: [{ catalogue_key: 'x' }, { catalogue_key: 'y' }] });
   assert.equal(result.issues.length, 5);
 });
+
+test('reject silent reassignment even inside the same engine family', () => {
+  const family = { catalogue_key: 'm54' };
+  const expected = { family: 'm54', engine: 'm54b30', vehicle_type: 'bmw-e39-dt65' };
+  assert.match(editorConflict({ family, engine: { family, catalogue_key: 'm54b25' } }, expected), /exact engine/);
+  assert.match(editorConflict({ family: { catalogue_key: 'm52' } }, expected), /family/);
+  assert.match(editorConflict({ vehicle_type: { catalogue_key: 'bmw-e39-dt51' } }, expected), /vehicle_type/);
+});
+
+test('legacy codes need the correct generation', () => {
+  const expected = { source_type_code: 'EA81', development_code: 'E63' };
+  for (const title of [undefined, 'E24', 'E63']) {
+    const model_code = { code: 'EA81', generation: { title } };
+    assert.equal(Boolean(editorConflict({ model_code }, expected)), title !== 'E63');
+  }
+});

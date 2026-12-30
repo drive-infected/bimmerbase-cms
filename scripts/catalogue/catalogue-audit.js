@@ -69,14 +69,23 @@ function validateManifest(manifest, scope = manifest.scope ?? 'pilot') {
   if (issues.length) throw new Error(`Invalid catalogue manifest:\n${issues.join('\n')}`);
 }
 
+function legacyMatches(model, expected) {
+  return Boolean(expected.source_type_code && expected.development_code
+    && model.code === expected.source_type_code
+    && model.generation?.title === expected.development_code);
+}
+
 function editorConflict(app, expected) {
   const family = app.family?.catalogue_key;
   const engineFamily = app.engine?.family?.catalogue_key;
   if (app.engine && (!engineFamily || engineFamily !== family || engineFamily !== expected.family)) {
     return 'incompatible engine family';
   }
+  if (app.engine && expected.engine && app.engine.catalogue_key !== expected.engine) return 'incompatible exact engine';
+  if (app.family && expected.family && family !== expected.family) return 'incompatible family';
+  if (app.vehicle_type && expected.vehicle_type && app.vehicle_type.catalogue_key !== expected.vehicle_type) return 'incompatible vehicle_type';
   if (!expected.family && app.family) return 'unverified family';
-  if (app.model_code && (!expected.source_type_code || app.model_code.code !== expected.source_type_code)) {
+  if (app.model_code && !legacyMatches(app.model_code, expected)) {
     return 'incompatible model_code';
   }
   if (!expected.vehicle_type && app.vehicle_type) return 'unexpected vehicle_type';
@@ -93,15 +102,27 @@ async function auditCatalogue(strapi, collections, manifest) {
     for (const field of fields) {
       if (attributes[field].type === 'relation' && !attributes[field].private) populate[field] = true;
     }
-    if (group === 'applications') populate.engine = { populate: ['family'] };
+    if (group === 'applications') {
+      populate.engine = { populate: ['family'] };
+      populate.model_code = { populate: ['generation'] };
+    }
     const rows = await strapi.documents(uid).findMany({ populate });
-    if (group === 'types' || group === 'applications') {
+    if (Array.isArray(manifest[group])) {
       const expected = new Map((manifest[group] ?? []).map(row => [row.catalogue_key, row]));
       for (const row of rows) {
         const key = row.catalogue_key;
         const target = expected.get(key);
         if (!target) issues.push(`${group}: unexpected or duplicate ${key}`);
-        else if (group === 'applications') {
+        else {
+          for (const [field, value] of Object.entries(target)) {
+            const actual = attributes[field]?.type === 'relation' ? row[field]?.catalogue_key : row[field];
+            const match = typeof value === 'number' && typeof actual === 'string'
+              ? actual.trim() !== '' && Number(actual) === value
+              : require('node:util').isDeepStrictEqual(actual ?? null, value ?? null);
+            if (!match) issues.push(key + ': mismatch ' + field);
+          }
+        }
+        if (target && group === 'applications') {
           const conflict = editorConflict(row, target);
           if (conflict) issues.push(`${key}: ${conflict}`);
         }
@@ -129,4 +150,4 @@ async function auditCatalogue(strapi, collections, manifest) {
   return { report, issues };
 }
 
-module.exports = { validateManifest, auditCatalogue, editorConflict };
+module.exports = { legacyMatches, validateManifest, auditCatalogue, editorConflict };

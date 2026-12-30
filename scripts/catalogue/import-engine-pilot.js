@@ -4,7 +4,7 @@ const { setTimeout: wait } = require('node:timers/promises');
 const { isDeepStrictEqual } = require('node:util');
 
 const config = require('./archive-sources.json');
-const { validateManifest, auditCatalogue, editorConflict } = require('./catalogue-audit');
+const { validateManifest, auditCatalogue, editorConflict, legacyMatches } = require('./catalogue-audit');
 
 const collections = {
   families: 'api::catalogue-engine-family.catalogue-engine-family',
@@ -53,24 +53,30 @@ async function importPilot(strapi, manifest, apply) {
         if (destination_market) relations.destination_market = ids.markets.get(destination_market);
         if (row.source_type_code) {
           const modelCode = await strapi.documents('api::model-code.model-code').findFirst({
-            filters: { code: row.source_type_code },
+            filters: { code: row.source_type_code }, populate: ['generation'],
           });
-          if (modelCode) relations.model_code = modelCode.documentId;
+          if (modelCode && legacyMatches(modelCode, row)) relations.model_code = modelCode.documentId;
+          else if (modelCode) {
+            const message = row.catalogue_key + ': incompatible legacy generation';
+            if (apply) throw new Error(message);
+            conflicts.push(message);
+          }
           else missingModelCodes.add(row.source_type_code);
         }
 
         const populate = Object.fromEntries(Object.keys(relations).map(key => [key, true]));
         if (group === 'applications') {
           Object.assign(populate, {
-            engine: { populate: ['family'] }, family: true, model_code: true, vehicle_type: true,
+            engine: { populate: ['family'] }, family: true, model_code: { populate: ['generation'] }, vehicle_type: true,
           });
         }
         const existing = await documents.findFirst({
           filters: { catalogue_key: row.catalogue_key },
           ...(Object.keys(populate).length && { populate }),
         });
-        if (existing && group === 'applications') {
-          const conflict = editorConflict(existing, row);
+        if (existing) {
+          const conflict = (group === 'applications' && editorConflict(existing, row))
+            || Object.keys(relations).find(field => existing[field] && existing[field].documentId !== relations[field]);
           if (conflict) {
             const message = `${row.catalogue_key}: ${conflict}`;
             if (apply) throw new Error(message);

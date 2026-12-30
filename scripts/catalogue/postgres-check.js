@@ -24,7 +24,16 @@ async function run() {
     const families = cms.documents(auditCollections.families);
     const find = (service, catalogue_key, populate = []) => service.findFirst({ filters: { catalogue_key }, populate });
     const apply = () => importPilot(cms, manifest, true);
-    assert.equal(total(await importPilot(cms, manifest, false), 'create'), 1095);
+    const generations = cms.documents('api::generation.generation');
+    const codes = cms.documents('api::model-code.model-code');
+    const e39 = await generations.create({ data: { title: 'E39' } });
+    const e38 = await generations.create({ data: { title: 'E38' } });
+    const legacy = await codes.create({ data: { code: 'DT65', generation: e38.documentId } });
+    const first = await importPilot(cms, manifest, false);
+    assert.equal(total(first, 'create'), 1095);
+    assert.ok(first.conflicts.some(x => x.includes('incompatible legacy generation')));
+    await assert.rejects(apply(), /incompatible legacy generation/);
+    await codes.update({ documentId: legacy.documentId, data: { generation: e39.documentId } });
     assert.equal(await families.count({}), 0);
 
     // Force a real PostgreSQL error after earlier groups have been written.
@@ -44,6 +53,24 @@ async function run() {
     assert.equal(result.report.applications.total, 529);
     assert.equal(result.report.factoryLinks.total + result.report.transmissionLinks.total, 0);
 
+    const { snapshot, server } = require('./preview');
+    const data = await snapshot(cms);
+    assert.equal(data.length, 527);
+    const api = server(data);
+    await new Promise(resolve => api.listen(0, '127.0.0.1', resolve));
+    try {
+      const url = 'http://127.0.0.1:' + api.address().port + '/api/v1/vehicles';
+      const body = await (await fetch(url + '?generation=E39&code=DT65')).json();
+      assert.equal(body.meta.total, 1);
+      const car = body.data[0];
+      assert.deepEqual([car.key, car.family, car.engine, car.powerKw], ['bmw-e39-dt65', 'M54', null, 170]);
+      assert.equal((await fetch(url + '?page=0')).status, 400);
+      assert.equal((await fetch(url, { method: 'POST' })).status, 405);
+      assert.equal((await (await fetch(url + '?generation=E38&code=DT65')).json()).meta.total, 0);
+    } finally {
+      api.close();
+    }
+
     const dt = await find(applications, 'e39-dt51-archive');
     const m54 = await find(engines, 'm54b30');
     const s62 = await find(engines, 's62b50');
@@ -58,11 +85,15 @@ async function run() {
     await assert.rejects(apply(), /incompatible engine family/);
     const audit = await auditCatalogue(cms, auditCollections, manifest);
     assert.ok(audit.issues.some(issue => issue.includes('e39-dt51-archive')));
+    await assert.rejects(snapshot(cms), /incompatible engine family/);
     await setEngine(m54);
     const final = await importPilot(cms, manifest, false);
     assert.equal(total(final, 'unchanged'), 1095);
     assert.deepEqual(final.conflicts, []);
-    assert.equal(final.missingModelCodes.length, 527);
+    assert.equal(final.missingModelCodes.length, 526);
+    const linked = await find(applications, 'e39-dt65-archive', ['model_code']);
+    assert.equal(linked.model_code.documentId, legacy.documentId);
+    assert.equal(await codes.count({}), 1);
     console.log('PostgreSQL catalogue checks passed');
   } finally {
     const pool = cms.db.connection?.client.pool;
