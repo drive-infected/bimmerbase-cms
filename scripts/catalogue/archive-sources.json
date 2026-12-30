@@ -38,6 +38,54 @@
         "DE93": {
           "index": "S62",
           "engine": "s62b50"
+        },
+        "DT51": {
+          "index": "M54",
+          "engine": "m54b30"
+        },
+        "DT52": {
+          "index": "M54",
+          "engine": "m54b30"
+        },
+        "DT53": {
+          "index": "M54",
+          "engine": "m54b30"
+        },
+        "DT61": {
+          "index": "M54",
+          "engine": "m54b30"
+        },
+        "DT62": {
+          "index": "M54",
+          "engine": "m54b30"
+        },
+        "DT63": {
+          "index": "M54",
+          "engine": "m54b30"
+        },
+        "DT65": {
+          "index": "M54",
+          "engine": "m54b30"
+        },
+        "DT68": {
+          "index": "M54",
+          "engine": "m54b30"
+        },
+        "DS51": {
+          "index": "M54",
+          "engine": "m54b30"
+        },
+        "DS52": {
+          "index": "M54",
+          "engine": "m54b30"
+        },
+        "DS61": {
+          "index": "M54",
+          "engine": "m54b30"
+        },
+        "DS62": {
+          "index": "M54",
+          "engine": "m54b30"
         }
       }
     },

@@ -51,6 +51,10 @@ module.exports = function vehicleManifest(scope) {
 
       const exact = rules.exact_engines?.[type.type_code];
       const engine = exact?.engine;
+      if (engine === 'm54b30' && (generation !== 'e39' || type.model_designation !== '530I'
+        || power_kw !== 170 || !['Sedan', 'Touring'].includes(type.body_style))) {
+        throw new Error('Unverified M54B30 application: ' + type.catalogue_key);
+      }
       if (exact && (type.engine_index_raw !== exact.index || engines.get(engine)?.family !== family)) {
         throw new Error(`Unexpected index for ${type.type_code}: ${type.engine_index_raw}`);
       }

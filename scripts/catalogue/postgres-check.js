@@ -63,7 +63,7 @@ async function run() {
       const body = await (await fetch(url + '?generation=E39&code=DT65')).json();
       assert.equal(body.meta.total, 1);
       const car = body.data[0];
-      assert.deepEqual([car.key, car.family, car.engine, car.powerKw], ['bmw-e39-dt65', 'M54', null, 170]);
+      assert.deepEqual([car.key, car.family, car.engine, car.powerKw], ['bmw-e39-dt65', 'M54', 'M54B30', 170]);
       assert.equal((await fetch(url + '?page=0')).status, 400);
       assert.equal((await fetch(url, { method: 'POST' })).status, 405);
       assert.equal((await (await fetch(url + '?generation=E38&code=DT65')).json()).meta.total, 0);
@@ -71,7 +71,7 @@ async function run() {
       api.close();
     }
 
-    const dt = await find(applications, 'e39-dt51-archive');
+    const dt = await find(applications, 'e39-dt66-archive');
     const m54 = await find(engines, 'm54b30');
     const s62 = await find(engines, 's62b50');
     const setEngine = engine => applications.update({ documentId: dt.documentId, data: { engine: engine.documentId } });
@@ -84,7 +84,7 @@ async function run() {
     await setEngine(s62);
     await assert.rejects(apply(), /incompatible engine family/);
     const audit = await auditCatalogue(cms, auditCollections, manifest);
-    assert.ok(audit.issues.some(issue => issue.includes('e39-dt51-archive')));
+    assert.ok(audit.issues.some(issue => issue.includes('e39-dt66-archive')));
     await assert.rejects(snapshot(cms), /incompatible engine family/);
     await setEngine(m54);
     const final = await importPilot(cms, manifest, false);
@@ -94,6 +94,17 @@ async function run() {
     const linked = await find(applications, 'e39-dt65-archive', ['model_code']);
     assert.equal(linked.model_code.documentId, legacy.documentId);
     assert.equal(await codes.count({}), 1);
+    await new Promise(resolve => cms.server.listen(0, '127.0.0.1', resolve));
+    const endpoint = 'http://127.0.0.1:' + cms.server.httpServer.address().port + '/api/catalogue/v1/engines/';
+    delete env.CATALOGUE_READ_V1;
+    assert.equal((await fetch(endpoint + 'E39')).status, 404);
+    env.CATALOGUE_READ_V1 = '1';
+    assert.deepEqual((await (await fetch(endpoint + 'E39')).json()).data, []);
+    await generations.publish({ documentId: e39.documentId });
+    await codes.publish({ documentId: legacy.documentId });
+    assert.deepEqual(await (await fetch(endpoint + 'E39')).json(),
+      { version: 1, data: [{ generation: 'E39', code: 'DT65', engine: 'M54B30' }] });
+    assert.equal((await fetch(endpoint + 'E90')).status, 404);
     console.log('PostgreSQL catalogue checks passed');
   } finally {
     const pool = cms.db.connection?.client.pool;

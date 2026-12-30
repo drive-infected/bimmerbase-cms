@@ -41,7 +41,7 @@ for (const [name, mutate] of Object.entries({
   'excess decimal precision': m => { m.engines[0].bore_mm = 84.1251; },
   'changed power': m => { app(m, 'DT51').power_kw++; },
   'incorrect family': m => { app(m, 'DS51').family = 's62'; },
-  'invented exact engine': m => { app(m, 'DT51').engine = 'm54b30'; },
+  'invented exact engine': m => { app(m, 'DT66').engine = 'm54b30'; },
   'EL51 guessed family': m => { app(m, 'EL51').family = 'm54'; },
   'EU51 missing rating': m => { delete app(m, 'EU51').power_kw; },
   'missing 9252 report': m => { m.unresolvedTypes = []; },
@@ -100,4 +100,13 @@ test('legacy codes need the correct generation', () => {
     const model_code = { code: 'EA81', generation: { title } };
     assert.equal(Boolean(editorConflict({ model_code }, expected)), title !== 'E63');
   }
+});
+
+test('E39 530i: only reviewed 170 kW applications receive M54B30', () => {
+  const m = build('e46');
+  assert.equal(app(m,'DT65').engine,'m54b30');
+  assert.equal(app(m,'DT66').engine,undefined);
+  assert.equal(m.applications.filter(a=>a.development_code==='E39' && a.engine==='m54b30').length,12);
+  delete app(m,'DT65').engine;
+  assert.throws(()=>validateManifest(m),/unexpected engine/);
 });
